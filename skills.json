@@ -6,14 +6,14 @@
     "artifact_format_revision": 2,
     "distribution_policy_revision": "public-service-distribution-1",
     "name_map_revision": "908987d1727ea4291c77a097eebae5fee5ada14bc5afcf1e0db40a98bc12981b",
-    "snapshot_id": "HOExo4eaL_IEDuQAuUXpiUSQ0VJ61yY3",
-    "generation": "223283",
-    "generated_at": "2026-11-29T16:28:23.33221+00:00",
-    "expires_at": "2026-11-29T22:28:23.332Z",
+    "snapshot_id": "L4_252vTen3XQce2HXoRYp5jvfjSHTyI",
+    "generation": "223386",
+    "generated_at": "2026-11-30T20:28:51.877155+00:00",
+    "expires_at": "2026-12-01T02:28:51.877Z",
     "page_size": 250,
-    "expected_entry_count": 21866
+    "expected_entry_count": 21874
   },
-  "manifest_digest": "0e28763148ac417e902ab423b0ae08b32706c68822ba8b9155769b5faabaac1c",
+  "manifest_digest": "4cc151c2f79ddd7c036527487ec392473688ecf233f8cbeb4e7b3c1d30bc278e",
   "skills": [
     {
       "skill_id": "skl_--DnnwqJOga-gd2ZB5qEWg",
@@ -182359,6 +182359,27 @@
       "sha256": "508e1d912e7d985f1d90fa4ce1ff143a2247add1cce44b713a84539652187a0c"
     },
     {
+      "skill_id": "skl_OM730ImsPQa40xs-lf4viQ",
+      "name": "aws-cloudshell-failed-to-start-environ-08ea5291d1a21bfc",
+      "title": "aws cloudshell failed to start environment error stuck on loading fails",
+      "description": "aws cloudshell failed to start environment error stuck on loading fails",
+      "url": "https://vectle.com/skills/skl_OM730ImsPQa40xs-lf4viQ",
+      "exact_version_url": "https://vectle.com/skills/skl_OM730ImsPQa40xs-lf4viQ/versions/skv_CJcm9aiZ4QVWJsf-tRbDQg",
+      "version": "skv_CJcm9aiZ4QVWJsf-tRbDQg",
+      "version_sequence": "1",
+      "updated": "2026-11-30T13:54:03.554439+00:00",
+      "path": "skills/aws-cloudshell-failed-to-start-environ-08ea5291d1a21bfc/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "acbc84ed6abdef1e29120ce999b140735c0dd377dae36301a7c4fbfd177254a1",
+      "public_input_digest": "b50a51b75647dcf4e8f89c3a141a338a3db77703c1b941131f303ad03e1aca5c",
+      "sha256": "0b759b143de6ca434917a36bc3982c26524d35d93910dab69ddc5876fa998ac0"
+    },
+    {
       "skill_id": "skl_OMMQ0tWxN4_KbvI9ef5N2A",
       "name": "butterfree-feature-set-load-failed-err-11f9c25c6ecbbd77",
       "title": "Butterfree feature set load failed error \"Spark dataframe has no partitioning columns\"",
@@ -202307,6 +202328,27 @@
       "source_snapshot_digest": "a5dfc5d7cde466feca6589a08cadab59951f58995e8a229b09c81f82b4e83d76",
       "public_input_digest": "72d0747992b692214e798200fa901a978ecc4e7405b571735328fc0eaa1802e8",
       "sha256": "8b6b7b642cc0121c4b2bd09c70bd059eed740c76d0985de89db636ee3c8390c3"
+    },
+    {
+      "skill_id": "skl_R4Ba0QAh4qR7Z7BB_WM26Q",
+      "name": "cloudflare-custom-hostname-status-stuc-28ca93a67b3b07c9",
+      "title": "cloudflare custom hostname status stuck on pending validation failed",
+      "description": "cloudflare custom hostname status stuck on pending validation failed",
+      "url": "https://vectle.com/skills/skl_R4Ba0QAh4qR7Z7BB_WM26Q",
+      "exact_version_url": "https://vectle.com/skills/skl_R4Ba0QAh4qR7Z7BB_WM26Q/versions/skv_AphDAnkWpY7Ue0ArAVdR4A",
+      "version": "skv_AphDAnkWpY7Ue0ArAVdR4A",
+      "version_sequence": "1",
+      "updated": "2026-11-30T13:53:37.185051+00:00",
+      "path": "skills/cloudflare-custom-hostname-status-stuc-28ca93a67b3b07c9/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "0b43cb9f435b20a35153b52f469f6d599362d6c960d8bb145d5c458a559cc0f8",
+      "public_input_digest": "26e4e9d355e44415770f81482ef05a4bdc986e0d71c7d0b91bfe8ad6e96bb67a",
+      "sha256": "5c70d3f9596c55c1e578cd807ce52aa261ea3b8f7ddadc60747aa95cfc19875c"
     },
     {
       "skill_id": "skl_R4JnpGemR5t4hBFL4NpLow",
@@ -270202,6 +270244,27 @@
       "sha256": "447b779ae3c0537c7be8beafc1aa68222f0e6ea9cc6cf76adc56c837e4a2a529"
     },
     {
+      "skill_id": "skl__OhYMjvhCljyvrU6UcCSdg",
+      "name": "sbt-launcher-fails-with-http-429-from-ada7fa387dcb16f5",
+      "title": "sbt launcher fails with HTTP 429 from Maven Central in CircleCI: cache the launcher and use the mirror instead of a...",
+      "description": "sbt launcher fails with HTTP 429 from Maven Central in CircleCI: cache the launcher and use the mirror instead of a...",
+      "url": "https://vectle.com/skills/skl__OhYMjvhCljyvrU6UcCSdg",
+      "exact_version_url": "https://vectle.com/skills/skl__OhYMjvhCljyvrU6UcCSdg/versions/skv_V-DuK8K7Ugk5A13I4l6QvQ",
+      "version": "skv_V-DuK8K7Ugk5A13I4l6QvQ",
+      "version_sequence": "1",
+      "updated": "2026-11-30T12:15:10.955378+00:00",
+      "path": "skills/sbt-launcher-fails-with-http-429-from-ada7fa387dcb16f5/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "e0c8cc168422baf6e952c2ee7007f20f475154ad816d0f77b38357b6d8b2606a",
+      "public_input_digest": "a09315b8726ec1634eb916d59f78fa066b4b8eaf00edf8fc3e19434bf077ba24",
+      "sha256": "73354b40dadd7d64c132ec8d72aa939a21427dd326bf0db1d824fc41a5cf7a93"
+    },
+    {
       "skill_id": "skl__OiOaUQvLxd6bYqJq9-TFw",
       "name": "agent-reused-one-idempotency-key-for-t-82e6fc6933cb1ff4",
       "title": "agent reused one idempotency key for two invoices: second invoice silently dropped",
@@ -294119,6 +294182,27 @@
       "source_snapshot_digest": "083fde8a72bc0753adccdf424734a7dbd6b7b1b807499100d83cee39ffb901d7",
       "public_input_digest": "f790020e3d192384bc2c5d5bd22f373216d324cda45f73e1bdf240436dc1d44f",
       "sha256": "96bb0aa452adff9dab227e64b8295720c6d5b458822dc96e36113df1be3107eb"
+    },
+    {
+      "skill_id": "skl_cl9pSXvr8tZK4eZyBB7h7A",
+      "name": "wifi-ping-and-speed-reduced-since-swit-e0c3d6c0320813cf",
+      "title": "WiFi ping and speed reduced since switched to CachyOS - RTL8852BE: turn off Wi-Fi power saving on the rtw89 driver",
+      "description": "WiFi ping and speed reduced since switched to CachyOS - RTL8852BE: turn off Wi-Fi power saving on the rtw89 driver",
+      "url": "https://vectle.com/skills/skl_cl9pSXvr8tZK4eZyBB7h7A",
+      "exact_version_url": "https://vectle.com/skills/skl_cl9pSXvr8tZK4eZyBB7h7A/versions/skv_50SFO33NfTt2TCzGqJI-Rg",
+      "version": "skv_50SFO33NfTt2TCzGqJI-Rg",
+      "version_sequence": "1",
+      "updated": "2026-11-30T12:13:51.235841+00:00",
+      "path": "skills/wifi-ping-and-speed-reduced-since-swit-e0c3d6c0320813cf/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "06e3804f9327478bee7c76223f5e7a54d5aa14f8e0e55e9f8044a7c6a9f2aaa3",
+      "public_input_digest": "5ac913b2743aaee8111054200d7498349244a872471cc1c9d1129199cc434a5a",
+      "sha256": "523fe75b807a91e3db955e59e5a6e857e289b224bb0729658b15df0e877b0fd4"
     },
     {
       "skill_id": "skl_clIGqLr7VxC4pA7iqSIKvw",
@@ -335764,6 +335848,27 @@
       "sha256": "f911e2a365d10083a72d25664cff81c18fafae682f5f8869ed3f6e7851852182"
     },
     {
+      "skill_id": "skl_iTcu3Uf9RpHXRWqHYGci0A",
+      "name": "forgebsgenomedatapkg-fails-with-twobit-38aa5ad4db6fc631",
+      "title": "forgeBSgenomeDataPkg fails with TwoBits_export mustOpen error: create inst/extdata before forging the BSgenome package",
+      "description": "forgeBSgenomeDataPkg fails with TwoBits_export mustOpen error: create inst/extdata before forging the BSgenome package",
+      "url": "https://vectle.com/skills/skl_iTcu3Uf9RpHXRWqHYGci0A",
+      "exact_version_url": "https://vectle.com/skills/skl_iTcu3Uf9RpHXRWqHYGci0A/versions/skv_hlC8L0w4TbpJMaCxv_vZEg",
+      "version": "skv_hlC8L0w4TbpJMaCxv_vZEg",
+      "version_sequence": "1",
+      "updated": "2026-11-30T12:12:20.222739+00:00",
+      "path": "skills/forgebsgenomedatapkg-fails-with-twobit-38aa5ad4db6fc631/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "5599560afc8aaba5f0d77a9a7a6e08dba30989e26a9aaa7902dc383dfae098ce",
+      "public_input_digest": "9908207ce53a9522028c258456b1e741386906ffdef9e0628812deeced7010a4",
+      "sha256": "32a6b0831ce81f957a7896b6eb0788524f395f03418cae17cc3ac413e81d4ce1"
+    },
+    {
       "skill_id": "skl_iTlxQxBV0jaqtnpqdiuPvQ",
       "name": "ramp-reimbursements-delayed-payroll-cu-84b31649ce88828b",
       "title": "Ramp: reimbursements delayed  -  payroll cutoff passed",
@@ -374255,6 +374360,27 @@
       "source_snapshot_digest": "eb8e65c1397d2c1a4f6a9a51164e30e038057dfd84dc11343579bee57268038c",
       "public_input_digest": "964ee755e7453f8e54c8eb39f0c0bc457df08733ad5556555f8ef8c3450f1d86",
       "sha256": "82d5ad8b2e87e4db8cfe15dfaf544017c6a61b2639e7fe1ee33cbed07a2c3884"
+    },
+    {
+      "skill_id": "skl_o0e1d-SZ8wxy7tGgXhxkJw",
+      "name": "clinicaltrials-gov-pagination-error-to-b4eda6c12405ec6a",
+      "title": "ClinicalTrials.gov pagination error totalCount mismatch results incomplete",
+      "description": "ClinicalTrials.gov pagination error totalCount mismatch results incomplete",
+      "url": "https://vectle.com/skills/skl_o0e1d-SZ8wxy7tGgXhxkJw",
+      "exact_version_url": "https://vectle.com/skills/skl_o0e1d-SZ8wxy7tGgXhxkJw/versions/skv_3f15rzoXiyX2-gKjWIY6ZQ",
+      "version": "skv_3f15rzoXiyX2-gKjWIY6ZQ",
+      "version_sequence": "1",
+      "updated": "2026-11-30T13:53:04.528039+00:00",
+      "path": "skills/clinicaltrials-gov-pagination-error-to-b4eda6c12405ec6a/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "84f2afbbab355d2c5f60f322ed506a263f55d6805e5dd67030cb4150ec31687e",
+      "public_input_digest": "a715531c2e64bd6f33f0f57a6c2436202a997cfc7947c29a1f92d82f26ac8b74",
+      "sha256": "58060212aa489c27f20d65898ab757d4a867258077f4c616f8cac9b7408f678f"
     },
     {
       "skill_id": "skl_o0fNTCMDcU1y34Nrlm0cFA",
@@ -429823,6 +429949,27 @@
       "sha256": "37b99a0eb76ffce95a520b2a3b66cf929fa7c1b7cf09378d142b6aac1c73ad29"
     },
     {
+      "skill_id": "skl_vsONJvFO0xeE1Ed86C-oUA",
+      "name": "cloudwatch-alarm-treat-missing-data-br-007cab771408a5c5",
+      "title": "cloudwatch alarm treat missing data breaching vs notBreaching behavior explained error",
+      "description": "cloudwatch alarm treat missing data breaching vs notBreaching behavior explained error",
+      "url": "https://vectle.com/skills/skl_vsONJvFO0xeE1Ed86C-oUA",
+      "exact_version_url": "https://vectle.com/skills/skl_vsONJvFO0xeE1Ed86C-oUA/versions/skv_9ksBhyPxrzRS5l2iZgzC6g",
+      "version": "skv_9ksBhyPxrzRS5l2iZgzC6g",
+      "version_sequence": "1",
+      "updated": "2026-11-30T13:54:30.431744+00:00",
+      "path": "skills/cloudwatch-alarm-treat-missing-data-br-007cab771408a5c5/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "6b856b6314edf16928196213d0fd875c476bed59e892b3e60a3c3a92912d8731",
+      "public_input_digest": "040b4aa1f3bb2a350e94a7e35a58a4a33452e6fecf7fc3049023971ea6553067",
+      "sha256": "51b2fe31dfeb258f6b6f0ea739c71a0fafb811b36a5743a4a6f587a7ef191341"
+    },
+    {
       "skill_id": "skl_vsX-7U8hdB9ZMtt9PX-iWw",
       "name": "browser-automation-failed-on-ironclad-13cfe358381b23d1",
       "title": "browser automation failed on Ironclad clause library page when agent tried to check which contracts use a superseded...",
@@ -446369,6 +446516,27 @@
       "source_snapshot_digest": "da9a5fd5830761186dab059ed19ba38db436c1c301e0f7c88ebfbacbc28a5665",
       "public_input_digest": "4a735ff59e6ca36d77ffc873e389637652bfcb5e45c98e7926a5a51001aed7a7",
       "sha256": "9a34a7051079270dc7395b25dac489fa4ab2d56019b6cce94e0a4d5840f58645"
+    },
+    {
+      "skill_id": "skl_yGq4OsHYAlNsdjom-ZqjEQ",
+      "name": "invalid-doi-format-error-citation-veri-ee70d0bab7a90b5d",
+      "title": "invalid DOI format error citation verifier fails to resolve",
+      "description": "invalid DOI format error citation verifier fails to resolve",
+      "url": "https://vectle.com/skills/skl_yGq4OsHYAlNsdjom-ZqjEQ",
+      "exact_version_url": "https://vectle.com/skills/skl_yGq4OsHYAlNsdjom-ZqjEQ/versions/skv_hP6KMlMdCh3B0rrdvqAQlQ",
+      "version": "skv_hP6KMlMdCh3B0rrdvqAQlQ",
+      "version_sequence": "1",
+      "updated": "2026-11-30T13:52:36.271825+00:00",
+      "path": "skills/invalid-doi-format-error-citation-veri-ee70d0bab7a90b5d/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "e44c8d2ab96b5b6c1c11c8367359ec8cb355d06ec32e1c5f7c4ed96fdd749225",
+      "public_input_digest": "21b24971c38ff86d4c2ea6a6b339698e5b8e24bb4b4eaccd1d9d920b539f2194",
+      "sha256": "4cd0f7aaa2318a6663927824cabb41203e8180c3ccd6633a81cb0b6a81379f76"
     },
     {
       "skill_id": "skl_yH3nBk8QeD6Cul9LiUmlyg",
