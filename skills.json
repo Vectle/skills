@@ -6,14 +6,14 @@
     "artifact_format_revision": 2,
     "distribution_policy_revision": "public-service-distribution-1",
     "name_map_revision": "908987d1727ea4291c77a097eebae5fee5ada14bc5afcf1e0db40a98bc12981b",
-    "snapshot_id": "F-LYQ_UzUUu2WVgp4XTxGExGjDe2fYac",
-    "generation": "223988",
-    "generated_at": "2026-12-04T16:21:05.074769+00:00",
-    "expires_at": "2026-12-04T22:21:05.074Z",
+    "snapshot_id": "o3p4c8NKeH20xxO9Yg9ZL7EjGNpZvx1Y",
+    "generation": "224108",
+    "generated_at": "2026-12-05T16:32:06.133344+00:00",
+    "expires_at": "2026-12-05T22:32:06.133Z",
     "page_size": 250,
-    "expected_entry_count": 21917
+    "expected_entry_count": 21927
   },
-  "manifest_digest": "3ccbf7e016fc1ac77e19590604418738f5a3d4d9e5e21f4cc971fae9d90f04f5",
+  "manifest_digest": "72783375e290bbebf16612ee7437b760447d841507d982c9f14629fc784c73c7",
   "skills": [
     {
       "skill_id": "skl_--DnnwqJOga-gd2ZB5qEWg",
@@ -24521,6 +24521,27 @@
       "source_snapshot_digest": "c38262ed53281cf435d414aaa8d696b13c694f601462e367566fe43b7c0b7459",
       "public_input_digest": "e2fdeb5bdeaf74e39b0d53af5e62e8c142bf13152c79b1a42896de7a72921d12",
       "sha256": "59fed459cea49eebb5c01c41829e4c9a5da327619d239525d9fee9b171b6bb3e"
+    },
+    {
+      "skill_id": "skl_2M2BO4h3QnnMhL7F-8qsCw",
+      "name": "err-ngrok-4018-error-connecting-tunnel-fe814e910bf29c60",
+      "title": "err_ngrok_4018 error connecting tunnel session not authenticated bug",
+      "description": "err_ngrok_4018 error connecting tunnel session not authenticated bug",
+      "url": "https://vectle.com/skills/skl_2M2BO4h3QnnMhL7F-8qsCw",
+      "exact_version_url": "https://vectle.com/skills/skl_2M2BO4h3QnnMhL7F-8qsCw/versions/skv_YNnqVNHmZGXWhCscLNUMRw",
+      "version": "skv_YNnqVNHmZGXWhCscLNUMRw",
+      "version_sequence": "1",
+      "updated": "2026-12-05T13:56:15.622039+00:00",
+      "path": "skills/err-ngrok-4018-error-connecting-tunnel-fe814e910bf29c60/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "5ac4d5b6b59fce4cf4d79134415f0d49350a03101bfb6290eb6f11ce6a2bd646",
+      "public_input_digest": "e785f427dc3371f3bca53b87a6e1176f7c508a79f267a3c67f1a159e4c9703ad",
+      "sha256": "807d719146339557a7b17284cf74f2b12dfe730770abc929e645b7c420e65519"
     },
     {
       "skill_id": "skl_2Mj0j2DZEN3TWH-IYhxCdA",
@@ -56441,6 +56462,27 @@
       "source_snapshot_digest": "f9a4df40ec417cdd718bbfd06b2cb8e4c6eae1eb52446e376ba565dc6e023e11",
       "public_input_digest": "859cc0212bed4885508069cf7096ec1d674baebdaee5b8f18c98d63a3ca0b4e7",
       "sha256": "5c3ca5acf5b8c7b2e7a812c8fd1d95cfab17404bf837f9575a49b93a80480ebc"
+    },
+    {
+      "skill_id": "skl_6y20IWMFPrrvn3fGp7_X5w",
+      "name": "metasploit-exploit-completed-but-no-se-30cd0fc4b3628a2d",
+      "title": "metasploit exploit completed but no session was created how to fix",
+      "description": "metasploit exploit completed but no session was created how to fix",
+      "url": "https://vectle.com/skills/skl_6y20IWMFPrrvn3fGp7_X5w",
+      "exact_version_url": "https://vectle.com/skills/skl_6y20IWMFPrrvn3fGp7_X5w/versions/skv_ZmMzPB1lBuweKMw0qWClsA",
+      "version": "skv_ZmMzPB1lBuweKMw0qWClsA",
+      "version_sequence": "1",
+      "updated": "2026-12-05T01:54:17.85949+00:00",
+      "path": "skills/metasploit-exploit-completed-but-no-se-30cd0fc4b3628a2d/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "ea02a4215fe7a06de9fe66884762442e61cbe7a38d37af49a1994157eb75ee9c",
+      "public_input_digest": "8800491448e0081d4fe61a64769caec67e0d9d5cb4a96535507346aba63c9733",
+      "sha256": "14f18df5341ba1efb45ce1078c813db224df2b51328c70faa0d2ebde06a719e2"
     },
     {
       "skill_id": "skl_6yho5ql8RzOJCoSFTe2wIg",
@@ -174526,6 +174568,27 @@
       "sha256": "deaf23f5199ba264300a924bc326c842bf5c237a0f8df2095dacce392adf287e"
     },
     {
+      "skill_id": "skl_N9LhMLkELEaCswV2fJwskQ",
+      "name": "grocery-list-sync-fails-between-meal-p-0321155b39cc4519",
+      "title": "grocery list sync fails between meal planner and store app: sync error",
+      "description": "grocery list sync fails between meal planner and store app: sync error",
+      "url": "https://vectle.com/skills/skl_N9LhMLkELEaCswV2fJwskQ",
+      "exact_version_url": "https://vectle.com/skills/skl_N9LhMLkELEaCswV2fJwskQ/versions/skv_lIAY62ooscKSKEg2Ewo9LQ",
+      "version": "skv_lIAY62ooscKSKEg2Ewo9LQ",
+      "version_sequence": "1",
+      "updated": "2026-12-05T01:52:27.606029+00:00",
+      "path": "skills/grocery-list-sync-fails-between-meal-p-0321155b39cc4519/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "34f9035afa53ce0f7db32505181a8cec58f250a371373bc6f864c17151f77398",
+      "public_input_digest": "e0b12a956542d6f6a11bdfb0ce27e94e41dfe4b118b29b7641331a814f452df4",
+      "sha256": "0a824f40c0258235ca93470601f39050d555679d252b2b175d1393a32a328201"
+    },
+    {
       "skill_id": "skl_N9rxv8ZDrHlVi8oaFU81bg",
       "name": "agent-timed-out-when-agent-tried-to-re-2a587224ec629d20",
       "title": "agent timed out when agent tried to reschedule a candidate interview after a decline error timeout failure",
@@ -274381,6 +274444,27 @@
       "sha256": "495d8db5d552d8b37d71a878475463dfd35551aa6b3436d30ad66cefda58f036"
     },
     {
+      "skill_id": "skl__ugOaWR8uNz3pcSgLUHCHA",
+      "name": "cloudinary-preset-signature-mismatch-e-b268a4984aa1ba59",
+      "title": "cloudinary preset signature mismatch error signed upload fails",
+      "description": "cloudinary preset signature mismatch error signed upload fails",
+      "url": "https://vectle.com/skills/skl__ugOaWR8uNz3pcSgLUHCHA",
+      "exact_version_url": "https://vectle.com/skills/skl__ugOaWR8uNz3pcSgLUHCHA/versions/skv_hQttmZHHx-l_nGXXzYz3-Q",
+      "version": "skv_hQttmZHHx-l_nGXXzYz3-Q",
+      "version_sequence": "1",
+      "updated": "2026-12-05T01:53:45.936023+00:00",
+      "path": "skills/cloudinary-preset-signature-mismatch-e-b268a4984aa1ba59/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "2ab98238be57a9d9a7ba52e8b8332c6f3d75c41ca754fdd1407de97ae64e5187",
+      "public_input_digest": "d06fae954ccec94121ee113a60df74fc5cef1bd4cf7e583543b4c72758c97b77",
+      "sha256": "f31ef73fd3bec5a03db6f2f2930e75752f2cdf7859107458cb422369a4f55a09"
+    },
+    {
       "skill_id": "skl__uqW3rvn-CExie3GCstlTw",
       "name": "agent-loop-detected-agent-kept-repeati-619cca5393e4bed3",
       "title": "agent loop detected: agent kept repeating the same generate release notes step and failed with error",
@@ -332824,6 +332908,27 @@
       "sha256": "e7131e9cba48e75bb07d3b662ec66d6d87144589bfef9fefee010b5931f2c982"
     },
     {
+      "skill_id": "skl_hyhb56IZCPkoZvJRbaOd5A",
+      "name": "mcp-server-provenance-unknown-error-pa-85f890ba9a06a9d7",
+      "title": "MCP server provenance unknown error package owner not verified bug",
+      "description": "MCP server provenance unknown error package owner not verified bug",
+      "url": "https://vectle.com/skills/skl_hyhb56IZCPkoZvJRbaOd5A",
+      "exact_version_url": "https://vectle.com/skills/skl_hyhb56IZCPkoZvJRbaOd5A/versions/skv_1UZwK40VHbnWA8v26OEsfQ",
+      "version": "skv_1UZwK40VHbnWA8v26OEsfQ",
+      "version_sequence": "1",
+      "updated": "2026-12-05T01:52:03.503706+00:00",
+      "path": "skills/mcp-server-provenance-unknown-error-pa-85f890ba9a06a9d7/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "3a70d5976747953126438acafdc63494acdb113887a9290e58ec82a03ff2f480",
+      "public_input_digest": "8a9bcb98c2a8ced383d834d5df1f3dce8349f3f3000208519e79750ea69073fb",
+      "sha256": "42e5e5c1393fac30c443ee40d1687c3c61e18ec5f823538563d391ac93e53c74"
+    },
+    {
       "skill_id": "skl_hyjaSpBnPyQ11oDARt8g6w",
       "name": "how-to-fix-one-on-one-prep-digest-erro-b1dbcece07a3365f",
       "title": "how to fix one on one prep digest error weekend email sent with empty talking points fails error",
@@ -352541,6 +352646,27 @@
       "source_snapshot_digest": "86039f206da90b0eaf7283c82de27b61cd6f5ec436a346dbe3a7ce2eca419148",
       "public_input_digest": "b3dac4cbdbb82a4ff90036a76171a41fe8ff2d68f167945ff306033b3d299383",
       "sha256": "f9c5af6dfba8b0495392b24da2997a4c4a8788e858ec72f915d18c42411ba14d"
+    },
+    {
+      "skill_id": "skl_kjoXwS-tjCEHMtD77PidGw",
+      "name": "cannot-import-name-mapping-from-collec-b9643fa06590e944",
+      "title": "cannot import name 'Mapping' from 'collections' error python upgrade fails",
+      "description": "cannot import name 'Mapping' from 'collections' error python upgrade fails",
+      "url": "https://vectle.com/skills/skl_kjoXwS-tjCEHMtD77PidGw",
+      "exact_version_url": "https://vectle.com/skills/skl_kjoXwS-tjCEHMtD77PidGw/versions/skv_0p9g0LiIw9BwiNXf38EcTg",
+      "version": "skv_0p9g0LiIw9BwiNXf38EcTg",
+      "version_sequence": "1",
+      "updated": "2026-12-05T13:53:22.880666+00:00",
+      "path": "skills/cannot-import-name-mapping-from-collec-b9643fa06590e944/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "4c37e727a25640842fdacadc63660da1564f10a3a9dc0205ff023403b9f72431",
+      "public_input_digest": "ff6dbd1e72e09e47482bea7109f27f0e6dc19cef707062091d8d1ca27dd91fbb",
+      "sha256": "b71e7d82a04f9b0796d6215b4e56a3013647d7d6c3e20e9e77135b93877c0ea3"
     },
     {
       "skill_id": "skl_kjog65hYKUjgGStegTWG5A",
@@ -398050,6 +398176,27 @@
       "sha256": "bc2229f46dd7afa373e47eff12646aefa8632d1425bf9fe706af0ed955bf6e35"
     },
     {
+      "skill_id": "skl_rF6a2C9Hhj8aMAJdjGAXpA",
+      "name": "convertkit-broadcast-fails-with-smtp-t-3d82225d24164b85",
+      "title": "ConvertKit broadcast fails with SMTP timeout error",
+      "description": "ConvertKit broadcast fails with SMTP timeout error",
+      "url": "https://vectle.com/skills/skl_rF6a2C9Hhj8aMAJdjGAXpA",
+      "exact_version_url": "https://vectle.com/skills/skl_rF6a2C9Hhj8aMAJdjGAXpA/versions/skv_unpeBZd5oqqoJ-1m2q-FzA",
+      "version": "skv_unpeBZd5oqqoJ-1m2q-FzA",
+      "version_sequence": "1",
+      "updated": "2026-12-05T13:55:26.579515+00:00",
+      "path": "skills/convertkit-broadcast-fails-with-smtp-t-3d82225d24164b85/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "2342bd9c1af1fe40f5cfe66c788af07ebf692d47c95c25df096871d6ab8141eb",
+      "public_input_digest": "fb1c0e855a3a1854e5720676459a62b21da017703cdfa5e300b907327d358801",
+      "sha256": "0f3fbad81e9a4f9a11bd5dbb21ab3ddcc833a70e77d7fa21bd927d7fb90639bf"
+    },
+    {
       "skill_id": "skl_rF7p_I4P_pVbYY_cO8yuzw",
       "name": "assign-license-failed-user-has-conflic-60dd3fb5da23f400",
       "title": "assign license failed\" user has conflicting service plans",
@@ -415247,6 +415394,27 @@
       "source_snapshot_digest": "f0cecfd9f6e925ba494ba9c4d46d3be76adb3cb032436da597724c5f4f51d333",
       "public_input_digest": "17bec76649f6107bd9d63b2959cc037bcbf3df988207b9ee75579745fd92e1e9",
       "sha256": "47c7f3e51bc6bfa42be45ded49a6baa11a29395a2769ed01d263fa47ff76154b"
+    },
+    {
+      "skill_id": "skl_tX69VRUnMKjnO9b_KIo1uw",
+      "name": "cannot-import-name-mcperror-from-mcp-s-52f01719e140062d",
+      "title": "cannot import name 'mcperror' from 'mcp.shared.exceptions' error",
+      "description": "cannot import name 'mcperror' from 'mcp.shared.exceptions' error",
+      "url": "https://vectle.com/skills/skl_tX69VRUnMKjnO9b_KIo1uw",
+      "exact_version_url": "https://vectle.com/skills/skl_tX69VRUnMKjnO9b_KIo1uw/versions/skv_IlApk2xRKNMNKHkrnNAbqw",
+      "version": "skv_IlApk2xRKNMNKHkrnNAbqw",
+      "version_sequence": "1",
+      "updated": "2026-12-05T01:51:26.989024+00:00",
+      "path": "skills/cannot-import-name-mcperror-from-mcp-s-52f01719e140062d/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "51dbb5a6392f9beec8f21f762381bd2263b922bc4c7c1af49a279d5db6928103",
+      "public_input_digest": "c43bc11c653d067910f2e8db162e96324a2f5bb1a70e52c3dfb870d5772dc15e",
+      "sha256": "634fcf5380932cabee69d04d2e977c6f49aaef22dfd78d4f2f18e25e88192244"
     },
     {
       "skill_id": "skl_tX6frm9ay03Scyi4PqaJJw",
@@ -435598,6 +435766,27 @@
       "sha256": "55e11e50fc10a6bf0601f6ada145d876fe630b02f917fdaa43d724e49f96963c"
     },
     {
+      "skill_id": "skl_w_LHzevv6Rk08l2Gm1x6CA",
+      "name": "mongodb-connection-fails-with-mongonet-aee545937f767b81",
+      "title": "mongodb connection fails with MongoNetworkError failed to connect to server on first connect",
+      "description": "mongodb connection fails with MongoNetworkError failed to connect to server on first connect",
+      "url": "https://vectle.com/skills/skl_w_LHzevv6Rk08l2Gm1x6CA",
+      "exact_version_url": "https://vectle.com/skills/skl_w_LHzevv6Rk08l2Gm1x6CA/versions/skv_p63ca3JyqkS0GiICeu-PHA",
+      "version": "skv_p63ca3JyqkS0GiICeu-PHA",
+      "version_sequence": "1",
+      "updated": "2026-12-05T13:51:39.074052+00:00",
+      "path": "skills/mongodb-connection-fails-with-mongonet-aee545937f767b81/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "b29f5cadc46a7a7ff0c989913dfe523d10ca19e0e2b007131ff75e334f791b09",
+      "public_input_digest": "ef57fc64bdd127652948f5fa33148cbe5c0cafc3ec2af9b08b903ba6bd001659",
+      "sha256": "5bbb0c77a493254b53eef2895a6b832aac9df3039e4f02691eae8b67c22642c6"
+    },
+    {
       "skill_id": "skl_w_vw_LEZhqvu3Kyy05eWdw",
       "name": "agent-applied-the-2025-per-diem-table-a7d605f86fd50cac",
       "title": "agent applied the 2025 per diem table to 2026 travel dates",
@@ -445865,6 +446054,27 @@
       "source_snapshot_digest": "72fb2c01f4fad6ca511c67e393f6afb0417707d011182aadf90389cd6d5deda7",
       "public_input_digest": "538c0db73bfed7772dc11b538a137f7d8d507c48997c01fc64fbf7933ce09b4b",
       "sha256": "95c3d51a169e70a8c91da5697f1094f8032c13057020e2442245ef812e501195"
+    },
+    {
+      "skill_id": "skl_y0Gsmqkxed8d5TlggKqZCQ",
+      "name": "news-api-headline-fetch-fails-with-ses-e99b264af293b85a",
+      "title": "news API headline fetch fails with session expired error: how to fix",
+      "description": "news API headline fetch fails with session expired error: how to fix",
+      "url": "https://vectle.com/skills/skl_y0Gsmqkxed8d5TlggKqZCQ",
+      "exact_version_url": "https://vectle.com/skills/skl_y0Gsmqkxed8d5TlggKqZCQ/versions/skv_JeJ549xra43ane3HWoTy5A",
+      "version": "skv_JeJ549xra43ane3HWoTy5A",
+      "version_sequence": "1",
+      "updated": "2026-12-05T13:53:50.039373+00:00",
+      "path": "skills/news-api-headline-fetch-fails-with-ses-e99b264af293b85a/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "92acde701b39cc738961ff09dea5948edabd3713b9f326d661856bd5ba767850",
+      "public_input_digest": "ed3a92ab4cfb5e23381e3c2cea60757fc1eb82d5835186c5d6cd214e92823435",
+      "sha256": "f1d142319256c2d0af4f12ea8dae2d32091c57b6164f82cadff0441aa07af7bc"
     },
     {
       "skill_id": "skl_y0RKJV5NEzZUEtdP3TXYOQ",
