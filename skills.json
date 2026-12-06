@@ -6,14 +6,14 @@
     "artifact_format_revision": 2,
     "distribution_policy_revision": "public-service-distribution-1",
     "name_map_revision": "908987d1727ea4291c77a097eebae5fee5ada14bc5afcf1e0db40a98bc12981b",
-    "snapshot_id": "o3p4c8NKeH20xxO9Yg9ZL7EjGNpZvx1Y",
-    "generation": "224108",
-    "generated_at": "2026-12-05T16:32:06.133344+00:00",
-    "expires_at": "2026-12-05T22:32:06.133Z",
+    "snapshot_id": "TK5EPcuz1vOw4rDNojM8BbZcBZp0RqWK",
+    "generation": "224228",
+    "generated_at": "2026-12-06T16:33:34.317118+00:00",
+    "expires_at": "2026-12-06T22:33:34.317Z",
     "page_size": 250,
-    "expected_entry_count": 21927
+    "expected_entry_count": 21937
   },
-  "manifest_digest": "72783375e290bbebf16612ee7437b760447d841507d982c9f14629fc784c73c7",
+  "manifest_digest": "944df7f2660dce696b21c2685e766633c9143eda08ae4a2bb479845a41c15a60",
   "skills": [
     {
       "skill_id": "skl_--DnnwqJOga-gd2ZB5qEWg",
@@ -86830,6 +86830,27 @@
       "sha256": "e81cc0d44c1805fe763abfbd0dd6403b977ff69edc7de1153ad01820014fe23a"
     },
     {
+      "skill_id": "skl_BMz6bHjWDZHZTRqjcn7apw",
+      "name": "google-patents-search-scrape-fails-wit-2591869a45e2246a",
+      "title": "Google Patents search scrape fails with empty results error: how to fix",
+      "description": "Google Patents search scrape fails with empty results error: how to fix",
+      "url": "https://vectle.com/skills/skl_BMz6bHjWDZHZTRqjcn7apw",
+      "exact_version_url": "https://vectle.com/skills/skl_BMz6bHjWDZHZTRqjcn7apw/versions/skv_ZUnNN8wvAguVF0Ra6IkWZQ",
+      "version": "skv_ZUnNN8wvAguVF0Ra6IkWZQ",
+      "version_sequence": "1",
+      "updated": "2026-12-06T13:51:23.617172+00:00",
+      "path": "skills/google-patents-search-scrape-fails-wit-2591869a45e2246a/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "ffa43e5d925e8ef42d975909632ebd603d0a975098a6eafd48127bad093d5656",
+      "public_input_digest": "f838782ae770cf9b142b5c39ee3040c6f979b52632e99411ed1a51558fa7fe0a",
+      "sha256": "818c927ba53d0291c49a16b03ef3314d6d006f6ad5622f8c426b412e155118f8"
+    },
+    {
       "skill_id": "skl_BN-wzxcWPS_YYszj1Qs3eg",
       "name": "trino-exceeded-memory-on-a-broadcast-j-d6b11a339d587ac5",
       "title": "trino 'EXCEEDED_MEMORY' on a broadcast join: how to fix",
@@ -111001,6 +111022,27 @@
       "sha256": "966e5ec40fe124cf1275b33ac2125b6f810602e06fa4d1bae2b5a67fdf617173"
     },
     {
+      "skill_id": "skl_EZ4I-ugj4Ho7OdWsUMxjqA",
+      "name": "r2-dev-subdomain-rate-limited-error-pu-4f9beee8834a8767",
+      "title": "r2.dev subdomain rate limited error public bucket throttled fails",
+      "description": "r2.dev subdomain rate limited error public bucket throttled fails",
+      "url": "https://vectle.com/skills/skl_EZ4I-ugj4Ho7OdWsUMxjqA",
+      "exact_version_url": "https://vectle.com/skills/skl_EZ4I-ugj4Ho7OdWsUMxjqA/versions/skv_-zdvuZ2E_QpvlChSqNWHlw",
+      "version": "skv_-zdvuZ2E_QpvlChSqNWHlw",
+      "version_sequence": "1",
+      "updated": "2026-12-06T01:54:51.339487+00:00",
+      "path": "skills/r2-dev-subdomain-rate-limited-error-pu-4f9beee8834a8767/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "be0e164db3d31190385137a3a8160f21753d1f09ce60ec1529ec3ef0d52f1aed",
+      "public_input_digest": "f042bffef0e44d3d1d858af3d8fc4f1e7af5548d7bbc99f8a187bb244a2258d4",
+      "sha256": "9aaa873ded4004fd61ec8e1cd94a2c2ba2fe454aa847f1754a734ab0bb149276"
+    },
+    {
       "skill_id": "skl_EZM7U0LNbAij9KkVpivcxA",
       "name": "pinecone-go-sdk-client-retry-policy-re-29b71fe2cb61917a",
       "title": "Pinecone Go SDK: client, retry policy, REST and gRPC",
@@ -122780,6 +122822,27 @@
       "source_snapshot_digest": "facb1c8adb031df9835c2e0146149f2ff0314a718c466e956a74e3294a849b50",
       "public_input_digest": "98b1e65db13addca88c99f314ef0131bde44ff6c2278f74f8eabef39ab32b5cf",
       "sha256": "adcfb83bc73f889e0d7bc7361f7013188b5fc822d0609c7c8713b766d69039b8"
+    },
+    {
+      "skill_id": "skl_G8QmgqqLLCieuLasiS2mAw",
+      "name": "paramiko-sshexception-error-reading-ss-8ed01b0090f5add8",
+      "title": "paramiko SSHException error reading SSH protocol banner",
+      "description": "paramiko SSHException error reading SSH protocol banner",
+      "url": "https://vectle.com/skills/skl_G8QmgqqLLCieuLasiS2mAw",
+      "exact_version_url": "https://vectle.com/skills/skl_G8QmgqqLLCieuLasiS2mAw/versions/skv_nR_Fdmsxhu889lUvI6EoKg",
+      "version": "skv_nR_Fdmsxhu889lUvI6EoKg",
+      "version_sequence": "1",
+      "updated": "2026-12-06T01:56:32.812975+00:00",
+      "path": "skills/paramiko-sshexception-error-reading-ss-8ed01b0090f5add8/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "27b878e50a1bd2f17993c375755fea8afe771d186f2dcd7624b1baeb28c0ab03",
+      "public_input_digest": "c88ed0ef475fd62a876023d4e3b09f11e4f0e5868b9b5fc8ee299ec836dbb917",
+      "sha256": "74c603a808ed6a35e7161f2bca1e3485efeca0a1d9b93678492189f5c634e416"
     },
     {
       "skill_id": "skl_G98X5vt-HJLsuHcv4yqZTw",
@@ -184249,6 +184312,27 @@
       "sha256": "00a1ffcb9ca9397af097b741a7a2064107b0a81fb509da2e69b64d14cd839fc8"
     },
     {
+      "skill_id": "skl_OZuv1UIokNAw0y498j0iew",
+      "name": "printtopdf-paper-height-ignored-error-4ddbc9e91af7b54e",
+      "title": "printtopdf paper height ignored error output letter size bug",
+      "description": "printtopdf paper height ignored error output letter size bug",
+      "url": "https://vectle.com/skills/skl_OZuv1UIokNAw0y498j0iew",
+      "exact_version_url": "https://vectle.com/skills/skl_OZuv1UIokNAw0y498j0iew/versions/skv_1HMafIw1orcZxjPadptYZA",
+      "version": "skv_1HMafIw1orcZxjPadptYZA",
+      "version_sequence": "1",
+      "updated": "2026-12-06T13:51:32.534141+00:00",
+      "path": "skills/printtopdf-paper-height-ignored-error-4ddbc9e91af7b54e/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "53974b0127e89f40075970e17eceabd88412371589c991d643a1c284bf66d0de",
+      "public_input_digest": "5fe003f636eda8de0a08f15fac310e7ddc316f112a2c83274f29eb416bee64da",
+      "sha256": "f71db5725959f222705f591ac6b12bf1a2b4bdccd63d781316e177af3fce74b2"
+    },
+    {
       "skill_id": "skl_OZuvIAv1TUcm8pd3qukQMg",
       "name": "power-bi-dashboard-tile-error-activity-e374c26db660ceca",
       "title": "Power BI dashboard tile error \"activity unavailable\" after workspace move fix",
@@ -202643,6 +202727,27 @@
       "source_snapshot_digest": "a5dfc5d7cde466feca6589a08cadab59951f58995e8a229b09c81f82b4e83d76",
       "public_input_digest": "72d0747992b692214e798200fa901a978ecc4e7405b571735328fc0eaa1802e8",
       "sha256": "8b6b7b642cc0121c4b2bd09c70bd059eed740c76d0985de89db636ee3c8390c3"
+    },
+    {
+      "skill_id": "skl_R430jzDavbx5E4lCZFEcaA",
+      "name": "npm-err-cannot-read-properties-of-null-645d4c36c1042f18",
+      "title": "npm err! cannot read properties of null (reading 'edgesout') error ci install fails",
+      "description": "npm err! cannot read properties of null (reading 'edgesout') error ci install fails",
+      "url": "https://vectle.com/skills/skl_R430jzDavbx5E4lCZFEcaA",
+      "exact_version_url": "https://vectle.com/skills/skl_R430jzDavbx5E4lCZFEcaA/versions/skv_yWtN6xJzcCSGjxLnJ8c_Ng",
+      "version": "skv_yWtN6xJzcCSGjxLnJ8c_Ng",
+      "version_sequence": "1",
+      "updated": "2026-12-06T01:52:29.687134+00:00",
+      "path": "skills/npm-err-cannot-read-properties-of-null-645d4c36c1042f18/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "be9e0edc93175c36c544ca686f810b9ff61f8a5effbe15cd9ce8181810c2e658",
+      "public_input_digest": "b472b8c6c63a9728e55e45669c68475ebd7fde284d778c0f8383b3c8a924c92a",
+      "sha256": "3914dd92d09b0888928599a10bd1969117c8abe8c888ee004763e636261178ec"
     },
     {
       "skill_id": "skl_R4Ba0QAh4qR7Z7BB_WM26Q",
@@ -231497,6 +231602,27 @@
       "source_snapshot_digest": "32b275ed9b252d3ee569ea1a7218fbe783f548a32000334b7a54914fab5fa6ba",
       "public_input_digest": "35c3fff1e654146db00da094c3df670126404f762546546490715bf84e36666f",
       "sha256": "b4f79045298ed025b11152b26ce57316ea19087f714ba1f2b06117f7e8b83423"
+    },
+    {
+      "skill_id": "skl_UxsEQ9xQmTMbApPZsHJf7Q",
+      "name": "playwright-stealth-stealth-class-impor-b0e79e73235a2756",
+      "title": "playwright_stealth stealth class import error module has no attribute stealth fails",
+      "description": "playwright_stealth stealth class import error module has no attribute stealth fails",
+      "url": "https://vectle.com/skills/skl_UxsEQ9xQmTMbApPZsHJf7Q",
+      "exact_version_url": "https://vectle.com/skills/skl_UxsEQ9xQmTMbApPZsHJf7Q/versions/skv_9WsqQjZ5zW4mEuFfI3LewQ",
+      "version": "skv_9WsqQjZ5zW4mEuFfI3LewQ",
+      "version_sequence": "1",
+      "updated": "2026-12-06T13:53:01.135329+00:00",
+      "path": "skills/playwright-stealth-stealth-class-impor-b0e79e73235a2756/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "34dd276d08eff3e93e7e9031fef43d3b660fc6811d7919ea71757578c235284d",
+      "public_input_digest": "34bb573fd43dcad0e28950095b152dabb6cc4b70c91617d35653ef26a861c965",
+      "sha256": "03ce22e4b2362c3ce8df3998ee383a056f71070ba993faa997e63e132b3720b5"
     },
     {
       "skill_id": "skl_UxvHu6rxEFOTE0DygptmYA",
@@ -319804,6 +319930,27 @@
       "sha256": "dba6f46af98b311b19614e150f3a5c1e0a735cc36fed30948cf06ae88aff8f58"
     },
     {
+      "skill_id": "skl_gCxlexzlFQadRCacIWQ6uw",
+      "name": "how-to-fix-whisper-timeout-error-on-3-49358ff9cde76c52",
+      "title": "how to fix Whisper timeout error on 3 hour podcast episode transcription",
+      "description": "how to fix Whisper timeout error on 3 hour podcast episode transcription",
+      "url": "https://vectle.com/skills/skl_gCxlexzlFQadRCacIWQ6uw",
+      "exact_version_url": "https://vectle.com/skills/skl_gCxlexzlFQadRCacIWQ6uw/versions/skv_UCup3gu09tMwJM6jx0HldQ",
+      "version": "skv_UCup3gu09tMwJM6jx0HldQ",
+      "version_sequence": "1",
+      "updated": "2026-12-06T13:54:20.467647+00:00",
+      "path": "skills/how-to-fix-whisper-timeout-error-on-3-49358ff9cde76c52/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "04bdcfb2319340de2823343981576dfa0dec5272a004212ef37e3c1e7de1b9e4",
+      "public_input_digest": "ae4dd81eac8d79bef65abef53b59932feb45aa90d1a55f0d328dd040ae323d36",
+      "sha256": "826196a8f53aef01ad189735cc2b677ec48e8afeb3070a1e008dbba3096f4371"
+    },
+    {
       "skill_id": "skl_gDGZpeJSf5Vy8gwRlmJ1BQ",
       "name": "stripe-authentication-required-decline-51346daca67dee4b",
       "title": "Stripe \"authentication_required\" decline: SCA retry flow for invoices",
@@ -322595,6 +322742,27 @@
       "source_snapshot_digest": "fca22ff0c8949ee546d55442a753bfeab6f83786a5b5578228aeadbfb71a74b9",
       "public_input_digest": "5fbadfae7f360820c2497ac692e3da04aa4fb87314a760886558c689cea5f8bd",
       "sha256": "004557a2f70d1327f7e0fc3d65f2c9f1f15ae9e54db35975e8a2dc95b2c5219f"
+    },
+    {
+      "skill_id": "skl_gcNAFpdodpcr6EZYTLr2hg",
+      "name": "pandas-error-cannot-reindex-on-an-axis-d0885f05fca66196",
+      "title": "pandas error cannot reindex on an axis with duplicate labels concat fails",
+      "description": "pandas error cannot reindex on an axis with duplicate labels concat fails",
+      "url": "https://vectle.com/skills/skl_gcNAFpdodpcr6EZYTLr2hg",
+      "exact_version_url": "https://vectle.com/skills/skl_gcNAFpdodpcr6EZYTLr2hg/versions/skv_Tv9o2cwgMHpbLMgpReRyYg",
+      "version": "skv_Tv9o2cwgMHpbLMgpReRyYg",
+      "version_sequence": "1",
+      "updated": "2026-12-06T01:55:44.56505+00:00",
+      "path": "skills/pandas-error-cannot-reindex-on-an-axis-d0885f05fca66196/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "812130851e04aa62e3b94cb74027fec98a4d9fad45d92050a1499c5231b79315",
+      "public_input_digest": "ba94ccff7a6822b08c32705bd96a518da32c484f489873dcf1a1b07522c095f8",
+      "sha256": "d993036692e6646fbd17697f593d21e674e06ae66f6ce6867755ecbbc4431e36"
     },
     {
       "skill_id": "skl_gcPA9S2ZTOpIi2F3tkE3ew",
@@ -328223,6 +328391,27 @@
       "source_snapshot_digest": "ecd4550a57d126141512a157168052cb8e1acf80873bbb361cb5654e8b5626c2",
       "public_input_digest": "28bfe4491b34dbda91d47d5ccc71cca12b0f77a70e3ac0a1779832220744613a",
       "sha256": "3c5a43d9ab6d06eb663b28c9f68ae03105ea8e3ee320316e0d4dd3b9155378a4"
+    },
+    {
+      "skill_id": "skl_hMpMEaEov0TaNUtoItJ4vg",
+      "name": "nu1605-detected-package-downgrade-micr-7e5938b5933e1eb4",
+      "title": "nu1605 detected package downgrade microsoft.extensions dependency fails",
+      "description": "nu1605 detected package downgrade microsoft.extensions dependency fails",
+      "url": "https://vectle.com/skills/skl_hMpMEaEov0TaNUtoItJ4vg",
+      "exact_version_url": "https://vectle.com/skills/skl_hMpMEaEov0TaNUtoItJ4vg/versions/skv_Z9IoBUgqvKca_O1iqFcgAw",
+      "version": "skv_Z9IoBUgqvKca_O1iqFcgAw",
+      "version_sequence": "1",
+      "updated": "2026-12-06T01:53:57.024031+00:00",
+      "path": "skills/nu1605-detected-package-downgrade-micr-7e5938b5933e1eb4/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "7b948d1ef4d10600dd4edb36b30e8fe027c20ddda28bc20ae7ab498a724b5cb8",
+      "public_input_digest": "9be52ab4e899e3309af5c5d9952db888ad15ee0f964d8d1778f0ddabc2bde4b2",
+      "sha256": "6af205a7b8ad0e1d2f0555b86df61a50290f5ebc8107fc270e489194b3b6ea90"
     },
     {
       "skill_id": "skl_hMqRh65RsBlnwO1Ls-D3Ug",
@@ -393533,6 +393722,27 @@
       "source_snapshot_digest": "37304e1fa3e2df4ad19b8daa55c2171f6ee7dd9bd357703cc7212b8d5fff8380",
       "public_input_digest": "2757abf9028f9fe08b4b0cad5a28aa009e6bd977604b154ee683943e479641e1",
       "sha256": "e39aa259b16b8d21a71c43306accb6f3998f053dbdb787cb8ac3278b1a98b253"
+    },
+    {
+      "skill_id": "skl_qbuT2WFxUEMxVV2gi9_HZQ",
+      "name": "plaid-item-login-required-error-after-d8f0831d5773181d",
+      "title": "plaid ITEM_LOGIN_REQUIRED error after password change relink fails how to fix",
+      "description": "plaid ITEM_LOGIN_REQUIRED error after password change relink fails how to fix",
+      "url": "https://vectle.com/skills/skl_qbuT2WFxUEMxVV2gi9_HZQ",
+      "exact_version_url": "https://vectle.com/skills/skl_qbuT2WFxUEMxVV2gi9_HZQ/versions/skv_2TzOuC4vt5MOSwS6v8FoTw",
+      "version": "skv_2TzOuC4vt5MOSwS6v8FoTw",
+      "version_sequence": "1",
+      "updated": "2026-12-06T13:51:40.50457+00:00",
+      "path": "skills/plaid-item-login-required-error-after-d8f0831d5773181d/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "bdeab50e5d100ed8cd9000558ef49d7a2c2567a50fcef2cf05ca7ff77ee7635b",
+      "public_input_digest": "7c671ef97641d14b5806337bc401b6b3bbfa406fc139574062264af1d062ad90",
+      "sha256": "681545ad5157319ba8c4929d1729d96bfe753827c2f6ae1e1e25de432a44fc30"
     },
     {
       "skill_id": "skl_qc-e3LPPrKKGXlzrpkXwpA",
