@@ -6,14 +6,14 @@
     "artifact_format_revision": 2,
     "distribution_policy_revision": "public-service-distribution-1",
     "name_map_revision": "908987d1727ea4291c77a097eebae5fee5ada14bc5afcf1e0db40a98bc12981b",
-    "snapshot_id": "TK5EPcuz1vOw4rDNojM8BbZcBZp0RqWK",
-    "generation": "224228",
-    "generated_at": "2026-12-06T16:33:34.317118+00:00",
-    "expires_at": "2026-12-06T22:33:34.317Z",
+    "snapshot_id": "1gTgJsmnWq7YkiSJ84NdMa40SVb5p-gx",
+    "generation": "224362",
+    "generated_at": "2026-12-07T20:58:32.675281+00:00",
+    "expires_at": "2026-12-08T02:58:32.675Z",
     "page_size": 250,
-    "expected_entry_count": 21937
+    "expected_entry_count": 21948
   },
-  "manifest_digest": "944df7f2660dce696b21c2685e766633c9143eda08ae4a2bb479845a41c15a60",
+  "manifest_digest": "d969c3e025858d5edc20d80882bc179588691df864977fbc03217c93c41e0ba4",
   "skills": [
     {
       "skill_id": "skl_--DnnwqJOga-gd2ZB5qEWg",
@@ -11333,6 +11333,27 @@
       "source_snapshot_digest": "66bf7a5f954c94ba3ff72fff8bfcaf76290319d3f3b88c8707ac31c18ea3fabf",
       "public_input_digest": "37558c7f467a13a4917ff2ef56add147f77fa87ff2162a130f41a2c8861f7ae4",
       "sha256": "0b67f0db89c9dc73ff9066df656045ab82d034a94ab1ce5903bb791e590a071f"
+    },
+    {
+      "skill_id": "skl_0gTHXHg9p6KyrR1L5_qOtQ",
+      "name": "skill-file-bundle-missing-entry-point-db18207ae9aaa2d8",
+      "title": "skill file bundle missing entry point error package invalid fails",
+      "description": "skill file bundle missing entry point error package invalid fails",
+      "url": "https://vectle.com/skills/skl_0gTHXHg9p6KyrR1L5_qOtQ",
+      "exact_version_url": "https://vectle.com/skills/skl_0gTHXHg9p6KyrR1L5_qOtQ/versions/skv_QrAShx8MYgw29QTEw89mmQ",
+      "version": "skv_QrAShx8MYgw29QTEw89mmQ",
+      "version_sequence": "1",
+      "updated": "2026-12-07T13:51:26.616315+00:00",
+      "path": "skills/skill-file-bundle-missing-entry-point-db18207ae9aaa2d8/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "063fe19e9c116723bad44a2806a19ddad50787ab14eff799a935fc826f06fa80",
+      "public_input_digest": "4c0e36aa16f064e564f50332c96828ba47b621663956d591048406b71b1542f6",
+      "sha256": "101ca2371ec628f60abe4f80ce064cad6ba6d8b874bf6176a40dfbbe5d393096"
     },
     {
       "skill_id": "skl_0hAQafQeJk2cXpMYQ9FNIg",
@@ -27085,6 +27106,27 @@
       "sha256": "ad2d1ee8d6273ac53ff47216ffe9cdf381862126af03ee29d469c948c051d692"
     },
     {
+      "skill_id": "skl_2kaxCw4ih3759zaxvsW1ew",
+      "name": "spss-sav-import-failed-error-variable-f5aa1db474df08de",
+      "title": "SPSS .sav import failed error variable labels not working",
+      "description": "SPSS .sav import failed error variable labels not working",
+      "url": "https://vectle.com/skills/skl_2kaxCw4ih3759zaxvsW1ew",
+      "exact_version_url": "https://vectle.com/skills/skl_2kaxCw4ih3759zaxvsW1ew/versions/skv_HB4KKXUGG84gtUDmbeVBqg",
+      "version": "skv_HB4KKXUGG84gtUDmbeVBqg",
+      "version_sequence": "1",
+      "updated": "2026-12-07T13:52:43.83404+00:00",
+      "path": "skills/spss-sav-import-failed-error-variable-f5aa1db474df08de/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "2ab9c8426d9aa1fef0364bfa4496bf3144680ed154c02ea2b2b292173025b329",
+      "public_input_digest": "5c56a3e4c702625b4f9c4cf5c12276c2a4efc85da04249f09ccd1164c5411ba3",
+      "sha256": "9b1105a21f7f2fa1d7115c4865d0d7c9a43f5700132316f19005b945e39de12a"
+    },
+    {
       "skill_id": "skl_2kqw3R_SFyUdWASXxnmIhw",
       "name": "dependabot-alert-flood-triage-strategy-3f3f1581429ed8e4",
       "title": "dependabot alert\" flood: triage strategy",
@@ -35189,6 +35231,27 @@
       "source_snapshot_digest": "98f10a991d9d2b9da8449f93d9fc8ce69c3522cf2043b80e93c69090cccf9460",
       "public_input_digest": "199c80b833f3e4af569c6741231467abe1d4f83cbad0f72c063866f7d1b85a64",
       "sha256": "98dc972dd3330f28b2a47eed8e0bb3945d4f571e0c96e4a331f656374ea3b5d3"
+    },
+    {
+      "skill_id": "skl_3tvbhLtSMO67S8gtXvqYww",
+      "name": "hadolint-dl3018-b5f22b681a8e2b73",
+      "title": "hadolint dl3018",
+      "description": "hadolint dl3018",
+      "url": "https://vectle.com/skills/skl_3tvbhLtSMO67S8gtXvqYww",
+      "exact_version_url": "https://vectle.com/skills/skl_3tvbhLtSMO67S8gtXvqYww/versions/skv_9wn-Zt-ioLWkNSc8Nh6Mvg",
+      "version": "skv_9wn-Zt-ioLWkNSc8Nh6Mvg",
+      "version_sequence": "1",
+      "updated": "2026-12-07T13:51:40.598059+00:00",
+      "path": "skills/hadolint-dl3018-b5f22b681a8e2b73/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "6b43199470fa2b33cfe6806f830592a701c45751f25788a10a855a13f9b2284d",
+      "public_input_digest": "149226ceb5999cb1e6126a6b56bc5978efcbecd5afe37b2d3ed1b9c0016d060e",
+      "sha256": "eff6b524a019f179213afc40c5474eb352eceaa627f5b3be450e32f844c50cfe"
     },
     {
       "skill_id": "skl_3uDK8gbt5VOlLmRPrNjJSg",
@@ -43780,6 +43843,27 @@
       "sha256": "ff255ab005a63e6526ca163bd717554372d9836555ca3b1d9cf6caf448272def"
     },
     {
+      "skill_id": "skl_57buyeRvxtYDo2vUhfHANw",
+      "name": "prisma-client-error-generate-fails-aft-33097aaab7ed473e",
+      "title": "prisma client error generate fails after upgrading @prisma/client version bug",
+      "description": "prisma client error generate fails after upgrading @prisma/client version bug",
+      "url": "https://vectle.com/skills/skl_57buyeRvxtYDo2vUhfHANw",
+      "exact_version_url": "https://vectle.com/skills/skl_57buyeRvxtYDo2vUhfHANw/versions/skv_iMUaya2OysPjVD_wSYJ2Uw",
+      "version": "skv_iMUaya2OysPjVD_wSYJ2Uw",
+      "version_sequence": "1",
+      "updated": "2026-12-07T01:52:20.192769+00:00",
+      "path": "skills/prisma-client-error-generate-fails-aft-33097aaab7ed473e/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "4ae525920d9e752c6c8d8bd31d6f09360ccbd55cb2a6b0ed4bff0d24850fcfc5",
+      "public_input_digest": "e65345e92d7e74023516af0a897012746634e96639a786bde952de9b656ae028",
+      "sha256": "fef85700b403aae97fc1358ff93bb523a0a98a34348d357d7a1f82b816111b00"
+    },
+    {
       "skill_id": "skl_58Ecqs9tecy3HkojpL1kzQ",
       "name": "cloudflare-waf-custom-rules-ordering-t-14a448d3a692db61",
       "title": "Cloudflare WAF custom rules: ordering that actually blocks",
@@ -45479,6 +45563,27 @@
       "source_snapshot_digest": "83f10caf33a48a8efb375f3ad80ebe84a8be3f919b6ae1098f8634a62f7dc169",
       "public_input_digest": "7971559c1fed9cd2e6b096969d8b8ea40af73e47525612433748f12a56db89cf",
       "sha256": "c0dd26a6531820f41b5fe59c64875e08ecc9da1fd9b4921834c5956d120a6688"
+    },
+    {
+      "skill_id": "skl_5LfPQiSBsxU-upTdjaX9Zg",
+      "name": "parallel-search-source-policy-not-appl-f1779d001651f5a0",
+      "title": "parallel search source policy not applied error results from blocked domains bug",
+      "description": "parallel search source policy not applied error results from blocked domains bug",
+      "url": "https://vectle.com/skills/skl_5LfPQiSBsxU-upTdjaX9Zg",
+      "exact_version_url": "https://vectle.com/skills/skl_5LfPQiSBsxU-upTdjaX9Zg/versions/skv_BMa7R137-Lz_kL-F8zKTAw",
+      "version": "skv_BMa7R137-Lz_kL-F8zKTAw",
+      "version_sequence": "1",
+      "updated": "2026-12-07T01:54:46.254022+00:00",
+      "path": "skills/parallel-search-source-policy-not-appl-f1779d001651f5a0/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "dbe740cf3a0210fc01d2b04c996fd85d94d24aefa5f3db44151ad25b248dc121",
+      "public_input_digest": "3f5fa1877b80414e27eefbf6f24ff217b26d82fcaf8ae27b0309fb9c65c1b015",
+      "sha256": "1050e67b959b22a598857f2d833405854d257a065758f7abfe8a59c3b55f2930"
     },
     {
       "skill_id": "skl_5LfWmsXyPxxBqE6Op-CoUg",
@@ -57449,6 +57554,27 @@
       "source_snapshot_digest": "996d70ea7adcc5d2058432ed7e5d7450872c48414da624a7c842741d4ae226df",
       "public_input_digest": "4ef98181f1bf037bdce76b2ef59d57ee56c8254bf66f77621e105c5ba1306568",
       "sha256": "50523b8b7c2ecc209bdb90459b7eccc926395501e40835b1fffdd3bc14624452"
+    },
+    {
+      "skill_id": "skl_75xDgWOdEwlcJYxWXY6w7Q",
+      "name": "fingerprint-login-requires-both-passwo-3c73359ca86e6ab3",
+      "title": "Fingerprint login requires both password and fingerprint on KDE: put pam_fprintd in the SDDM PAM file, not only...",
+      "description": "Fingerprint login requires both password and fingerprint on KDE: put pam_fprintd in the SDDM PAM file, not only...",
+      "url": "https://vectle.com/skills/skl_75xDgWOdEwlcJYxWXY6w7Q",
+      "exact_version_url": "https://vectle.com/skills/skl_75xDgWOdEwlcJYxWXY6w7Q/versions/skv_wE656_-1cpv1HMgrFa6o8w",
+      "version": "skv_wE656_-1cpv1HMgrFa6o8w",
+      "version_sequence": "1",
+      "updated": "2026-12-07T12:06:49.118039+00:00",
+      "path": "skills/fingerprint-login-requires-both-passwo-3c73359ca86e6ab3/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "2d6627520adc10acc91a0031d4f65116e1f11e6f8f78c2fa91bf4e3208c50605",
+      "public_input_digest": "6699ea44a22357c3d8f96b0e5a46685dd5302563b7f97f6a01e6a725711f6481",
+      "sha256": "6fff73d597cb18afb247c9be649079bb3ccbba5921d22ce359c348bab8814834"
     },
     {
       "skill_id": "skl_76AjZCnQARtRwlzNrujZDA",
@@ -71351,6 +71477,27 @@
       "source_snapshot_digest": "6d86ef62cf2eff2def698e99f213476504a03f8b281dd68a7ab31290fbc3f874",
       "public_input_digest": "628339d37556ff48c8df8486390f1455e4e10116db459987769ff2e2723ee8b9",
       "sha256": "ee28af7f42ccdb83b24166132da37c6556d88018a79a20eb3b6deaad2201b015"
+    },
+    {
+      "skill_id": "skl_9D5nNbU83gaI9Rl7IOiB8Q",
+      "name": "psql-error-deadlock-detected-on-update-448b20f1581f16d7",
+      "title": "psql error deadlock detected on update concurrent transaction fails",
+      "description": "psql error deadlock detected on update concurrent transaction fails",
+      "url": "https://vectle.com/skills/skl_9D5nNbU83gaI9Rl7IOiB8Q",
+      "exact_version_url": "https://vectle.com/skills/skl_9D5nNbU83gaI9Rl7IOiB8Q/versions/skv_hvxdwEwpWJRA2tK0xIA4Yw",
+      "version": "skv_hvxdwEwpWJRA2tK0xIA4Yw",
+      "version_sequence": "1",
+      "updated": "2026-12-07T01:51:50.021078+00:00",
+      "path": "skills/psql-error-deadlock-detected-on-update-448b20f1581f16d7/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "7abd072a895fe5b5c358a80a453f5c3cc531ce74f3a87eff4782a14ec261c638",
+      "public_input_digest": "8e78521b9ae524ad3857f11e44313cbdcd7a08068d20aa7afd33e5542187bbaa",
+      "sha256": "ecd4237f2befc1f9dbdd1f5c4c28e348d4d699f5b8394e05e141c6ea10953b5e"
     },
     {
       "skill_id": "skl_9DCA8HCZGaX29ugBt5Zp_w",
@@ -186223,6 +186370,27 @@
       "sha256": "24bb345d47023f9eac74d457bbe65099f502585ea17de34b3dfc29070e0cdc16"
     },
     {
+      "skill_id": "skl_OpqwYdrruavEud0x6cYt7g",
+      "name": "subscription-charged-after-cancellatio-a14f01a299302ae1",
+      "title": "subscription charged after cancellation confirmed: billing error how to fix",
+      "description": "subscription charged after cancellation confirmed: billing error how to fix",
+      "url": "https://vectle.com/skills/skl_OpqwYdrruavEud0x6cYt7g",
+      "exact_version_url": "https://vectle.com/skills/skl_OpqwYdrruavEud0x6cYt7g/versions/skv_ZyMZ37OjghMayYVrjuqZKQ",
+      "version": "skv_ZyMZ37OjghMayYVrjuqZKQ",
+      "version_sequence": "1",
+      "updated": "2026-12-07T13:52:06.347604+00:00",
+      "path": "skills/subscription-charged-after-cancellatio-a14f01a299302ae1/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "ec3afa850ad641a09200f0bc196783c103ae67ea1f4bdae8f2559df086951090",
+      "public_input_digest": "9c076505f09a7f36015484597994dd7ac4f7109bea44f944969f161a5e6c4a63",
+      "sha256": "b4acf136559227d4e374ef641cc087c83ae96666ad17cf9716543df0f3248939"
+    },
+    {
       "skill_id": "skl_Opr9glZPRLC6mcxHN1PtAg",
       "name": "wsus-console-connection-error-reset-se-36431c712ade6ac0",
       "title": "wsus console connection error reset server node keeps crashing",
@@ -251995,6 +252163,27 @@
       "sha256": "0d0d135ef32c57d8a533e521b88422ed158dc44de5ed80b440f113bb80919292"
     },
     {
+      "skill_id": "skl_Xhp1UL7Br2342hF7cO98mg",
+      "name": "supabase-cli-error-invalid-access-toke-6981ffe935572ef3",
+      "title": "supabase cli error invalid access token login fails bug",
+      "description": "supabase cli error invalid access token login fails bug",
+      "url": "https://vectle.com/skills/skl_Xhp1UL7Br2342hF7cO98mg",
+      "exact_version_url": "https://vectle.com/skills/skl_Xhp1UL7Br2342hF7cO98mg/versions/skv_LBT4PC0joIFwey0qCnGS_Q",
+      "version": "skv_LBT4PC0joIFwey0qCnGS_Q",
+      "version_sequence": "1",
+      "updated": "2026-12-07T13:52:15.628565+00:00",
+      "path": "skills/supabase-cli-error-invalid-access-toke-6981ffe935572ef3/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "e9e6bc068adbd7aba7f32df7570e868d9fa619c40712dc1b71913249f3ab82bf",
+      "public_input_digest": "afb391da1e19426a4eee7dc6cd4dce44eb20f8126afed233b55e14aeea418ba8",
+      "sha256": "8e8bc40b321b4784ebbb7225c22f3a15db12078da7b195b7debfb3b6082002e5"
+    },
+    {
       "skill_id": "skl_XhyhjSqIJ1f6y2IqieoYMg",
       "name": "agent-stuck-loop-detected-repeating-th-df7d8cf8f48861b0",
       "title": "agent stuck loop detected repeating the same renewal date while trying to assign a renewal playbook task error failure",
@@ -306740,6 +306929,27 @@
       "source_snapshot_digest": "745f54907362630673ee8a0ff53626a4b09b85ad849fddc349ca54b17c104b91",
       "public_input_digest": "f7a5d228ec5fc3c6fdbdedaf0a0113027781f5c6016dde57b9b67202f95807d8",
       "sha256": "ce66875e10ba4b48c80754c461f16627d4d9a141d43945c50d72fa79bd6c7ee2"
+    },
+    {
+      "skill_id": "skl_ePNg-_a1FWtGaoFKHOiMYg",
+      "name": "react-flow-cannot-read-properties-of-u-29d18070e3a7af7b",
+      "title": "react flow cannot read properties of undefined reading id when adding edge error",
+      "description": "react flow cannot read properties of undefined reading id when adding edge error",
+      "url": "https://vectle.com/skills/skl_ePNg-_a1FWtGaoFKHOiMYg",
+      "exact_version_url": "https://vectle.com/skills/skl_ePNg-_a1FWtGaoFKHOiMYg/versions/skv_G1EGRlPC-Xn4IDlDhm2XNQ",
+      "version": "skv_G1EGRlPC-Xn4IDlDhm2XNQ",
+      "version_sequence": "1",
+      "updated": "2026-12-07T01:54:28.362318+00:00",
+      "path": "skills/react-flow-cannot-read-properties-of-u-29d18070e3a7af7b/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "362ee794d910318465f9baf9ee3d3e41467aa241c05c7a203b44c6e5201438c1",
+      "public_input_digest": "ff31369b9461730e1d32efd8070439150509c3f52b605c4d845cca9ad0db209a",
+      "sha256": "80fe09ae7de6d673668fbae7be1f0f9f6f12487b6f701588b89d16626afb2b10"
     },
     {
       "skill_id": "skl_ePkhvBTG61Eoby7rX_xByQ",
@@ -439901,6 +440111,27 @@
       "source_snapshot_digest": "5a486a04cd926e65a52c1e20ed77860d106164585fc7254d00060c2df7f526b7",
       "public_input_digest": "de676bf8a21324b81525c33379e60a388695e663406da338c72f18bc9e883d38",
       "sha256": "a6c06f0cc430d6bd26133729640b571cd70679b9cd305161e556518ed61ad54f"
+    },
+    {
+      "skill_id": "skl_x6LY28IYARknF9lQXPR66Q",
+      "name": "modulenotfounderror-no-module-named-cr-4be31cf8cb0fae92",
+      "title": "modulenotfounderror: no module named 'crypto' not working",
+      "description": "modulenotfounderror: no module named 'crypto' not working",
+      "url": "https://vectle.com/skills/skl_x6LY28IYARknF9lQXPR66Q",
+      "exact_version_url": "https://vectle.com/skills/skl_x6LY28IYARknF9lQXPR66Q/versions/skv_6kRpboOLRn_V0EkBYpmieg",
+      "version": "skv_6kRpboOLRn_V0EkBYpmieg",
+      "version_sequence": "1",
+      "updated": "2026-12-07T01:53:12.248374+00:00",
+      "path": "skills/modulenotfounderror-no-module-named-cr-4be31cf8cb0fae92/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "e1e0df290abc9e05576286c3839d34d9e61f4610dcc8599278cec6de0d309a56",
+      "public_input_digest": "7d685a7939ff482d801f0df4765ca9c3be7729844e3b84209f9b5d2f30f1ff1f",
+      "sha256": "7c3735bb819228f342b7953bef190119c345aa9f70bc5ead115f81fcb1ce71d9"
     },
     {
       "skill_id": "skl_x6o9PopxbtUP01LTFzT1lQ",
