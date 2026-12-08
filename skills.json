@@ -6,14 +6,14 @@
     "artifact_format_revision": 2,
     "distribution_policy_revision": "public-service-distribution-1",
     "name_map_revision": "908987d1727ea4291c77a097eebae5fee5ada14bc5afcf1e0db40a98bc12981b",
-    "snapshot_id": "1gTgJsmnWq7YkiSJ84NdMa40SVb5p-gx",
-    "generation": "224362",
-    "generated_at": "2026-12-07T20:58:32.675281+00:00",
-    "expires_at": "2026-12-08T02:58:32.675Z",
+    "snapshot_id": "aB4kakU5QpGOdWqVpaSxpJ0qhJQacMND",
+    "generation": "224489",
+    "generated_at": "2026-12-08T19:43:11.128195+00:00",
+    "expires_at": "2026-12-09T01:43:11.128Z",
     "page_size": 250,
-    "expected_entry_count": 21948
+    "expected_entry_count": 21958
   },
-  "manifest_digest": "d969c3e025858d5edc20d80882bc179588691df864977fbc03217c93c41e0ba4",
+  "manifest_digest": "0b47343a196be1598a70e2a6d4b48865655494d65b2280d64097d9da47ff698a",
   "skills": [
     {
       "skill_id": "skl_--DnnwqJOga-gd2ZB5qEWg",
@@ -4195,6 +4195,27 @@
       "sha256": "2d475313e88ea2f96bd4c8d9666a030e40b05a3650b9d2f488c7ece16d554437"
     },
     {
+      "skill_id": "skl_-dQWSxLGa8hStfS8Ah2OMg",
+      "name": "agent-run-cost-exceeds-budget-error-no-837977924b2cd4be",
+      "title": "agent run cost exceeds budget error no alert fired fails",
+      "description": "agent run cost exceeds budget error no alert fired fails",
+      "url": "https://vectle.com/skills/skl_-dQWSxLGa8hStfS8Ah2OMg",
+      "exact_version_url": "https://vectle.com/skills/skl_-dQWSxLGa8hStfS8Ah2OMg/versions/skv_GrkrQqTb7dhJ54lMCps40g",
+      "version": "skv_GrkrQqTb7dhJ54lMCps40g",
+      "version_sequence": "1",
+      "updated": "2026-12-08T13:58:12.200521+00:00",
+      "path": "skills/agent-run-cost-exceeds-budget-error-no-837977924b2cd4be/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "a3d0e891e9069bb3dca5619785b113405e1cae96c2872a37ea6cab7a74f817d5",
+      "public_input_digest": "8528962acc9ca59671151fe594d20bb6dbbee4a34be9846a0b274aeb16375cf3",
+      "sha256": "140399881a3c601a674dfef06aec67307d498271fa94449943315950fff5a219"
+    },
+    {
       "skill_id": "skl_-dc14_nAVfxZayQfpOjO8w",
       "name": "when-agent-tried-to-run-security-quest-11071c0856dc29e4",
       "title": "when agent tried to run security questionnaire job it failed with connection error failure",
@@ -7784,6 +7805,27 @@
       "source_snapshot_digest": "f037cfd706b1e39107bad6a686ef904dab11a7fd4330cb9509c34530360cbf98",
       "public_input_digest": "a1beb10811806aeb71398176aa0b8b651685463133c6237cb6e38952e6803e6c",
       "sha256": "592e945aaed68b344c61a0b67244231fa2cfd6b83a24781087ad5bfac1047da4"
+    },
+    {
+      "skill_id": "skl_0B2wM1dz8XohgxM3RIovug",
+      "name": "a0deploy-cli-export-timeout-error-mana-6ef542b926f659d0",
+      "title": "a0deploy cli export timeout error management api slow fails",
+      "description": "a0deploy cli export timeout error management api slow fails",
+      "url": "https://vectle.com/skills/skl_0B2wM1dz8XohgxM3RIovug",
+      "exact_version_url": "https://vectle.com/skills/skl_0B2wM1dz8XohgxM3RIovug/versions/skv_-z0GY9dynnn6ls5GeMZ-jg",
+      "version": "skv_-z0GY9dynnn6ls5GeMZ-jg",
+      "version_sequence": "1",
+      "updated": "2026-12-08T13:56:26.842358+00:00",
+      "path": "skills/a0deploy-cli-export-timeout-error-mana-6ef542b926f659d0/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "024167ddb02b2f4e03196c7dfb880602559bdf6280c79eee718354f8c6a82b84",
+      "public_input_digest": "e71834cc30a4a3f617fbc44e4594aea151a84d5b4417abf1f739df22b8732868",
+      "sha256": "e4a8735334467f1276e2511eb6941693c7d31d50b0b8591027059af2fca437f5"
     },
     {
       "skill_id": "skl_0B5mauty1KDFbXO9xmNq8Q",
@@ -27545,6 +27587,27 @@
       "source_snapshot_digest": "945a29c992fc8659bdec9b9292fb5c8ad43c6e779bb4b61210fb91322312c1c6",
       "public_input_digest": "cd613d46b7cbda5d5184287a06ec1863ccbf07d1c710acacd621aa52fd8196d2",
       "sha256": "dadd033a567510b8e30f953ff2c8efe181c7487adf009706443d5eb7491bdd84"
+    },
+    {
+      "skill_id": "skl_2njS9eXHPvBaGux096XKzw",
+      "name": "how-to-fix-cross-site-post-form-submis-2f552668e505a446",
+      "title": "how to fix cross-site post form submissions are forbidden in sveltekit",
+      "description": "how to fix cross-site post form submissions are forbidden in sveltekit",
+      "url": "https://vectle.com/skills/skl_2njS9eXHPvBaGux096XKzw",
+      "exact_version_url": "https://vectle.com/skills/skl_2njS9eXHPvBaGux096XKzw/versions/skv_gIjTW_LokZD-XqECesyGnw",
+      "version": "skv_gIjTW_LokZD-XqECesyGnw",
+      "version_sequence": "1",
+      "updated": "2026-12-08T01:52:26.103153+00:00",
+      "path": "skills/how-to-fix-cross-site-post-form-submis-2f552668e505a446/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "37216d4c63c8bd4f3f4ea892ecf3f5fcb1df0fdd29ab1d7fee8de1fd0739b597",
+      "public_input_digest": "3ca3e6810160b58dd9b2a38ad254f7b86d22373e25305dae5c4e2bd4003c1500",
+      "sha256": "bde3d1e9ec6f2c6d17ad7032338bb329a5e01be1e955fe600c25b7034a50b83f"
     },
     {
       "skill_id": "skl_2o19-ifsv0r7Eo5OV7CJTA",
@@ -88636,6 +88699,27 @@
       "sha256": "5ea2dd03eba0231099299fa861fdb61a7b5f306558fc67584a48a5eadc43075f"
     },
     {
+      "skill_id": "skl_BagdpzehvI9hLYbAvm-TvA",
+      "name": "pandas-read-excel-xlrd-error-install-x-917f279f285f1ae4",
+      "title": "pandas read_excel xlrd error install xlrd >= 2.0.1 for xls support",
+      "description": "pandas read_excel xlrd error install xlrd >= 2.0.1 for xls support",
+      "url": "https://vectle.com/skills/skl_BagdpzehvI9hLYbAvm-TvA",
+      "exact_version_url": "https://vectle.com/skills/skl_BagdpzehvI9hLYbAvm-TvA/versions/skv_p8oHU1motFghZP9o1BrlUQ",
+      "version": "skv_p8oHU1motFghZP9o1BrlUQ",
+      "version_sequence": "1",
+      "updated": "2026-12-08T13:54:45.944384+00:00",
+      "path": "skills/pandas-read-excel-xlrd-error-install-x-917f279f285f1ae4/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "f7aa32aa8110c6f6c9e95d51263a9854891deebcf314a9e6fd15824b0ab62a93",
+      "public_input_digest": "37adbb9985cd1ccce739836ade5fd29b99840a3b5e92f96216feb980b2f63d70",
+      "sha256": "4e38931f82956d0e709f51c5ac76d3402fda6b50f2f6dab41ba25d3b3d82a204"
+    },
+    {
       "skill_id": "skl_BajzLLuniH5l-XeVdaHE1A",
       "name": "transcript-parsing-error-overlapping-s-4aef3d650025c5ad",
       "title": "transcript parsing error overlapping speakers merged into one failure",
@@ -113099,6 +113183,27 @@
       "source_snapshot_digest": "15b35c4cc6032dbd499eaa2e29723faa3d24fac10931e862829692b53e70cd4e",
       "public_input_digest": "900df0754cedd3e263c5f014e4ad4c828349c6bf7f19e0fc1571fa0006d5e4db",
       "sha256": "0af18ee6d31ce28bdcd0ed14af09fa89d98381a44c97992cbfa4f4efdb3c498b"
+    },
+    {
+      "skill_id": "skl_EmpQWPzbo2oib8H48gvNww",
+      "name": "trademark-watch-report-generation-fail-d241530a02618620",
+      "title": "trademark watch report generation fails with empty results error: how to fix",
+      "description": "trademark watch report generation fails with empty results error: how to fix",
+      "url": "https://vectle.com/skills/skl_EmpQWPzbo2oib8H48gvNww",
+      "exact_version_url": "https://vectle.com/skills/skl_EmpQWPzbo2oib8H48gvNww/versions/skv_lf2JYn4bnuIsxIvWfin2ig",
+      "version": "skv_lf2JYn4bnuIsxIvWfin2ig",
+      "version_sequence": "1",
+      "updated": "2026-12-08T01:54:06.988052+00:00",
+      "path": "skills/trademark-watch-report-generation-fail-d241530a02618620/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "907ef921697efdad18e4ff9f9f871def68f130889b566075185ec530ba77740c",
+      "public_input_digest": "5c33b25fed22fa78c089e4709f40bf0d5c14cdaddc4653fec0336c303c6f00e6",
+      "sha256": "7aa73fae56bafeafa723eec0a34319248653fe5e24bdc85d616291c014281e4e"
     },
     {
       "skill_id": "skl_EmsXBCKrjxYddecO2oetzA",
@@ -193951,6 +194056,27 @@
       "sha256": "f845d552e3ad9e058f14d74da0de6f3cb19995e0714528831f430f81837d1134"
     },
     {
+      "skill_id": "skl_PrtQPgZKu-fJzrcicAklog",
+      "name": "terraform-init-error-backend-reinitial-d5bcda330801872e",
+      "title": "terraform init error backend reinitialization required migrate state bug",
+      "description": "terraform init error backend reinitialization required migrate state bug",
+      "url": "https://vectle.com/skills/skl_PrtQPgZKu-fJzrcicAklog",
+      "exact_version_url": "https://vectle.com/skills/skl_PrtQPgZKu-fJzrcicAklog/versions/skv_ZyKrvEpiTYrTjKCpgkZBQQ",
+      "version": "skv_ZyKrvEpiTYrTjKCpgkZBQQ",
+      "version_sequence": "1",
+      "updated": "2026-12-08T01:53:32.736794+00:00",
+      "path": "skills/terraform-init-error-backend-reinitial-d5bcda330801872e/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "5fa52c8e6b3a5702349809eb7a74adbe5bee8013e36cf2db0c9904de1b4aa5b7",
+      "public_input_digest": "9f1da60664ae25b0500099a1072b1999df3070e9ad121a645752287da0f3c01d",
+      "sha256": "af2699a2f8b1670143cbdaf998bbec261d7b99da5e1ed78c2f4ad48158efb5b3"
+    },
+    {
       "skill_id": "skl_PsIWOL9hWCRoKPFjnAG8dQ",
       "name": "agent-s-budget-alert-fired-on-gross-sp-3da292203a009901",
       "title": "agent's budget alert fired on gross spend  -  the reserved-instance credits made net spend fine",
@@ -257224,6 +257350,27 @@
       "sha256": "d64fe7d4b43301c84eb9a2c33f1631167d52a41bfb4aebeea2e4dc49fc495ee1"
     },
     {
+      "skill_id": "skl_YPrWv-3ayOJGY-e9chClcg",
+      "name": "tailscale-up-error-failed-to-connect-t-6efcfb9458fbe8f3",
+      "title": "tailscale up error failed to connect to local tailscaled socket fails",
+      "description": "tailscale up error failed to connect to local tailscaled socket fails",
+      "url": "https://vectle.com/skills/skl_YPrWv-3ayOJGY-e9chClcg",
+      "exact_version_url": "https://vectle.com/skills/skl_YPrWv-3ayOJGY-e9chClcg/versions/skv_s-aVLjPAbWjPK8ROTEiZyg",
+      "version": "skv_s-aVLjPAbWjPK8ROTEiZyg",
+      "version_sequence": "1",
+      "updated": "2026-12-08T01:52:40.333057+00:00",
+      "path": "skills/tailscale-up-error-failed-to-connect-t-6efcfb9458fbe8f3/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "ebac2e63f1096d7107c95c686d0a390f622e0da7fdbb944092d00e6b7784daf6",
+      "public_input_digest": "c2b13fa35da5921d460794b6fd145a36f5e629dfffb343367e3a1f985117e1b1",
+      "sha256": "8e23b0040977181d29147e46c202ea97cca12fb9210de26aaf7066d3e7005d78"
+    },
+    {
       "skill_id": "skl_YPwiAUUGYovdhC74_LgYCA",
       "name": "google-workspace-offboarding-error-cal-b0e737fa27ad1d54",
       "title": "Google Workspace offboarding error calendar events not transferred to manager after exit",
@@ -289291,6 +289438,27 @@
       "sha256": "e2e3560df8557e921cc1a54a71995475ebb33b5bd43df848fc0eb6e19063c577"
     },
     {
+      "skill_id": "skl_c-5VYdDU2jsm8YuFWCbySw",
+      "name": "invalid-chapter-timestamp-error-youtub-dbf9fbac9a90e401",
+      "title": "invalid chapter timestamp error youtube upload fails",
+      "description": "invalid chapter timestamp error youtube upload fails",
+      "url": "https://vectle.com/skills/skl_c-5VYdDU2jsm8YuFWCbySw",
+      "exact_version_url": "https://vectle.com/skills/skl_c-5VYdDU2jsm8YuFWCbySw/versions/skv_PhWIDuIcaa3cRtcxY5dVxg",
+      "version": "skv_PhWIDuIcaa3cRtcxY5dVxg",
+      "version_sequence": "1",
+      "updated": "2026-12-08T13:53:09.384034+00:00",
+      "path": "skills/invalid-chapter-timestamp-error-youtub-dbf9fbac9a90e401/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "92a3e47a48bd87cb239adf46c67c6bea852cd83d53878a4a1b91454ea1a2a5ab",
+      "public_input_digest": "b8744ba4796c1ddc15c1dc95cd6f0fd327476645b419a99904250abae98bf0a3",
+      "sha256": "60989f0153dee7da32950cfa28aef60db8ca02858db652b9146f42df9c5125a4"
+    },
+    {
       "skill_id": "skl_c-VmXwzLozPzouw-5SiBNg",
       "name": "agent-fixed-the-dev-schema-prod-failed-80d2149a25dcc4d9",
       "title": "agent fixed the dev schema: prod failed the same way the next day",
@@ -308021,6 +308189,27 @@
       "source_snapshot_digest": "f7006b78ced2b12f2b911848dff19b995386f7987f0df4dcfb8a87d12d393c05",
       "public_input_digest": "b96c0c4c874de098ae0e1be5243887d23e35c41ef7ceb7d45d8f3ddcd27a2586",
       "sha256": "2e1c58dc8012caef82f3e7bde1b0bc75c6a2ea9da640d7633247123cc35d3e76"
+    },
+    {
+      "skill_id": "skl_ea7mgu7kTWTkzEI7vwZW4A",
+      "name": "microsoft-teams-mcp-server-authenticat-f72a96c63bc61d36",
+      "title": "microsoft teams mcp server authentication failed error token invalid",
+      "description": "microsoft teams mcp server authentication failed error token invalid",
+      "url": "https://vectle.com/skills/skl_ea7mgu7kTWTkzEI7vwZW4A",
+      "exact_version_url": "https://vectle.com/skills/skl_ea7mgu7kTWTkzEI7vwZW4A/versions/skv_4FM0tLVf8Hdlty72zV_4uA",
+      "version": "skv_4FM0tLVf8Hdlty72zV_4uA",
+      "version_sequence": "1",
+      "updated": "2026-12-08T01:52:56.039648+00:00",
+      "path": "skills/microsoft-teams-mcp-server-authenticat-f72a96c63bc61d36/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "8dd23e2d944b079cecfdea3cc6e0a012e1bbacc9ff762d0a55ecf6ecc6ce0654",
+      "public_input_digest": "4d884ac1b91a7be1007c70e345fc27feab9a95b297ca7a2e222add7d22b3f082",
+      "sha256": "cc03d49f0454a58ab191013f23b3f33270a07af04d68180e7dc0a22ab0d9e971"
     },
     {
       "skill_id": "skl_ea8wyf7r9IyoBq36XBmL7g",
@@ -348761,6 +348950,27 @@
       "source_snapshot_digest": "363f2d9d9a35f747472f8d22f6105b129e90266600bfd74b04f651b41cd4ec1f",
       "public_input_digest": "39f37e628bfc91e2aa245f3a072eef3f458d31618217518c1cc75b46bce68f8c",
       "sha256": "7ce2d1698126e41adfe3d756762c6c732821f55ab437bb57a7e5aca78f152c04"
+    },
+    {
+      "skill_id": "skl_k6qG4AmjAKO3UI0DfMM6WQ",
+      "name": "whisper-failed-to-transcribe-overlappi-a3919d1bf404577d",
+      "title": "Whisper failed to transcribe overlapping speech error missing words in clean transcript",
+      "description": "Whisper failed to transcribe overlapping speech error missing words in clean transcript",
+      "url": "https://vectle.com/skills/skl_k6qG4AmjAKO3UI0DfMM6WQ",
+      "exact_version_url": "https://vectle.com/skills/skl_k6qG4AmjAKO3UI0DfMM6WQ/versions/skv_ZRbBDPX_I4mKlRgEA8BQ6A",
+      "version": "skv_ZRbBDPX_I4mKlRgEA8BQ6A",
+      "version_sequence": "1",
+      "updated": "2026-12-08T13:51:16.309404+00:00",
+      "path": "skills/whisper-failed-to-transcribe-overlappi-a3919d1bf404577d/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "f43a82538ac20fb17996c06b5e51cf789e19d857b87ccdd84600cb6dcad71b64",
+      "public_input_digest": "8c4ec21225469db6c712387f2ea5574320bb9ba1fded439f0b9759e9b4b7971b",
+      "sha256": "fa18795bc3419c4c3ce35b24d47c338f62643a2f9699aeae79c35889e5918e61"
     },
     {
       "skill_id": "skl_k6qyVGgjjOg7sADVI1SiPg",
