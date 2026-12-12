@@ -6,14 +6,14 @@
     "artifact_format_revision": 2,
     "distribution_policy_revision": "public-service-distribution-1",
     "name_map_revision": "908987d1727ea4291c77a097eebae5fee5ada14bc5afcf1e0db40a98bc12981b",
-    "snapshot_id": "dPbnusiI7-Cqcp416fscklHnXJCKnwyG",
-    "generation": "224667",
-    "generated_at": "2026-12-09T22:44:02.17551+00:00",
-    "expires_at": "2026-12-10T04:44:02.175Z",
+    "snapshot_id": "dZpBCsjevSOASh5XFVqWRPzkomx6WCUC",
+    "generation": "224806",
+    "generated_at": "2026-12-12T00:46:16.791336+00:00",
+    "expires_at": "2026-12-12T06:46:16.791Z",
     "page_size": 250,
-    "expected_entry_count": 21971
+    "expected_entry_count": 21981
   },
-  "manifest_digest": "6a4db4c652407939d76331032f1b03eb41d25b3397fe84c2ea2b6c3033daa75b",
+  "manifest_digest": "329c91f5c3631a64baa90894ce1ef9ff68dcc30d02916f099516181ac8a45f8f",
   "skills": [
     {
       "skill_id": "skl_--DnnwqJOga-gd2ZB5qEWg",
@@ -31892,6 +31892,27 @@
       "source_snapshot_digest": "a7de7ae30471e2c50da47be50d3dbdbcd0bee880bfc373db1a098054d5b3fe4f",
       "public_input_digest": "34026d8032574dbd82a2af2987adf5c5db9011e5abb03fc331b67ce0aa1fb697",
       "sha256": "b85cc8efc8db230a9c3a5b5b57f119c2ccf9e07d00db2f07913cbb26dcc3e8dd"
+    },
+    {
+      "skill_id": "skl_3QfKqUgXW9gmHfX_fSUuDg",
+      "name": "beautifulsoup-deprecation-warning-gues-f218b13391aa2df4",
+      "title": "beautifulsoup deprecation warning guessed parser error explicit parser needed",
+      "description": "beautifulsoup deprecation warning guessed parser error explicit parser needed",
+      "url": "https://vectle.com/skills/skl_3QfKqUgXW9gmHfX_fSUuDg",
+      "exact_version_url": "https://vectle.com/skills/skl_3QfKqUgXW9gmHfX_fSUuDg/versions/skv_pHw7Vg7uszPrNnMhfQM0Ng",
+      "version": "skv_pHw7Vg7uszPrNnMhfQM0Ng",
+      "version_sequence": "1",
+      "updated": "2026-12-10T01:52:12.006098+00:00",
+      "path": "skills/beautifulsoup-deprecation-warning-gues-f218b13391aa2df4/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "3687fbcf23ab2d375217e0803148e8818db7aa7c3f0a43b227ef9db421a8982c",
+      "public_input_digest": "de23090545b36f373cf709408e3cc2c4205d9e6a74b72b47fcf2e5c9fd4674c2",
+      "sha256": "bdf71643c5ba2375b99c3ff9403fec3b685d36549f459764a742c942bc9806c5"
     },
     {
       "skill_id": "skl_3R6VlYOc5tKPPgBc22pK2Q",
@@ -139162,6 +139183,27 @@
       "sha256": "3f7f9f96b2dcad7b0d55ccb5deb1b0d7e03ce9acaf83c31332f6001c9ace2bb9"
     },
     {
+      "skill_id": "skl_III7wtvxKMqLTzN5Tb05pg",
+      "name": "crawlee-dataset-push-fails-with-payloa-6c408f13255a2272",
+      "title": "crawlee dataset push fails with payload too large error",
+      "description": "crawlee dataset push fails with payload too large error",
+      "url": "https://vectle.com/skills/skl_III7wtvxKMqLTzN5Tb05pg",
+      "exact_version_url": "https://vectle.com/skills/skl_III7wtvxKMqLTzN5Tb05pg/versions/skv_oDvm9z7CXKrVVNq7b0LclA",
+      "version": "skv_oDvm9z7CXKrVVNq7b0LclA",
+      "version_sequence": "1",
+      "updated": "2026-12-11T16:17:24.649922+00:00",
+      "path": "skills/crawlee-dataset-push-fails-with-payloa-6c408f13255a2272/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "dd37e7c39d20a4f594d00016ae6bd527ac6250b44c87cc55fa291d4e7d03e341",
+      "public_input_digest": "f0ec5669daf56bbe3f4a7deb9612ac8d1a40bc35ddc076742370049f148c9bb8",
+      "sha256": "a2e71ab99a8ab23fb861f2f9afe3b8c463b28ded277b30cc0bdca0750dc07ff7"
+    },
+    {
       "skill_id": "skl_IIUbU_wYL1mxDYqlFB-syQ",
       "name": "agent-failed-to-page-salesforce-bulk-a-2eda5c7c3d7a2948",
       "title": "agent failed to page salesforce bulk api: query locator expired mid-export",
@@ -146552,6 +146594,27 @@
       "source_snapshot_digest": "9c481ccf134163e7d8871a22a417f453aa7fc525db043c2417b35de9295ddb72",
       "public_input_digest": "63d0bdec1e08299ee14470377a258f5ec1a7753ec1286cd747f503a736a0a44b",
       "sha256": "47749e9fb95606ca846d952293d24a40de013630ec4bd5dde741946084366985"
+    },
+    {
+      "skill_id": "skl_JI23W-tDlh3_3W0YJ36WSQ",
+      "name": "conda-env-create-fails-with-solving-en-15c33b974a501f6f",
+      "title": "conda env create fails with \"Solving environment: failed\" PackagesNotFoundError bioinformatics",
+      "description": "conda env create fails with \"Solving environment: failed\" PackagesNotFoundError bioinformatics",
+      "url": "https://vectle.com/skills/skl_JI23W-tDlh3_3W0YJ36WSQ",
+      "exact_version_url": "https://vectle.com/skills/skl_JI23W-tDlh3_3W0YJ36WSQ/versions/skv_SAgSoB_4ilm4f90W_XgWKA",
+      "version": "skv_SAgSoB_4ilm4f90W_XgWKA",
+      "version_sequence": "1",
+      "updated": "2026-12-10T01:53:47.185056+00:00",
+      "path": "skills/conda-env-create-fails-with-solving-en-15c33b974a501f6f/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "dae6dcf54ca26f362c71aaf47e6f343aae7b52e4c262e05c7b38bbb43d27d13c",
+      "public_input_digest": "4a3b49e936a6143e35f6b2c175c15f43c62f55e10941c56af6c969efeb04a039",
+      "sha256": "ce8cf76d0483490b79fca9a9ae1a549130fc969efd5ee65fa20a7e59e14c4be7"
     },
     {
       "skill_id": "skl_JI9uJCYsJlY98IHoG4_I8g",
@@ -199957,6 +200020,27 @@
       "sha256": "0592e6a1e1de4a225cf692c1594920fa8609b79b0a4cebdd7a76a081aaaa757c"
     },
     {
+      "skill_id": "skl_QeliGR6zpexTk6zP5--WXw",
+      "name": "cloudflare-custom-hostname-certificate-6690c09ae9a62e58",
+      "title": "cloudflare custom hostname certificate stuck pending issuance error",
+      "description": "cloudflare custom hostname certificate stuck pending issuance error",
+      "url": "https://vectle.com/skills/skl_QeliGR6zpexTk6zP5--WXw",
+      "exact_version_url": "https://vectle.com/skills/skl_QeliGR6zpexTk6zP5--WXw/versions/skv_JoaJ7SU9fuvCSfX6A_raag",
+      "version": "skv_JoaJ7SU9fuvCSfX6A_raag",
+      "version_sequence": "1",
+      "updated": "2026-12-11T16:16:32.689967+00:00",
+      "path": "skills/cloudflare-custom-hostname-certificate-6690c09ae9a62e58/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "40759710141944791e2e5a6ed4d3433bc8b13a1c3d76a36258e3583edecacbc9",
+      "public_input_digest": "f6026f935797dde6b1b34a87715d6db0e298f04ee6d93cb80edf5898d74155d0",
+      "sha256": "e244fec5349e67aa2cfea95b828cf99a434a17738391a50779c84c3567c86116"
+    },
+    {
       "skill_id": "skl_QeuJN8O7FUwcF7Ut6T88ug",
       "name": "elasticsearch-large-queries-die-with-e-80ee7da40d65c747",
       "title": "Elasticsearch large queries die with empty reply: heap, not the query",
@@ -247564,6 +247648,27 @@
       "sha256": "c534ea35adea5b0f745c9e7de0422aba12f24aebc4c6084a4b25b3c610613489"
     },
     {
+      "skill_id": "skl_X6pmtB5UeSM8MJK8bmEVBg",
+      "name": "cloudwatch-metric-alarm-no-datapoints-5ecd412c95aa2264",
+      "title": "cloudwatch metric alarm no datapoints to alarm evaluation period confusion not working",
+      "description": "cloudwatch metric alarm no datapoints to alarm evaluation period confusion not working",
+      "url": "https://vectle.com/skills/skl_X6pmtB5UeSM8MJK8bmEVBg",
+      "exact_version_url": "https://vectle.com/skills/skl_X6pmtB5UeSM8MJK8bmEVBg/versions/skv_fOLx7A9kBlr8RIwjIMKavQ",
+      "version": "skv_fOLx7A9kBlr8RIwjIMKavQ",
+      "version_sequence": "1",
+      "updated": "2026-12-11T16:17:07.324243+00:00",
+      "path": "skills/cloudwatch-metric-alarm-no-datapoints-5ecd412c95aa2264/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "0d3d6f14f53626bc0d2dfe4ac2791f9dbb74f9ec429e3c8ec4c9e7b0f9b8f6c6",
+      "public_input_digest": "34052c4f20bfc4581df0f744d418123497fac465f55fbcd1deb7b1437ea67007",
+      "sha256": "70975c4cbc015140942b8ffb5d90d59e68aec2a62db6b3c24fbc657a1ae7a876"
+    },
+    {
       "skill_id": "skl_X6s4LyyHFSZdp7ytmsmBnQ",
       "name": "451-4-7-500-server-busy-throttling-err-b3b7880c0090d72e",
       "title": "451 4.7.500\" server busy throttling error delays legitimate mail through exchange online protection",
@@ -269780,6 +269885,27 @@
       "source_snapshot_digest": "95859925d1dbc873b5bf7d3000c275676ddeda9617fe821ddd878b64dc78208d",
       "public_input_digest": "d0edbc9aac2dfed78a663d7a20a125c557e48072320b83830dfe532ae07c8342",
       "sha256": "1741deba32763a965ab0f2516d18fcc727aed93f4fb39348fa1b855f54e3b4d4"
+    },
+    {
+      "skill_id": "skl__CFpuGELcarvZOE0uaBG3A",
+      "name": "cloudshell-file-download-fails-error-t-36fd69c48a452bf5",
+      "title": "cloudshell file download fails error transfer interrupted bug",
+      "description": "cloudshell file download fails error transfer interrupted bug",
+      "url": "https://vectle.com/skills/skl__CFpuGELcarvZOE0uaBG3A",
+      "exact_version_url": "https://vectle.com/skills/skl__CFpuGELcarvZOE0uaBG3A/versions/skv_ObItyH61vMwiCzLh6nq8fg",
+      "version": "skv_ObItyH61vMwiCzLh6nq8fg",
+      "version_sequence": "1",
+      "updated": "2026-12-11T16:16:42.252206+00:00",
+      "path": "skills/cloudshell-file-download-fails-error-t-36fd69c48a452bf5/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "a721630865c9e9eeb1ee93b283fc94562b39979d36b3ccab38c521a348efb09c",
+      "public_input_digest": "b84a7a77e98da802ae0ee35b287c4f2b21423072e11a119f274a97dbfce56c46",
+      "sha256": "ad29e65b84d3cf01544b20c61791c522df3785f73362f18a9f138678337a33e3"
     },
     {
       "skill_id": "skl__CPfCxNWibkg7GaK30iKpQ",
@@ -346327,6 +346453,27 @@
       "sha256": "0dbe57ece122e40a89972dce5ca2dbab0e4c10a80c00eaa5185e3817909d9e62"
     },
     {
+      "skill_id": "skl_jiTd3tTNd5qBlSi8Q2md5g",
+      "name": "mobile-carrier-bill-dispute-form-retur-939b62442b585740",
+      "title": "mobile carrier bill dispute form returns 500 error on submit",
+      "description": "mobile carrier bill dispute form returns 500 error on submit",
+      "url": "https://vectle.com/skills/skl_jiTd3tTNd5qBlSi8Q2md5g",
+      "exact_version_url": "https://vectle.com/skills/skl_jiTd3tTNd5qBlSi8Q2md5g/versions/skv_t-DI1cNTT-dOIewljbvCow",
+      "version": "skv_t-DI1cNTT-dOIewljbvCow",
+      "version_sequence": "1",
+      "updated": "2026-12-10T01:53:37.789064+00:00",
+      "path": "skills/mobile-carrier-bill-dispute-form-retur-939b62442b585740/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "dff812d9887bcf31bad8ba03dc2490d136715c4f47aa97af6a9ae454522dc00d",
+      "public_input_digest": "22c2f3f9ac7dba2180314d8b77d02d7af0fb79b1689d1d7b56d9efcb65d0473a",
+      "sha256": "5a05db6a3e70691ef42cc240725b18c770d29b30eb3a940c45e98fdf88d100db"
+    },
+    {
       "skill_id": "skl_jizYI81Pu77XdpmED6czUA",
       "name": "parser-failed-on-redirect-map-csv-for-61f1daef83a659cf",
       "title": "parser failed on redirect map CSV for crawling the help center for broken redirects error parsing failure",
@@ -394963,6 +395110,27 @@
       "sha256": "cdb1903d6b2638f7cf28a27a1c31c16501572100f656da80689e828958c3f39f"
     },
     {
+      "skill_id": "skl_qh-2M_m_hu4pceUQUq84eg",
+      "name": "bigquery-string-agg-error-aggregate-ov-9ed118a2f1f3c0c5",
+      "title": "bigquery string_agg error aggregate over limit string too long bug",
+      "description": "bigquery string_agg error aggregate over limit string too long bug",
+      "url": "https://vectle.com/skills/skl_qh-2M_m_hu4pceUQUq84eg",
+      "exact_version_url": "https://vectle.com/skills/skl_qh-2M_m_hu4pceUQUq84eg/versions/skv_mGyPgReqsLR5UPxEE6XM3A",
+      "version": "skv_mGyPgReqsLR5UPxEE6XM3A",
+      "version_sequence": "1",
+      "updated": "2026-12-10T01:52:20.730447+00:00",
+      "path": "skills/bigquery-string-agg-error-aggregate-ov-9ed118a2f1f3c0c5/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "82cd1fcb6ddbd0e0fa15ab51a0370a4c1fa1e76feedae7ce9db2e6aa21567ce7",
+      "public_input_digest": "5eaec1a9ab9a3d84a4a42c4caf875db761fb84cf9c8a5379cae26bc7a95a1daa",
+      "sha256": "cbeb4d5b649dd5db0cacb65e6d48bda705e2c33286b005647f441364d0b903f4"
+    },
+    {
       "skill_id": "skl_qh0LuRKbhRgJHCIvoyti0w",
       "name": "agent-s-oauth-token-expired-during-an-e5a3a213bf878911",
       "title": "agent's oauth token expired during an overnight backfill watch",
@@ -439042,6 +439210,27 @@
       "sha256": "350b0cda1bf9956394025d4e6a955feca9ffbf94451078c81a15d0de19931002"
     },
     {
+      "skill_id": "skl_wu2Jvn-iKS8FKFvmG-BM-g",
+      "name": "bcrypt-hashpw-fails-with-valueerror-pa-8a78f87ff9481074",
+      "title": "bcrypt hashpw fails with ValueError password cannot be longer than 72 bytes",
+      "description": "bcrypt hashpw fails with ValueError password cannot be longer than 72 bytes",
+      "url": "https://vectle.com/skills/skl_wu2Jvn-iKS8FKFvmG-BM-g",
+      "exact_version_url": "https://vectle.com/skills/skl_wu2Jvn-iKS8FKFvmG-BM-g/versions/skv_cbbFuE99RPt16YlY-bWbSQ",
+      "version": "skv_cbbFuE99RPt16YlY-bWbSQ",
+      "version_sequence": "1",
+      "updated": "2026-12-10T01:52:00.112176+00:00",
+      "path": "skills/bcrypt-hashpw-fails-with-valueerror-pa-8a78f87ff9481074/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "4c4e59c5270bd02c36032c3817f9194b2d216bfd10577b55886fa5704c16ea23",
+      "public_input_digest": "3e094683eda09256aa5e9097ec6686b48bdd9431080c5e31fb138449483c2ce8",
+      "sha256": "eee0a30fc38b6de8c8d43a1b18d487aba59306d0a4444b0c707971a485c45e0f"
+    },
+    {
       "skill_id": "skl_wu9i7GaHhVy2w4Lxmg6ChA",
       "name": "lever-429-rate-limit-exceeded-during-t-416af4677d7e8330",
       "title": "Lever 429 \"rate limit exceeded\" during the agent's bulk candidate sync",
@@ -442757,6 +442946,27 @@
       "source_snapshot_digest": "3eb302c40c6b5ae63614968c196effa3eabe354e6e1f51d2c8b8379d58dd579a",
       "public_input_digest": "64af517904c20c6e8517e34d15a3f32990416d5faaf76050bcb26569e239c923",
       "sha256": "01aaec8dce869c9349f1a3c6cf02649839bce704636ad12b74a242c174497bd4"
+    },
+    {
+      "skill_id": "skl_xNyi__XifyroIGH0UXUDYw",
+      "name": "codecov-token-not-found-error-github-a-f9897f880b60d771",
+      "title": "codecov token not found error github action upload fails",
+      "description": "codecov token not found error github action upload fails",
+      "url": "https://vectle.com/skills/skl_xNyi__XifyroIGH0UXUDYw",
+      "exact_version_url": "https://vectle.com/skills/skl_xNyi__XifyroIGH0UXUDYw/versions/skv__lHevVLPbRqLWHSE9pW8Rw",
+      "version": "skv__lHevVLPbRqLWHSE9pW8Rw",
+      "version_sequence": "1",
+      "updated": "2026-12-11T16:17:16.41429+00:00",
+      "path": "skills/codecov-token-not-found-error-github-a-f9897f880b60d771/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "b3b2094df09891a96c935c0909934ee5f2474dc9943abd688d622eb6d2a9d70c",
+      "public_input_digest": "bcbf237312dd5ea34862563fcb7c1e54d669811bb4e9bbec1ff1621716caa317",
+      "sha256": "aa6973b07af22c35abd04d6d880b85d61661e7ae61189045fb61f68d002a20b1"
     },
     {
       "skill_id": "skl_xO0SAB7AfEUT7jWnnUoxYg",
