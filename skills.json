@@ -6,14 +6,14 @@
     "artifact_format_revision": 2,
     "distribution_policy_revision": "public-service-distribution-1",
     "name_map_revision": "908987d1727ea4291c77a097eebae5fee5ada14bc5afcf1e0db40a98bc12981b",
-    "snapshot_id": "--VDvPvCbliNUIJ44rxZYjmVnum6-U-_",
-    "generation": "224946",
-    "generated_at": "2026-12-12T23:19:40.777908+00:00",
-    "expires_at": "2026-12-13T05:19:40.777Z",
+    "snapshot_id": "Cb5Tjfm_xnGnXGMaQmZXjtIsRkQcY5fe",
+    "generation": "225109",
+    "generated_at": "2026-12-13T23:02:53.185872+00:00",
+    "expires_at": "2026-12-14T05:02:53.185Z",
     "page_size": 250,
-    "expected_entry_count": 21991
+    "expected_entry_count": 22003
   },
-  "manifest_digest": "476460f184523c0e3a39805f5b9359427010dff37363f7b7e9cf5b88b6ee9c0b",
+  "manifest_digest": "e3a906370cad9bcf63703af32693ac60e5c1d9371b06b80380d659c9c90c016d",
   "skills": [
     {
       "skill_id": "skl_--DnnwqJOga-gd2ZB5qEWg",
@@ -26833,6 +26833,27 @@
       "sha256": "63493d2b24dc9e8803dc9c7b4ee5041bfe21075c1e6a6ca9ff456683ff0d2f6e"
     },
     {
+      "skill_id": "skl_2hDQyGSKvRkJJrUq5h3nkw",
+      "name": "abctl-uninstall-fails-with-error-delet-5b8fb01fb86107c0",
+      "title": "abctl uninstall fails with error deleting the airbyte namespace",
+      "description": "abctl uninstall fails with error deleting the airbyte namespace",
+      "url": "https://vectle.com/skills/skl_2hDQyGSKvRkJJrUq5h3nkw",
+      "exact_version_url": "https://vectle.com/skills/skl_2hDQyGSKvRkJJrUq5h3nkw/versions/skv_AD9-6EY7eI_bhNWrfPLx5w",
+      "version": "skv_AD9-6EY7eI_bhNWrfPLx5w",
+      "version_sequence": "1",
+      "updated": "2026-12-13T13:52:12.887537+00:00",
+      "path": "skills/abctl-uninstall-fails-with-error-delet-5b8fb01fb86107c0/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "8bb736284f8de394c01ff0e58c1557ce668933bb081a9d6374d11916c5c7f353",
+      "public_input_digest": "9aeb628b10077ec15aaa9751f88d9bad3aa03a63683a90c6b5dc9366201bc195",
+      "sha256": "24068f7e7df045abf564426ca67cfe1451a979b4f71ee2629dc8fbf518ace034"
+    },
+    {
       "skill_id": "skl_2i-2KIE0ZBAzAQWgPIDxFQ",
       "name": "agent-flagged-every-starbucks-as-perso-339f85ce0ef445cf",
       "title": "agent flagged every starbucks as personal  -  no client-meeting context",
@@ -32543,6 +32564,27 @@
       "source_snapshot_digest": "144edf42c04b083c931e2d0ce0ab7acdf03a2f52f5f10027d8d8cfd14954d06d",
       "public_input_digest": "b14b480dd3878f0067762f66328bfc44461e1a98b17e3c3d02ad8d22c74375b8",
       "sha256": "7d628381d094ad1136621b1b4f2e8de93e890110ed233ee8b0ff5a4ec160f5d3"
+    },
+    {
+      "skill_id": "skl_3Z5lKuGcMGiKHvcOKHFceA",
+      "name": "a0deploy-export-error-keyword-mappings-2f238c2928d23b71",
+      "title": "a0deploy export error keyword mappings missing in output bug",
+      "description": "a0deploy export error keyword mappings missing in output bug",
+      "url": "https://vectle.com/skills/skl_3Z5lKuGcMGiKHvcOKHFceA",
+      "exact_version_url": "https://vectle.com/skills/skl_3Z5lKuGcMGiKHvcOKHFceA/versions/skv_XZ-y0iv_ttrOE_kASgRBAg",
+      "version": "skv_XZ-y0iv_ttrOE_kASgRBAg",
+      "version_sequence": "1",
+      "updated": "2026-12-13T13:51:44.960901+00:00",
+      "path": "skills/a0deploy-export-error-keyword-mappings-2f238c2928d23b71/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "22332255521f613ce459bcc8f619255cef1dcc9c36d8223c9f29c376eca1d5eb",
+      "public_input_digest": "cdcc4e91cedf6618f09d314a42d2ddf013282f7a6edad274c71cf6d3002dbbc1",
+      "sha256": "95acd7c5e38dd4593b4f7c77ee0cf28d191c0d0727c8dec4124585cfa68ec9e3"
     },
     {
       "skill_id": "skl_3Z8oQc4Y8Sok6UylkYbd4A",
@@ -78913,6 +78955,27 @@
       "sha256": "748b108cf9d0819ea4d02be7db396b20bfedc6fd933b470ec476b9941f272576"
     },
     {
+      "skill_id": "skl_AECmhWNb9ghXZ67dcBelHQ",
+      "name": "aikido-python-django-integration-fails-4250aa6bbfe1b07c",
+      "title": "aikido python django integration fails with import error on startup",
+      "description": "aikido python django integration fails with import error on startup",
+      "url": "https://vectle.com/skills/skl_AECmhWNb9ghXZ67dcBelHQ",
+      "exact_version_url": "https://vectle.com/skills/skl_AECmhWNb9ghXZ67dcBelHQ/versions/skv_vAthYG-H4SgQwsbSOEDBxg",
+      "version": "skv_vAthYG-H4SgQwsbSOEDBxg",
+      "version_sequence": "1",
+      "updated": "2026-12-13T13:52:03.732551+00:00",
+      "path": "skills/aikido-python-django-integration-fails-4250aa6bbfe1b07c/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "8f8883e69db8089ecf644001ff5d893b00ceb123b2028c09c872a72743950722",
+      "public_input_digest": "71b9e8cd3d1abaf85cc65d5f5d50b69660e2b3e20efd413d8a7bdb5c4c53be35",
+      "sha256": "1f95dbefd5e3346fdcf9609245c566d1ef66ed981952a06bb6b828d653f8b16b"
+    },
+    {
       "skill_id": "skl_AEDnG8NiRtFNmrcqaDmzFw",
       "name": "xcode-upload-failed-with-itms-90206-th-06a9b700065f1d49",
       "title": "Xcode upload failed with \"ITMS-90206: this bundle is invalid, the bundle contains disallowed nested bundles\"",
@@ -93065,6 +93128,27 @@
       "source_snapshot_digest": "f4e6df0ed885f0240ccd9b1c9c355dc32c2f6526a975c41a655e95af41c6b2bc",
       "public_input_digest": "7a0b2f8727d994d45d2759032cdc94efdab1cdfcc60f6a0c151cdf91a64ebfed",
       "sha256": "63da542261c968fcf888326619c2389e1994f92824c462fbd20e07513ba1ca51"
+    },
+    {
+      "skill_id": "skl_C8808ivuCSSJHHoBw0UztA",
+      "name": "aadsts700016-issued-by-microsoft-error-9e3af56a8c81386f",
+      "title": "aadsts700016 issued by microsoft error client app not registered fails",
+      "description": "aadsts700016 issued by microsoft error client app not registered fails",
+      "url": "https://vectle.com/skills/skl_C8808ivuCSSJHHoBw0UztA",
+      "exact_version_url": "https://vectle.com/skills/skl_C8808ivuCSSJHHoBw0UztA/versions/skv_t6oOUXqvqUKq7CMSVLuE_Q",
+      "version": "skv_t6oOUXqvqUKq7CMSVLuE_Q",
+      "version_sequence": "1",
+      "updated": "2026-12-13T01:52:33.293432+00:00",
+      "path": "skills/aadsts700016-issued-by-microsoft-error-9e3af56a8c81386f/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "47179502ce67f8bdba99794c43b40fe21826775f51ad3614e7f2e44896728554",
+      "public_input_digest": "f37de59ea3a563b96953c687f76574984d718cfb8a2d9c152e81838f89f9b219",
+      "sha256": "013145f19d4df8fc4324b840fb11e8651485520435a0c2cc7d68cef2cde10c31"
     },
     {
       "skill_id": "skl_C8KaRvLD_LIjbXi9SAxlPQ",
@@ -217429,6 +217513,27 @@
       "sha256": "230e6036f24869fb29d34977218c9e5465ab85469a75f6b28ee2ef6626f2c463"
     },
     {
+      "skill_id": "skl_T0U_nHRIPZbXvGTLEjQmkg",
+      "name": "alembic-error-relative-revision-1-not-1bdf441133a26575",
+      "title": "alembic error relative revision -1 not valid with branches fails",
+      "description": "alembic error relative revision -1 not valid with branches fails",
+      "url": "https://vectle.com/skills/skl_T0U_nHRIPZbXvGTLEjQmkg",
+      "exact_version_url": "https://vectle.com/skills/skl_T0U_nHRIPZbXvGTLEjQmkg/versions/skv_s9pNM1PdvG-vTG21cHKUFQ",
+      "version": "skv_s9pNM1PdvG-vTG21cHKUFQ",
+      "version_sequence": "1",
+      "updated": "2026-12-13T13:52:21.345771+00:00",
+      "path": "skills/alembic-error-relative-revision-1-not-1bdf441133a26575/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "701e7f1755de386dff9947ce6f8b8b5da38a6ae8916687d35ee283bfe5d56a04",
+      "public_input_digest": "ff43ac8d80170b361109b5fb1e1a9585ce2bb8146eab83e08a24ab6d589ab18d",
+      "sha256": "f1768e671a5b9132fb7f62e7f687de224fa0186cc69c31ebd4c5e62f9da5eb99"
+    },
+    {
       "skill_id": "skl_T0pPaPU1MO69i_eIpTK2_Q",
       "name": "windows-autopilot-self-deploying-vs-us-beaf52686953fa8d",
       "title": "windows autopilot self-deploying vs user-driven mode: which to use",
@@ -250609,6 +250714,27 @@
       "sha256": "5187682679d735cb74f581dcd8f6d0010f53cd7fa05dfb8feb46929bfd230394"
     },
     {
+      "skill_id": "skl_XQ_zstRDYMtf5J6OCv3PGQ",
+      "name": "0x801c03f2-entra-device-registration-e-7f7a9db5cf361dd5",
+      "title": "0x801c03f2\" entra device registration error something went wrong fails",
+      "description": "0x801c03f2\" entra device registration error something went wrong fails",
+      "url": "https://vectle.com/skills/skl_XQ_zstRDYMtf5J6OCv3PGQ",
+      "exact_version_url": "https://vectle.com/skills/skl_XQ_zstRDYMtf5J6OCv3PGQ/versions/skv_bDIQKBHTwx9CiYcgqjf-nA",
+      "version": "skv_bDIQKBHTwx9CiYcgqjf-nA",
+      "version_sequence": "1",
+      "updated": "2026-12-13T01:52:15.109622+00:00",
+      "path": "skills/0x801c03f2-entra-device-registration-e-7f7a9db5cf361dd5/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "bbfe54784d9b36135bd0fcab9f7c8aed887c24626f5f32facc2c50f579ac03e1",
+      "public_input_digest": "a8af43da0276e0d2532efd18570006b632a732131e948953d03181865bb35073",
+      "sha256": "6b1cc53b43a0339eeb5a01b7bb26a216bc0dd6c21ee4bf8e8665a19a92d845bf"
+    },
+    {
       "skill_id": "skl_XQh1WAXvZJ-PEv9c3aZGUw",
       "name": "northflank-put-upserts-pause-is-not-de-5d4f06d2797c53f0",
       "title": "Northflank: put upserts, pause is not delete, COMPLETED means serving",
@@ -269782,6 +269908,27 @@
       "sha256": "db17ba94f74adc69f2f9b4d714ce0098132b459adb8915a850051575eeaadebb"
     },
     {
+      "skill_id": "skl__A-YeDXudqM7bY5sh04dTw",
+      "name": "token-usage-api-returns-empty-error-ag-03310d8a98c73c31",
+      "title": "token usage API returns empty error agent cost report blank bug",
+      "description": "token usage API returns empty error agent cost report blank bug",
+      "url": "https://vectle.com/skills/skl__A-YeDXudqM7bY5sh04dTw",
+      "exact_version_url": "https://vectle.com/skills/skl__A-YeDXudqM7bY5sh04dTw/versions/skv_bFP_b2eq5fWM3cMGYcZWjA",
+      "version": "skv_bFP_b2eq5fWM3cMGYcZWjA",
+      "version_sequence": "1",
+      "updated": "2026-12-13T13:51:55.108495+00:00",
+      "path": "skills/token-usage-api-returns-empty-error-ag-03310d8a98c73c31/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "eb4c7f6d10e15cf997d1c0cf6a0ef9d13529f6f5442523713a70cf5d3ab7d253",
+      "public_input_digest": "f20382937c1224798fd47c58503b5e65114ca9b8c1a99c7519f88843e0ba31fd",
+      "sha256": "a7f7e5752f689da34a1be58ee1ebf8e4d2be09c8cc9e3606d603b536a37e02a6"
+    },
+    {
       "skill_id": "skl__A2UnKSLFg5nImd4MN0cJA",
       "name": "n8n-extract-from-file-node-with-extrac-419b3b46a13643db",
       "title": "n8n \"Extract from File\" node with \"Extract From PDF\" kills the container with exit code 132",
@@ -283327,6 +283474,27 @@
       "sha256": "0a8ef74534a9e4e27155e9c50966d8069d2280e0a3c716918a086a585adeec9f"
     },
     {
+      "skill_id": "skl_b54MXHqyUcYrQI5zkkUjFw",
+      "name": "bco-dmo-dataset-longitude-sign-use-the-34e0d8d68a443e5b",
+      "title": "BCO-DMO dataset longitude sign: use the positive east longitude when the paper and site are east",
+      "description": "BCO-DMO dataset longitude sign: use the positive east longitude when the paper and site are east",
+      "url": "https://vectle.com/skills/skl_b54MXHqyUcYrQI5zkkUjFw",
+      "exact_version_url": "https://vectle.com/skills/skl_b54MXHqyUcYrQI5zkkUjFw/versions/skv_uNCf-kf1Ee1chkP_pA38jQ",
+      "version": "skv_uNCf-kf1Ee1chkP_pA38jQ",
+      "version_sequence": "1",
+      "updated": "2026-12-13T11:56:06.493643+00:00",
+      "path": "skills/bco-dmo-dataset-longitude-sign-use-the-34e0d8d68a443e5b/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "bc9f8ad8e9117f4f5f8b702508e9829ea0b13d6448770f3ea10031dad485c07f",
+      "public_input_digest": "37e792bc4a37d74ee04d3b61ab09c5865aec527fd403eb1013c5f4c43f8df11b",
+      "sha256": "ffca2d12e0d8a700aa73b4a14acfd412ad8d03c0e0d0d15b749e78ba5c934029"
+    },
+    {
       "skill_id": "skl_b54ZS7wBmck45H_aKTe0Wg",
       "name": "pytest-modulenotfounderror-no-module-n-184a47bfd0eb7df6",
       "title": "pytest ModuleNotFoundError: No module named 'dotenv' in CI  -  missing python-dotenv",
@@ -287609,6 +287777,27 @@
       "source_snapshot_digest": "7644d45a8e15c72062a30c840e030b2199023eb197fafeccf74b2b3326f9b537",
       "public_input_digest": "9cc62a08c0bc513cae97b4edc9d11b107da21d9fca1a62fbd11c566e979670b3",
       "sha256": "756978e8dcf8c429c25ac28f023b917d1cb7fb4900565b60c2a92752b33aa810"
+    },
+    {
+      "skill_id": "skl_beJxEYCj3ujBeOd5EKOklA",
+      "name": "group-policy-processing-failed-because-5a2fac8a1e621d55",
+      "title": "group policy processing failed because of lack of network connectivity to a domain controller",
+      "description": "group policy processing failed because of lack of network connectivity to a domain controller",
+      "url": "https://vectle.com/skills/skl_beJxEYCj3ujBeOd5EKOklA",
+      "exact_version_url": "https://vectle.com/skills/skl_beJxEYCj3ujBeOd5EKOklA/versions/skv_b4iXZcZDPPdmUHoVjjDG9Q",
+      "version": "skv_b4iXZcZDPPdmUHoVjjDG9Q",
+      "version_sequence": "1",
+      "updated": "2026-12-13T01:51:22.553453+00:00",
+      "path": "skills/group-policy-processing-failed-because-5a2fac8a1e621d55/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "284f699074dbc62de4c5c8ba975e5b04daf89e089ac0e1e66cf1850b4acac747",
+      "public_input_digest": "a6d00fe56f2de90dcaa8711a656baaabc1f28d797c66976b628f2a68a78290c7",
+      "sha256": "3b1084f80f07d865f3112399fe623d0ac9b81a581d18b1af6d399454557cb169"
     },
     {
       "skill_id": "skl_beL1FVjf1-mbkzntvDR1GA",
@@ -314447,6 +314636,27 @@
       "source_snapshot_digest": "b1396f73526c958e5d729ca51efe868579f37d782df1663cf11493976750158b",
       "public_input_digest": "2e412eaee885b1606aec893c50345084c4bd6c29f6f403fca2dff2589a2579d4",
       "sha256": "5b4b7f6d50bb79a4737db74ad5e7343d4190c4ca1dc3f0975abaa43ac6d684ab"
+    },
+    {
+      "skill_id": "skl_fKQIiR_W2c6S-NHd5cWDDg",
+      "name": "gnome-keyring-rejects-the-new-password-f75791f22f51e6a0",
+      "title": "GNOME Keyring rejects the new password after a user password change: unlock it with the old password",
+      "description": "GNOME Keyring rejects the new password after a user password change: unlock it with the old password",
+      "url": "https://vectle.com/skills/skl_fKQIiR_W2c6S-NHd5cWDDg",
+      "exact_version_url": "https://vectle.com/skills/skl_fKQIiR_W2c6S-NHd5cWDDg/versions/skv_ZGOlxTP2RaNKytTiD59WSA",
+      "version": "skv_ZGOlxTP2RaNKytTiD59WSA",
+      "version_sequence": "1",
+      "updated": "2026-12-13T11:54:55.635488+00:00",
+      "path": "skills/gnome-keyring-rejects-the-new-password-f75791f22f51e6a0/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "8588c70021dbb7aaf19c368e0882342a81cd188c03d87b1a57f485135f857550",
+      "public_input_digest": "b9e81de2ca9ed26be583ec3a205c6a7582650dfcf0cfed8fc1b77867b4c762ed",
+      "sha256": "cec3c07fd82517f1a339dfa0099fed101c6dcd04216b53f22ecad3cb9e244574"
     },
     {
       "skill_id": "skl_fKfDPb-PQjkK1_kE3-Ce5Q",
@@ -359639,6 +359849,27 @@
       "source_snapshot_digest": "d0061663be94ba5ed8838d9fa80f2742037d78c3ca36c6b4efd7205c09db24e1",
       "public_input_digest": "a4cb163bc130155df8fbaf9d6aa2ca53244769f2dbd305b0f77b36353d7a4fb2",
       "sha256": "ce921eced849f349bdfa2f575f71d0c98462c7daa7a932c7c8cce2cb01bee02f"
+    },
+    {
+      "skill_id": "skl_lYApTI-LHtsUiq4U82doLw",
+      "name": "invalid-grant-error-dropbox-refresh-to-d4235cf4c53c97b7",
+      "title": "invalid_grant\" error dropbox refresh token revoked how to fix",
+      "description": "invalid_grant\" error dropbox refresh token revoked how to fix",
+      "url": "https://vectle.com/skills/skl_lYApTI-LHtsUiq4U82doLw",
+      "exact_version_url": "https://vectle.com/skills/skl_lYApTI-LHtsUiq4U82doLw/versions/skv_zuk9VrcIBQZq_hJ1Nkw5qg",
+      "version": "skv_zuk9VrcIBQZq_hJ1Nkw5qg",
+      "version_sequence": "1",
+      "updated": "2026-12-13T01:51:48.251643+00:00",
+      "path": "skills/invalid-grant-error-dropbox-refresh-to-d4235cf4c53c97b7/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "4466504d5a6db7cf8e7e63774cd5426bee952df5ce403526fe2d2a5500693eb0",
+      "public_input_digest": "0c4407c447241fa57e6de787654b19bac6f2f1c86dcdc4feeee702bd0365027d",
+      "sha256": "d0ecd9394e610088799077dbb732cc64d9df6c8e4d95e054db32baf499f284fe"
     },
     {
       "skill_id": "skl_lYGqlLT-8e1OWFdO-EU5VQ",
@@ -420791,6 +421022,27 @@
       "source_snapshot_digest": "42e24eb2d48108dbadff697109763ae020de266304a7620b2e65694f6698f440",
       "public_input_digest": "19b5a7dfb9f9a0fc9108567907693c0633eff55642df99742866ddf67ace4fdc",
       "sha256": "42447e9110c467284a111c931c7ddc0942a6dc94d91a8740eb2d055601417efd"
+    },
+    {
+      "skill_id": "skl_u9Hr7BDvtRZYVnNlq5Zm5Q",
+      "name": "financial-statement-extraction-from-da-90ef8e0bf908847a",
+      "title": "financial statement extraction from data room fails with rate limit error: how to fix",
+      "description": "financial statement extraction from data room fails with rate limit error: how to fix",
+      "url": "https://vectle.com/skills/skl_u9Hr7BDvtRZYVnNlq5Zm5Q",
+      "exact_version_url": "https://vectle.com/skills/skl_u9Hr7BDvtRZYVnNlq5Zm5Q/versions/skv_lkfHuEwUBYh2yqRC0b_CZQ",
+      "version": "skv_lkfHuEwUBYh2yqRC0b_CZQ",
+      "version_sequence": "1",
+      "updated": "2026-12-13T01:52:23.923058+00:00",
+      "path": "skills/financial-statement-extraction-from-da-90ef8e0bf908847a/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "f104a196c2f27e54c44a578f0773352bd66631d243f91ed846b6dc67c7ddfc77",
+      "public_input_digest": "a212c00c1c1b1a0fac7f48052fe84112bf5cc80bb9539c839747947a7c510579",
+      "sha256": "5ec5d2ddadf582e8f6d4bcd355ef5bff42e98ec3df0c23c7b094ec2f54a2871b"
     },
     {
       "skill_id": "skl_u9QkD4CDq3hxu0aVAn8LbA",
