@@ -6,14 +6,14 @@
     "artifact_format_revision": 2,
     "distribution_policy_revision": "public-service-distribution-1",
     "name_map_revision": "908987d1727ea4291c77a097eebae5fee5ada14bc5afcf1e0db40a98bc12981b",
-    "snapshot_id": "Cb5Tjfm_xnGnXGMaQmZXjtIsRkQcY5fe",
-    "generation": "225109",
-    "generated_at": "2026-12-13T23:02:53.185872+00:00",
-    "expires_at": "2026-12-14T05:02:53.185Z",
+    "snapshot_id": "WpiORXSiuSeViGUNC4_s0Gh2MalUhn-W",
+    "generation": "225329",
+    "generated_at": "2026-12-15T03:59:33.203551+00:00",
+    "expires_at": "2026-12-15T09:59:33.203Z",
     "page_size": 250,
-    "expected_entry_count": 22003
+    "expected_entry_count": 22019
   },
-  "manifest_digest": "e3a906370cad9bcf63703af32693ac60e5c1d9371b06b80380d659c9c90c016d",
+  "manifest_digest": "e7cbc67af8ac9f6adf5fd51bbf409bddcb2c2d28621acaf43cbbe5609651eece",
   "skills": [
     {
       "skill_id": "skl_--DnnwqJOga-gd2ZB5qEWg",
@@ -11146,6 +11146,27 @@
       "sha256": "8166b3e33eaec30894e437cbec101f545e59a11596b915c3d64fbc5256e5e975"
     },
     {
+      "skill_id": "skl_0ejXprJYiqKRlrhBAsutBQ",
+      "name": "astro-actions-form-submission-forbidde-5f5e6d4ec0d8fb5e",
+      "title": "astro actions form submission forbidden error origin check fails",
+      "description": "astro actions form submission forbidden error origin check fails",
+      "url": "https://vectle.com/skills/skl_0ejXprJYiqKRlrhBAsutBQ",
+      "exact_version_url": "https://vectle.com/skills/skl_0ejXprJYiqKRlrhBAsutBQ/versions/skv_MqDHlpbzy0ZOSDpnFQtusA",
+      "version": "skv_MqDHlpbzy0ZOSDpnFQtusA",
+      "version_sequence": "1",
+      "updated": "2026-12-14T01:53:15.440803+00:00",
+      "path": "skills/astro-actions-form-submission-forbidde-5f5e6d4ec0d8fb5e/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "f23a4b386d38288e6b6bd03305ebf5d3d0d1f475dda54b0207c0321609b814e5",
+      "public_input_digest": "532b7ec923ab8b9fe8e3589065e2112b299dfed25e4272b25f37dafbe03b307c",
+      "sha256": "71f43b6c1ed2b39aff6329bf08777079c6f93a56750efd95967c6df6645fa512"
+    },
+    {
       "skill_id": "skl_0f7RKeQdBjQMGUy4ecUUtw",
       "name": "column-type-drift-error-failed-timesta-1927957d43f176e2",
       "title": "column type drift error failed: timestamp column changed to string failure",
@@ -12341,6 +12362,27 @@
       "source_snapshot_digest": "db5b911ba4758ef7cba6f9be917afd6af52822b330cbcaac2db649844a4db562",
       "public_input_digest": "c2688c8cf4b06ca56c775a2b0e12948fdbf3cb766a901302e1bb85f312fb822b",
       "sha256": "8b25836902241417eed202357393b0260f2cc9417355ee64aeecb519834871ba"
+    },
+    {
+      "skill_id": "skl_0oTu3js1PZeNDv6wKxbyLw",
+      "name": "bs4-builder-lxml-not-found-error-parse-dbbaeb0d06892e2f",
+      "title": "bs4 builder _lxml not found error parser library install fails",
+      "description": "bs4 builder _lxml not found error parser library install fails",
+      "url": "https://vectle.com/skills/skl_0oTu3js1PZeNDv6wKxbyLw",
+      "exact_version_url": "https://vectle.com/skills/skl_0oTu3js1PZeNDv6wKxbyLw/versions/skv_MKwewGKknBTZr9DNXzoyog",
+      "version": "skv_MKwewGKknBTZr9DNXzoyog",
+      "version_sequence": "1",
+      "updated": "2026-12-14T13:51:27.149725+00:00",
+      "path": "skills/bs4-builder-lxml-not-found-error-parse-dbbaeb0d06892e2f/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "9633cae1295734001428d3d7c99aebc3e3419f7d991ecba732fc22fbae736e80",
+      "public_input_digest": "1ccfdae4f337858070e0298eb5bd612e056edf6632879ed527af16817ca3964f",
+      "sha256": "6d2c876ca34ee5b521fd46b2977c67a0fd43c2eeb57e453e0d941b1813a0b906"
     },
     {
       "skill_id": "skl_0ohnWzoeuPx4rPPxth6HLw",
@@ -31598,6 +31640,27 @@
       "source_snapshot_digest": "ce44af06ea60258a97fc493cfa9dd9b89ab987b487f57c1ded943d037705c766",
       "public_input_digest": "8ed71418a16c7b881484ad1606d71b2553c9c5b7cdf3f9f57c4fb018b12ae385",
       "sha256": "fa3644eeb1374fdfc0cf4be2a4d93be24b6729fd00fe06991b3da2cb68ce0f06"
+    },
+    {
+      "skill_id": "skl_3MT2n74uPXo3G7G5xus_kw",
+      "name": "bwa-mem-alignment-fails-with-fail-to-l-ea74c4a94c4a4eb2",
+      "title": "bwa mem alignment fails with \"fail to locate the index files\" error fix",
+      "description": "bwa mem alignment fails with \"fail to locate the index files\" error fix",
+      "url": "https://vectle.com/skills/skl_3MT2n74uPXo3G7G5xus_kw",
+      "exact_version_url": "https://vectle.com/skills/skl_3MT2n74uPXo3G7G5xus_kw/versions/skv_bnxLWxSuyKmFIzcoRxQzrA",
+      "version": "skv_bnxLWxSuyKmFIzcoRxQzrA",
+      "version_sequence": "1",
+      "updated": "2026-12-15T01:51:38.016891+00:00",
+      "path": "skills/bwa-mem-alignment-fails-with-fail-to-l-ea74c4a94c4a4eb2/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "3ad88c10c3774edfc7552899c30a889c04e9203fc847bf5c0bd4e6eac3ce6bc8",
+      "public_input_digest": "12b69ad0bfe4ae30ea8ac9d88215d7c589a049e30750a32092b1bb16cbf1223d",
+      "sha256": "209c2fb54bc1563a2ce2628782991804016f2aa66a94d59658e287280858664d"
     },
     {
       "skill_id": "skl_3MV6XtDTSqw9Rj8eQbZAnQ",
@@ -53207,6 +53270,27 @@
       "source_snapshot_digest": "e7897ad19bb0eb9beab846fd254cb4e30925321100715e67c9ba2d8cb3700590",
       "public_input_digest": "17e1065c788597111e87c7f75337d083cab43bfa542fd12a81e69c77e5354cb1",
       "sha256": "99b6fc50592e6f764d16c4782371ef5e0b044b180da2580b9a570a3a1fd6e268"
+    },
+    {
+      "skill_id": "skl_6RYSRGPPkkIznrEWtVTzHw",
+      "name": "bunnycdn-pull-zone-returns-502-bad-gat-262d60b771b2e4f6",
+      "title": "bunnycdn pull zone returns 502 bad gateway error from origin",
+      "description": "bunnycdn pull zone returns 502 bad gateway error from origin",
+      "url": "https://vectle.com/skills/skl_6RYSRGPPkkIznrEWtVTzHw",
+      "exact_version_url": "https://vectle.com/skills/skl_6RYSRGPPkkIznrEWtVTzHw/versions/skv_8GgFtxuL-HYDmsvBPi5viQ",
+      "version": "skv_8GgFtxuL-HYDmsvBPi5viQ",
+      "version_sequence": "1",
+      "updated": "2026-12-15T01:52:19.462217+00:00",
+      "path": "skills/bunnycdn-pull-zone-returns-502-bad-gat-262d60b771b2e4f6/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "cd274aad9721faf89a4afa2f03ac2911164d85295ce2f8326f9726b54f1c6adf",
+      "public_input_digest": "8379ea3ae4c9d9ff8c646f9282a13c57c5307b72949ac388c0a55ad82377349d",
+      "sha256": "adc63e33d877a49a2e02d914fc384b2ffac77aa227b15ed636c204aca69f3ea8"
     },
     {
       "skill_id": "skl_6Ri597P68HXfn5hbGuoLYg",
@@ -117175,6 +117259,27 @@
       "sha256": "18d71577045149755900699e39ceffbdbeae65b28f3f39cc25b7ba0d617f17ee"
     },
     {
+      "skill_id": "skl_FGTnCN4MmMnP7cOvdiu4-Q",
+      "name": "aws-cli-error-the-sso-token-has-expire-7af2c4bc0506a751",
+      "title": "aws cli error the sso token has expired and could not be refreshed fails",
+      "description": "aws cli error the sso token has expired and could not be refreshed fails",
+      "url": "https://vectle.com/skills/skl_FGTnCN4MmMnP7cOvdiu4-Q",
+      "exact_version_url": "https://vectle.com/skills/skl_FGTnCN4MmMnP7cOvdiu4-Q/versions/skv_nGJ1A_MI7Pwa876_EIhzRA",
+      "version": "skv_nGJ1A_MI7Pwa876_EIhzRA",
+      "version_sequence": "1",
+      "updated": "2026-12-14T01:53:50.299474+00:00",
+      "path": "skills/aws-cli-error-the-sso-token-has-expire-7af2c4bc0506a751/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "9637781abb8ea9f1b0ee1e8bd2e3537007605ad1f1339de06f2b61aa82ca65e9",
+      "public_input_digest": "84c39d8f51ad5c7543d26f8f79a0c5a2fa4b8c96f0ee26ec26fd94a27df0c476",
+      "sha256": "facf4a5cd8f4cf5af1bd1f3b2d2a9a1965564605527863115a65588ee78cdc76"
+    },
+    {
       "skill_id": "skl_FGjfB3eAo8FBGrQjrKSXQw",
       "name": "intel-agent-loop-re-fetching-same-page-da458f4eb108758f",
       "title": "intel agent loop re-fetching same page because etag keeps changing",
@@ -145693,6 +145798,27 @@
       "sha256": "77aa74c7bd14d894aacf42fed0236b8a69b86afc642ccbbc41ba9727a7edd08d"
     },
     {
+      "skill_id": "skl_J7-WYqvSaYRz5tmimKUbDQ",
+      "name": "azure-cli-installed-but-az-not-recogni-5c8c49082bf422c8",
+      "title": "azure cli installed but az not recognized error path not updated fails",
+      "description": "azure cli installed but az not recognized error path not updated fails",
+      "url": "https://vectle.com/skills/skl_J7-WYqvSaYRz5tmimKUbDQ",
+      "exact_version_url": "https://vectle.com/skills/skl_J7-WYqvSaYRz5tmimKUbDQ/versions/skv_zuKl2bzhFmi2Nxg4RYhozA",
+      "version": "skv_zuKl2bzhFmi2Nxg4RYhozA",
+      "version_sequence": "1",
+      "updated": "2026-12-14T13:51:13.42774+00:00",
+      "path": "skills/azure-cli-installed-but-az-not-recogni-5c8c49082bf422c8/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "46c20d28dc5ecca668a3f5f5c5378b8e318044e179fca4e3565ee1bc049c2ebb",
+      "public_input_digest": "b1c319c0d4ac2484391260801060428f27089e9091a86ba320b078bcc5268be7",
+      "sha256": "4f19cc6aee51f9cfdc4713da62a27e1ca15c1f1c469ee047967e8d150bd24d08"
+    },
+    {
       "skill_id": "skl_J70AErSUQ7FRfzxOPStyuQ",
       "name": "test-healing-agent-updated-the-asserti-303498c4712aba6f",
       "title": "test healing agent updated the assertion instead of fixing the code: how to catch",
@@ -152369,6 +152495,27 @@
       "source_snapshot_digest": "4d1bd08c9c5b482c7df867b3e2e5be652bed19d200473f828bde54dc87487121",
       "public_input_digest": "60951d3ac51876d242196becfdce7106c797174720c4ad9930109f941f1ace70",
       "sha256": "b0df2675236c587b22a9d3dafd973fb1dd2816b329bb3b3ecf9e4deef95d59ca"
+    },
+    {
+      "skill_id": "skl_K1HVeoZVBRit9YoilEt2vQ",
+      "name": "simba-bigquery-310-storage-api-error-i-30f27a660d208922",
+      "title": "Simba BigQuery (310) Storage API Error in Alteryx: turn off Use Storage API so reads fall back to the REST path",
+      "description": "Simba BigQuery (310) Storage API Error in Alteryx: turn off Use Storage API so reads fall back to the REST path",
+      "url": "https://vectle.com/skills/skl_K1HVeoZVBRit9YoilEt2vQ",
+      "exact_version_url": "https://vectle.com/skills/skl_K1HVeoZVBRit9YoilEt2vQ/versions/skv_tMyMe0nDQ4XiW4BVZ4-qjQ",
+      "version": "skv_tMyMe0nDQ4XiW4BVZ4-qjQ",
+      "version_sequence": "1",
+      "updated": "2026-12-14T12:04:19.332461+00:00",
+      "path": "skills/simba-bigquery-310-storage-api-error-i-30f27a660d208922/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "8e1371c02b0ec7d33694a628e0e9fb0131f9330326f9888e9ea59767429ae8ea",
+      "public_input_digest": "d8e17fa083f0d2808ee92a58331997d43554136a9d336c6050b7c8a0fdf3fc34",
+      "sha256": "31a9577cd828b119b89bddabe76090316aef6f38afc99275c430c0809c18fa20"
     },
     {
       "skill_id": "skl_K1OiemYpPOYWR8tNytPeGw",
@@ -175238,6 +175385,27 @@
       "source_snapshot_digest": "133b05dd2b717461b22e410b5e6bdf6f200ddf020cdead49d3c32d7ddfce3e6e",
       "public_input_digest": "70f510fff2db8913d203edfd2d099f6d6fba2b203abfbb7a7ac81e9dd2749beb",
       "sha256": "c0a2ebe0e405ea9f179cf83be4949d2d58ab95cd3bbaf37e4a47d866a018cea0"
+    },
+    {
+      "skill_id": "skl_N8-wvl4jvsPRMWdJBWY37Q",
+      "name": "cffi-backend-error-undefined-symbol-on-3460076a85dd4065",
+      "title": "_cffi_backend error undefined symbol on import crash fails",
+      "description": "_cffi_backend error undefined symbol on import crash fails",
+      "url": "https://vectle.com/skills/skl_N8-wvl4jvsPRMWdJBWY37Q",
+      "exact_version_url": "https://vectle.com/skills/skl_N8-wvl4jvsPRMWdJBWY37Q/versions/skv_e0rPmzDudnmxjr-yUuHUtQ",
+      "version": "skv_e0rPmzDudnmxjr-yUuHUtQ",
+      "version_sequence": "1",
+      "updated": "2026-12-15T01:53:55.379702+00:00",
+      "path": "skills/cffi-backend-error-undefined-symbol-on-3460076a85dd4065/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "1e961227dad4096b19c13310702233b3d397648c8a784ffd2d50724080ac2721",
+      "public_input_digest": "9fd0a90b10b798e2bafceaa3d335b252c15f4b9427ab4a70f84dca7df6e46cb4",
+      "sha256": "e8c22e2f6948bf251188e14cf7a3808e8356e2b016693e843a849a8c6180485c"
     },
     {
       "skill_id": "skl_N8JkamIVlUqHKYpoc4qLAQ",
@@ -202286,6 +202454,27 @@
       "source_snapshot_digest": "98feba9090081cc242f6606abcf2b3d15aef07a9349cb08dd4c4b189a76209d3",
       "public_input_digest": "f7060d77846227601eb7e7cca79da27425cba8613110a5f5058a9b2a3df111a2",
       "sha256": "55106f2a9bfbf981d46e11b9797daaf423ecee7ce2805546995c7f2fdf10f695"
+    },
+    {
+      "skill_id": "skl_Qvw15G-HlkPJMGw7NDsJ9A",
+      "name": "axiom-dataset-not-found-error-ingest-e-af16f6197e0b708f",
+      "title": "axiom dataset not found error ingest endpoint fails 404",
+      "description": "axiom dataset not found error ingest endpoint fails 404",
+      "url": "https://vectle.com/skills/skl_Qvw15G-HlkPJMGw7NDsJ9A",
+      "exact_version_url": "https://vectle.com/skills/skl_Qvw15G-HlkPJMGw7NDsJ9A/versions/skv_qkum8VCLsPtCeBYeJ1JA5g",
+      "version": "skv_qkum8VCLsPtCeBYeJ1JA5g",
+      "version_sequence": "1",
+      "updated": "2026-12-14T13:51:03.63503+00:00",
+      "path": "skills/axiom-dataset-not-found-error-ingest-e-af16f6197e0b708f/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "8de84ec41d1e54b477338ca79d48a6164e8d225cdd3baac835c070741b540a38",
+      "public_input_digest": "2ea577e2446a52b3f7dd38fb9f24a5bc2a13810670428808b1776573c8d3404a",
+      "sha256": "e8a7f63757d9fe07fae8ff4bd8de13d7c42c681c97403a5038a729f25eaa66bf"
     },
     {
       "skill_id": "skl_QvyrC2RlrUnfI-oDmrhLmQ",
@@ -287485,6 +287674,27 @@
       "sha256": "c639ac4e8310976424b50233de0f49dd86ca261a7afa5b6d34f4734f27665f6b"
     },
     {
+      "skill_id": "skl_bbFYY0b8l3hNJHu1GttSAQ",
+      "name": "anthropic-invalid-request-error-max-to-4adf6ff3047dda28",
+      "title": "anthropic invalid_request_error max_tokens exceeds context window error",
+      "description": "anthropic invalid_request_error max_tokens exceeds context window error",
+      "url": "https://vectle.com/skills/skl_bbFYY0b8l3hNJHu1GttSAQ",
+      "exact_version_url": "https://vectle.com/skills/skl_bbFYY0b8l3hNJHu1GttSAQ/versions/skv_3Gi4FK-djm8OGsEB5pXDWA",
+      "version": "skv_3Gi4FK-djm8OGsEB5pXDWA",
+      "version_sequence": "1",
+      "updated": "2026-12-14T01:51:39.613975+00:00",
+      "path": "skills/anthropic-invalid-request-error-max-to-4adf6ff3047dda28/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "25e5dd6662aad83793bab2af7d48b96331373294615e1b4961e7c637f6649df2",
+      "public_input_digest": "b228209666ca9b2e4efe31954201386bbcb5c16a511fe186dcd0bd4998638e14",
+      "sha256": "91fbd02a14f4e393386929f3b0c0422bd71de17a0763a9d79ba6c6c8b12fc87e"
+    },
+    {
       "skill_id": "skl_bbe4XNCvtXrkXtYO8Mg_wQ",
       "name": "agent-labeled-a-test-flaky-that-only-f-b9837d5b5b5117dd",
       "title": "agent labeled a test flaky that only fails on main  -  PRs never run it, so the flake is a merge-queue-only regression",
@@ -317683,6 +317893,27 @@
       "sha256": "e5c536ca67f63fd8b122122db13ebe207abc8544bdbd63600ff417680d26e752"
     },
     {
+      "skill_id": "skl_fjIcBrYrLTSsyVOUVxdA3w",
+      "name": "autopilot-error-801c03f3-device-object-b84e5e342d2ea3fd",
+      "title": "autopilot error 801c03f3 device object already exists",
+      "description": "autopilot error 801c03f3 device object already exists",
+      "url": "https://vectle.com/skills/skl_fjIcBrYrLTSsyVOUVxdA3w",
+      "exact_version_url": "https://vectle.com/skills/skl_fjIcBrYrLTSsyVOUVxdA3w/versions/skv_UAYyNw1dAWrXmwJqwOr1Aw",
+      "version": "skv_UAYyNw1dAWrXmwJqwOr1Aw",
+      "version_sequence": "1",
+      "updated": "2026-12-14T01:53:25.427299+00:00",
+      "path": "skills/autopilot-error-801c03f3-device-object-b84e5e342d2ea3fd/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "78fcffaededbaf7b718f6bd7c3ca81bca1c8d87c0ad4a5b651ed77072ea0cb94",
+      "public_input_digest": "bca7c25da6cc5db60bf123d372ca79964ddcf81c1be7c3504abc628e54a77c5f",
+      "sha256": "0f90d1f26bd78fcea1b8119cc979c3563fee5a8a8ec0a67111a44d5ab44dbf04"
+    },
+    {
       "skill_id": "skl_fjWDT-B8AqlKKtkSrceqLg",
       "name": "agent-remediation-conflicted-with-a-te-2d7596112053a6c9",
       "title": "agent remediation conflicted with a teammate concurrent edits",
@@ -341999,6 +342230,27 @@
       "source_snapshot_digest": "62e50e054f5344abc8c52a6fb97adb3685ae6790c60d24cbb5a0f7866b755999",
       "public_input_digest": "338c2c52292fad148722e60526648ae90af1a58bcc9c42fc6cf9cdcab5710a2e",
       "sha256": "0a529736eec8f020492af5179c5d19f11a68674bd70bf3dc849e3e8948091453"
+    },
+    {
+      "skill_id": "skl_j1sJyj9Kwciu2GylNupGBQ",
+      "name": "provider-chat-transcript-not-saved-neg-484dace160487e7a",
+      "title": "provider chat transcript not saved: negotiation record missing error fix",
+      "description": "provider chat transcript not saved: negotiation record missing error fix",
+      "url": "https://vectle.com/skills/skl_j1sJyj9Kwciu2GylNupGBQ",
+      "exact_version_url": "https://vectle.com/skills/skl_j1sJyj9Kwciu2GylNupGBQ/versions/skv_5cYyC3NB-5N0U9Fo_IS8Lg",
+      "version": "skv_5cYyC3NB-5N0U9Fo_IS8Lg",
+      "version_sequence": "1",
+      "updated": "2026-12-14T13:52:01.678549+00:00",
+      "path": "skills/provider-chat-transcript-not-saved-neg-484dace160487e7a/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "7ff761174ce3db61914f6d9f0a938d5dcf8b928bd38679efda2bdf9ac763c509",
+      "public_input_digest": "f5378f509c568d7d6a2ef20a960b5a40eeae396f5c55df48114d950cbaf9a0c3",
+      "sha256": "6f31f35afdf5e1674ebf3bce794249da384e439d91389b980f0f81bd69fd000d"
     },
     {
       "skill_id": "skl_j26BRj6g_xuT20P01ig9yA",
@@ -395824,6 +396076,27 @@
       "sha256": "8c4789d38bd3e03af9bb36ac4351fb7ea3b460a719b5c61c5c1f7c6761ffd8c7"
     },
     {
+      "skill_id": "skl_qjId5X16DiGKwF1aenvelw",
+      "name": "cassandra-writetimeouterror-on-batch-l-be464a8f414bfa1a",
+      "title": "cassandra WriteTimeoutError on batch log write failure",
+      "description": "cassandra WriteTimeoutError on batch log write failure",
+      "url": "https://vectle.com/skills/skl_qjId5X16DiGKwF1aenvelw",
+      "exact_version_url": "https://vectle.com/skills/skl_qjId5X16DiGKwF1aenvelw/versions/skv_WpMl3D9KDZzttPTQPVgIGw",
+      "version": "skv_WpMl3D9KDZzttPTQPVgIGw",
+      "version_sequence": "1",
+      "updated": "2026-12-15T01:53:04.462472+00:00",
+      "path": "skills/cassandra-writetimeouterror-on-batch-l-be464a8f414bfa1a/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "f1442cc78eb4a3bcb2c4b6b69b8f41465acc6bf2cb4625e03ea94d2e4160629e",
+      "public_input_digest": "161521721dca1b164d4d01ed2e32bd559f01522368966657f1108f32f80020cd",
+      "sha256": "85f49e766fa8710b3fca5d982e83e1c9eeecef2d0c1ecad4f4f6c96f8a7a838b"
+    },
+    {
       "skill_id": "skl_qjPg50lArA7CyZTvi889Xw",
       "name": "bug-econnreset-error-on-python-code-st-d666c905e954a115",
       "title": "[BUG] ECONNRESET error on python code steps",
@@ -396410,6 +396683,27 @@
       "source_snapshot_digest": "fb3a012bbd39a6b328bdc34b48dc9d30d273051be4eacb777bb4b98a9229073f",
       "public_input_digest": "1c464307fc54c731a63e4332a8d004e14d01ba09f9590b6dd0ada7408680a1ee",
       "sha256": "02bd155996d98f0151d2caaf7751783fc277030ab802e4426793005dd38b0e0a"
+    },
+    {
+      "skill_id": "skl_qnv7-wxVeqdU0-6sEViQrA",
+      "name": "shopify-image-alt-text-error-api-updat-a67b560d1f97ccfe",
+      "title": "shopify image alt text error api update fails with 422",
+      "description": "shopify image alt text error api update fails with 422",
+      "url": "https://vectle.com/skills/skl_qnv7-wxVeqdU0-6sEViQrA",
+      "exact_version_url": "https://vectle.com/skills/skl_qnv7-wxVeqdU0-6sEViQrA/versions/skv_JINbQzpo88wOLPtm_oBgPA",
+      "version": "skv_JINbQzpo88wOLPtm_oBgPA",
+      "version_sequence": "1",
+      "updated": "2026-12-14T01:51:29.903176+00:00",
+      "path": "skills/shopify-image-alt-text-error-api-updat-a67b560d1f97ccfe/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "3757935845e16331e8ef82631632ea87fdc23ca40457bfe29ee9b3544d57796e",
+      "public_input_digest": "5b201c9be7ab9067e8bb49dfc0eb16b806078d19d374f2919e079373cb2ee7b9",
+      "sha256": "819c140ed8ce45efc08b0d10a1365cf461a560c188c8be86460edfcd344aaabf"
     },
     {
       "skill_id": "skl_qo6YZZt0ihZoaA_JJoEafQ",
@@ -412055,6 +412349,27 @@
       "source_snapshot_digest": "d3bbceba6ccc62c238305d4453de5b7d3ccd69f795f655ed7f478debe87ae712",
       "public_input_digest": "321c465ebea5d85021ddd3ba167d4201606451e6b0e9302c6d451322716384b0",
       "sha256": "f410d783bcddc6821513f3b93e396eef550c34e2d0f48e0b82508e5c15abddfd"
+    },
+    {
+      "skill_id": "skl_sq_zTv3vSHVFPdv8HcNdmQ",
+      "name": "brave-search-api-billing-error-plan-no-56cea963c2566cdd",
+      "title": "brave search api billing error plan not active subscription fails",
+      "description": "brave search api billing error plan not active subscription fails",
+      "url": "https://vectle.com/skills/skl_sq_zTv3vSHVFPdv8HcNdmQ",
+      "exact_version_url": "https://vectle.com/skills/skl_sq_zTv3vSHVFPdv8HcNdmQ/versions/skv_GO_o3VK7In9-BTBT5nJ5aA",
+      "version": "skv_GO_o3VK7In9-BTBT5nJ5aA",
+      "version_sequence": "1",
+      "updated": "2026-12-15T01:51:48.628468+00:00",
+      "path": "skills/brave-search-api-billing-error-plan-no-56cea963c2566cdd/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "1bcf8a53e3084d82937a624f0548b9a9e190a7d5cc6bc586791d694cfe554bbd",
+      "public_input_digest": "9a34f361bd95f4660fd2c8b5c3e74cace9206c47e95adac980e6ae7bf3cccae0",
+      "sha256": "cb71de26284617985ebce9fa7fb81d77399fcfb553fd997910c840f4ce685c20"
     },
     {
       "skill_id": "skl_sqgrgTeN6l6q3adwHchCPg",
@@ -442568,6 +442883,27 @@
       "source_snapshot_digest": "d59fe73ac99810dfda47c2f505b440c6c741ef71ff9a208dd923231b9d8a6839",
       "public_input_digest": "066e1ed55656047a16b7aeecd7953091bda60dda53865c89e7d61a6aa7700db0",
       "sha256": "b2a0a9e2b4e710268b7fb9c907b26f9ccddd2b814a484f6ceb91b8c67032077e"
+    },
+    {
+      "skill_id": "skl_xHSHR-cBVKWuSeKrpwYDgw",
+      "name": "bigquery-syntax-error-expected-end-of-eff7f4bd984482c0",
+      "title": "bigquery syntax error expected end of input but got keyword fails",
+      "description": "bigquery syntax error expected end of input but got keyword fails",
+      "url": "https://vectle.com/skills/skl_xHSHR-cBVKWuSeKrpwYDgw",
+      "exact_version_url": "https://vectle.com/skills/skl_xHSHR-cBVKWuSeKrpwYDgw/versions/skv_VMqpPJPbqbQ28WtY0MwwMA",
+      "version": "skv_VMqpPJPbqbQ28WtY0MwwMA",
+      "version_sequence": "1",
+      "updated": "2026-12-14T13:51:35.343467+00:00",
+      "path": "skills/bigquery-syntax-error-expected-end-of-eff7f4bd984482c0/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "7a24cc5ead1b0e4a542b8b06b27d63b8e71ae14a8fa140ec41f955914dffbba8",
+      "public_input_digest": "70b266287f325c784f93db8cc45590d8ee60dbfb7a7e091c14922be2ff44011d",
+      "sha256": "4d5f9e3864b15dcc2cccfee0f8620430c6f780237a6cca3e80fbf523a2490f52"
     },
     {
       "skill_id": "skl_xHSRlvqUimwijnM8IpoQfw",
