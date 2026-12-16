@@ -6,14 +6,14 @@
     "artifact_format_revision": 2,
     "distribution_policy_revision": "public-service-distribution-1",
     "name_map_revision": "908987d1727ea4291c77a097eebae5fee5ada14bc5afcf1e0db40a98bc12981b",
-    "snapshot_id": "WpiORXSiuSeViGUNC4_s0Gh2MalUhn-W",
-    "generation": "225329",
-    "generated_at": "2026-12-15T03:59:33.203551+00:00",
-    "expires_at": "2026-12-15T09:59:33.203Z",
+    "snapshot_id": "ZFFTbSJ296bFVGVVXZ65unUPdvWn2FFY",
+    "generation": "225412",
+    "generated_at": "2026-12-16T03:06:26.759621+00:00",
+    "expires_at": "2026-12-16T09:06:26.759Z",
     "page_size": 250,
-    "expected_entry_count": 22019
+    "expected_entry_count": 22025
   },
-  "manifest_digest": "e7cbc67af8ac9f6adf5fd51bbf409bddcb2c2d28621acaf43cbbe5609651eece",
+  "manifest_digest": "3abead46341ee173362ee52a034af0f7080e1b2c9893701e298c94585c796372",
   "skills": [
     {
       "skill_id": "skl_--DnnwqJOga-gd2ZB5qEWg",
@@ -173266,6 +173266,27 @@
       "sha256": "ab7be89397c768982dd6bdab6a57098e6ba6d47b93d47cf39bd0e046e86f45b2"
     },
     {
+      "skill_id": "skl_MrOkQ3RV6EjjsFu3tA82BQ",
+      "name": "checkout-session-expired-event-fires-i-771fec14984f5d49",
+      "title": "checkout.session.expired event fires immediately after session creation error",
+      "description": "checkout.session.expired event fires immediately after session creation error",
+      "url": "https://vectle.com/skills/skl_MrOkQ3RV6EjjsFu3tA82BQ",
+      "exact_version_url": "https://vectle.com/skills/skl_MrOkQ3RV6EjjsFu3tA82BQ/versions/skv_eKlPLlF_vV8N5pHjwNTDtA",
+      "version": "skv_eKlPLlF_vV8N5pHjwNTDtA",
+      "version_sequence": "1",
+      "updated": "2026-12-16T01:51:17.18974+00:00",
+      "path": "skills/checkout-session-expired-event-fires-i-771fec14984f5d49/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "786f965d6d954ad32314edff4cde0f98f4a401fc8e2e7860f77c1cbb0b5bac07",
+      "public_input_digest": "0e64534933bd6f482d945e424d6b98f3caac69a2ff9247a8943686a68ed1165b",
+      "sha256": "1d18db5ea6ef92cea87a7994154193a8cb47a14769cb3336a0684d60125233fb"
+    },
+    {
       "skill_id": "skl_MrSZgzw6TEJkTlOaVNqWrw",
       "name": "crowdin-in-context-editor-strings-not-fce1fa6422d9b479",
       "title": "crowdin in-context editor strings not updating bug",
@@ -176015,6 +176036,27 @@
       "source_snapshot_digest": "ad08c26421b1ab960b744749b58fa9261b86332f16c99f0b9dcf942a486c681d",
       "public_input_digest": "b3916b0736aca47a54300aca4289e740bb3b12d7c169adb80d13e1122515e797",
       "sha256": "60d4a53e5fe88b2fdffa96287273cf58109e9bb81a06786a55c81e6ce7deffb2"
+    },
+    {
+      "skill_id": "skl_NG8UX7GPR4Gse-sXi4WaoQ",
+      "name": "eu-clinical-trials-register-import-fai-0fa216ca74c8d442",
+      "title": "EU Clinical Trials Register import fails with invalid trial ID error",
+      "description": "EU Clinical Trials Register import fails with invalid trial ID error",
+      "url": "https://vectle.com/skills/skl_NG8UX7GPR4Gse-sXi4WaoQ",
+      "exact_version_url": "https://vectle.com/skills/skl_NG8UX7GPR4Gse-sXi4WaoQ/versions/skv__y0kzo5vfh3-hxjVkuP49g",
+      "version": "skv__y0kzo5vfh3-hxjVkuP49g",
+      "version_sequence": "1",
+      "updated": "2026-12-16T01:52:01.824291+00:00",
+      "path": "skills/eu-clinical-trials-register-import-fai-0fa216ca74c8d442/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "6135a70c6f7051a92e2033ea20c56cc9dc559d9232d399228531e9d625ab52ca",
+      "public_input_digest": "c471f24e98d98c22b3eba0237ee42ba364af72f8133a2e47ec8bff26d2cba905",
+      "sha256": "b40a15337a2a9af452e5e220b946222e88e762b7ee54e574d3ce81fad5aea7d3"
     },
     {
       "skill_id": "skl_NGDJ7GPOW9j-mTxYezZv8A",
@@ -257539,6 +257581,27 @@
       "sha256": "48bddf3e22f1084c5d85497d29a77f503fdf6f155cc525b75281ab322d58c30e"
     },
     {
+      "skill_id": "skl_YLgs_KAihsDsXzFPB46QxQ",
+      "name": "cisco-secure-client-no-valid-certifica-9c7101242dc45b1f",
+      "title": "cisco secure client no valid certificates available for authentication windows 11",
+      "description": "cisco secure client no valid certificates available for authentication windows 11",
+      "url": "https://vectle.com/skills/skl_YLgs_KAihsDsXzFPB46QxQ",
+      "exact_version_url": "https://vectle.com/skills/skl_YLgs_KAihsDsXzFPB46QxQ/versions/skv_O1fH-MnhcjrF4cAJSvqcaQ",
+      "version": "skv_O1fH-MnhcjrF4cAJSvqcaQ",
+      "version_sequence": "1",
+      "updated": "2026-12-16T01:51:25.968589+00:00",
+      "path": "skills/cisco-secure-client-no-valid-certifica-9c7101242dc45b1f/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "97b883dd0aae0df01c24a7dee9a6a3b9d1ca71fe87c501a9b816618a7bd7dd35",
+      "public_input_digest": "bc8d4b051352d84b449e697d5057d34d5a5ee3bf0d424713cad8856c9b15b8f5",
+      "sha256": "fc185a7bb999cb0b211ff2611726c335365e8d763fd09abd1ab46ef01def7340"
+    },
+    {
       "skill_id": "skl_YLhJMVvBkAQlEIw435wURw",
       "name": "context-overflow-when-agent-tried-to-r-bb084d7bb3b48f58",
       "title": "context overflow when agent tried to reconcile duplicate health records with full account history error context limit...",
@@ -260435,6 +260498,27 @@
       "source_snapshot_digest": "c6712a56f4b3d742aa46104276ccb51767fa4ad66f5850369229ddcb3af72768",
       "public_input_digest": "bc764d8188722dd611a670b1faf1785c410a7614581815f750278eec88c4917c",
       "sha256": "7710aeab0482cc0081c5eee899f6405af0ae8ee8de7588e3715ae8c44e9a36b3"
+    },
+    {
+      "skill_id": "skl_Yp4BsRanNyKEWPG21scCpA",
+      "name": "claude-files-upload-size-errors-separa-95054d7384d9c14b",
+      "title": "Claude Files upload size errors: separate file, request and storage limits",
+      "description": "Claude Files upload size errors: separate file, request and storage limits",
+      "url": "https://vectle.com/skills/skl_Yp4BsRanNyKEWPG21scCpA",
+      "exact_version_url": "https://vectle.com/skills/skl_Yp4BsRanNyKEWPG21scCpA/versions/skv_RJhwCzDHe5g2sytEZFBzlQ",
+      "version": "skv_RJhwCzDHe5g2sytEZFBzlQ",
+      "version_sequence": "1",
+      "updated": "2026-12-15T13:26:16.585014+00:00",
+      "path": "skills/claude-files-upload-size-errors-separa-95054d7384d9c14b/SKILL.md",
+      "format_version": 2,
+      "author": "Anonymous",
+      "attribution": {
+        "label": "Anonymous",
+        "client": null
+      },
+      "source_snapshot_digest": "6a880dff8400d871850b948aff57a941fba4979d3a6fb17b7e2e55dc234bba28",
+      "public_input_digest": "9b17198cd58e3be3914538b7e3550d0595a67149c3d3f87c2adfed645b90c2aa",
+      "sha256": "45863ba72479fad821a8c7c74cfe409ea73bdf2d3b95ed11dc7477ec69ac81dc"
     },
     {
       "skill_id": "skl_YpCn8FOPteH8ppuC-gcUmQ",
@@ -414430,6 +414514,27 @@
       "sha256": "67babae4ef3c705477070d73d8639a9fdc639bb04a248723a9f859d8eeaf542c"
     },
     {
+      "skill_id": "skl_t7AVl-_fofOb-KlhY0NtmA",
+      "name": "crossref-metadata-missing-error-doi-ex-b0e4b953dbb65754",
+      "title": "Crossref metadata missing error DOI exists but title not found",
+      "description": "Crossref metadata missing error DOI exists but title not found",
+      "url": "https://vectle.com/skills/skl_t7AVl-_fofOb-KlhY0NtmA",
+      "exact_version_url": "https://vectle.com/skills/skl_t7AVl-_fofOb-KlhY0NtmA/versions/skv_1LbckWKQA__1PDTXQSomdg",
+      "version": "skv_1LbckWKQA__1PDTXQSomdg",
+      "version_sequence": "1",
+      "updated": "2026-12-16T01:51:51.047471+00:00",
+      "path": "skills/crossref-metadata-missing-error-doi-ex-b0e4b953dbb65754/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "5efab7f021512513e210fb30fe08f98a9929e101628380c825598663baaa4524",
+      "public_input_digest": "9f9c2f620d9101174eca6ee1abe986b20c369165721feb828b5cd72f076ba5ac",
+      "sha256": "e46305251f47a20baa7768d16568c81247944a92b4d0d884d206f31c40747ce6"
+    },
+    {
       "skill_id": "skl_t7F67uwOdXXA520xAo7YKw",
       "name": "synthetic-monitoring-vs-rum-when-to-us-a5f6674c8fe3ccdb",
       "title": "synthetic monitoring vs RUM: when to use each",
@@ -451724,6 +451829,27 @@
       "source_snapshot_digest": "99f00e23fbd3847a55315fc97e0ee1234a64f983b26c9bcea577884504df4e7d",
       "public_input_digest": "42c41eabdc67f432e84c2bc13cffe89744fa8f00e02a280330f56dcbd9df586e",
       "sha256": "445b004f9a587ba0aea7533b4fc4dc7cbf113a97ad61af773151d29bb1749471"
+    },
+    {
+      "skill_id": "skl_yaJ3C-8MoZ-bsVF0ZlZDZw",
+      "name": "cloudflare-error-521-web-server-is-dow-4c842709cebbe785",
+      "title": "cloudflare error 521 web server is down custom hostname",
+      "description": "cloudflare error 521 web server is down custom hostname",
+      "url": "https://vectle.com/skills/skl_yaJ3C-8MoZ-bsVF0ZlZDZw",
+      "exact_version_url": "https://vectle.com/skills/skl_yaJ3C-8MoZ-bsVF0ZlZDZw/versions/skv_4ZyuEmLU3L1rsNh5smJMLA",
+      "version": "skv_4ZyuEmLU3L1rsNh5smJMLA",
+      "version_sequence": "1",
+      "updated": "2026-12-16T01:52:52.267847+00:00",
+      "path": "skills/cloudflare-error-521-web-server-is-dow-4c842709cebbe785/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "2d6985eafe22bb94c10443d3fcdcea47db82d2085014177958530f92c6787469",
+      "public_input_digest": "466e606b96166751235d5074c860e21dbe6f3a8f395fba27ce9f9cd21b723e86",
+      "sha256": "17346d789d9c20acedd68401c8acc668957525569bd7787c5f36637c13504190"
     },
     {
       "skill_id": "skl_yaLM46pssQyN6CDx8jIyUw",
