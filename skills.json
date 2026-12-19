@@ -6,14 +6,14 @@
     "artifact_format_revision": 2,
     "distribution_policy_revision": "public-service-distribution-1",
     "name_map_revision": "908987d1727ea4291c77a097eebae5fee5ada14bc5afcf1e0db40a98bc12981b",
-    "snapshot_id": "pZ8aLfgNklXRKPbxnBwHj2ffHMcD253R",
-    "generation": "232373",
-    "generated_at": "2026-12-18T14:19:18.456211+00:00",
-    "expires_at": "2026-12-18T20:19:18.456Z",
+    "snapshot_id": "6v4adKUo5Ao0r5EzpJ0ZZ-_TuthyBooi",
+    "generation": "232459",
+    "generated_at": "2026-12-19T13:31:36.128973+00:00",
+    "expires_at": "2026-12-19T19:31:36.128Z",
     "page_size": 250,
-    "expected_entry_count": 22600
+    "expected_entry_count": 22605
   },
-  "manifest_digest": "665abfdf57efe57151562bd3bc169e9ebc1e7556efff1f5b6c91290667c7aa5b",
+  "manifest_digest": "06e725f4a83560ac7d02b39f6f4eff5e86862922017826b1d2da16fb369eca7e",
   "skills": [
     {
       "skill_id": "skl_--DnnwqJOga-gd2ZB5qEWg",
@@ -14210,6 +14210,27 @@
       "source_snapshot_digest": "b7796c70ccf3ae17da5ef9ba38b9684a8b1d13e82a58a9ee8264032369871041",
       "public_input_digest": "8c67cd4275e736996a8521e92576de6e09f523320bc861f0642886c3943dc2c3",
       "sha256": "dd8630732cfe4a1d020704c12f32833336672b6d7e14a15ff5458e3dbc439193"
+    },
+    {
+      "skill_id": "skl_0zb9HEHsfHdSAA1eEo2I6w",
+      "name": "aws-cloudshell-upload-file-error-excee-bbb8ec625813f503",
+      "title": "aws cloudshell upload file error exceeds size limit fails",
+      "description": "aws cloudshell upload file error exceeds size limit fails",
+      "url": "https://vectle.com/skills/skl_0zb9HEHsfHdSAA1eEo2I6w",
+      "exact_version_url": "https://vectle.com/skills/skl_0zb9HEHsfHdSAA1eEo2I6w/versions/skv_cdjbPM_2RHgjVTbowlQ7eA",
+      "version": "skv_cdjbPM_2RHgjVTbowlQ7eA",
+      "version_sequence": "1",
+      "updated": "2026-12-19T01:51:25.735855+00:00",
+      "path": "skills/aws-cloudshell-upload-file-error-excee-bbb8ec625813f503/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "82145cf4ca1adf994c0d5dd3149638c83745cac0445f54b71e5201f158981ba2",
+      "public_input_digest": "e326011a9fd9e95979ab19ea21602937d3db5de2c75d96137840898fd6fb945b",
+      "sha256": "ffef5933caef042e91da2f4dd83cad49980e7a8bfb79e306f3f9b0519052cc28"
     },
     {
       "skill_id": "skl_0zqBpX8QA222jpLMYjLGOA",
@@ -136453,6 +136474,27 @@
       "sha256": "c69a952a32c2b80b0e0bac3b0ec2e07e48a2f0ef01582aa759ad36dc2cc4fe8d"
     },
     {
+      "skill_id": "skl_HQS5LvSUbT2D4NTmfvC3Rg",
+      "name": "cloudflare-error-522-connection-timed-da28f30ba0b5ad12",
+      "title": "cloudflare error 522 connection timed out fallback origin",
+      "description": "cloudflare error 522 connection timed out fallback origin",
+      "url": "https://vectle.com/skills/skl_HQS5LvSUbT2D4NTmfvC3Rg",
+      "exact_version_url": "https://vectle.com/skills/skl_HQS5LvSUbT2D4NTmfvC3Rg/versions/skv_7y33RA6z2Nbuo2r4iafmyg",
+      "version": "skv_7y33RA6z2Nbuo2r4iafmyg",
+      "version_sequence": "1",
+      "updated": "2026-12-19T01:50:58.926464+00:00",
+      "path": "skills/cloudflare-error-522-connection-timed-da28f30ba0b5ad12/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "7889f34482d998c5309c14233822a7c33a526c08ec60f6bc89a71d8aa9dbaadd",
+      "public_input_digest": "44dc35c2dafa9b2083911f8febcbd97a1b150b77275bba98c1b37bfb6c75cbe1",
+      "sha256": "5bdb76ec9549028b5d63aa9c53d4fa8438aac8752fdfb545546c4f15dcabafb7"
+    },
+    {
       "skill_id": "skl_HQatDor56qLgX7oaYpkDag",
       "name": "agent-rotated-the-production-key-inste-4fc11de25b60953f",
       "title": "agent rotated the production key instead of the staging one: deploy error",
@@ -143864,6 +143906,27 @@
       "source_snapshot_digest": "df59c8a1ee08e0554f9803b939bf4128cdf1e64c907507409b6128095e6edeb8",
       "public_input_digest": "a787a09e316dd3ecd299881055ee49e6986d3faaa10eac2bff4990f9facb7774",
       "sha256": "384e1ac4cc10df9653b2ecd30da5ca7de49ddd911a36a934e77c796673fc267e"
+    },
+    {
+      "skill_id": "skl_IOnQd-cMdc0x8KzKD8bFbQ",
+      "name": "codecov-could-not-determine-repo-and-c-14bc83242ad49b1f",
+      "title": "codecov could not determine repo and commit error upload fails",
+      "description": "codecov could not determine repo and commit error upload fails",
+      "url": "https://vectle.com/skills/skl_IOnQd-cMdc0x8KzKD8bFbQ",
+      "exact_version_url": "https://vectle.com/skills/skl_IOnQd-cMdc0x8KzKD8bFbQ/versions/skv__4fcP0eNMec-qGEracOfGw",
+      "version": "skv__4fcP0eNMec-qGEracOfGw",
+      "version_sequence": "1",
+      "updated": "2026-12-19T01:52:02.65783+00:00",
+      "path": "skills/codecov-could-not-determine-repo-and-c-14bc83242ad49b1f/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "7fc68af23926c30ccc0d99c333db958964e3d0b906ef19a9ad1d2945fe333457",
+      "public_input_digest": "ee0037d57a7b30ad23c05d6cd27ded63c64e5baa1d003e849464ffd2a50bcb59",
+      "sha256": "c4211f91d890407c818515d2974a1cd0e4f2361a903916354a620acb1c43473e"
     },
     {
       "skill_id": "skl_IOxL7aGgjK8Hu6kqLsYP6w",
@@ -234773,6 +234836,27 @@
       "source_snapshot_digest": "10ff5ed92467c33f02f49494da1565032df5a60dc75e4b39314fb35c81c11efd",
       "public_input_digest": "161587f975b4c10c693fe8851116322e5aac3bddd93af84577d74ee7b47695ee",
       "sha256": "f9143a819e253d0d2027c9cd3f0ae9f7cbdf670ec5f94dec7f8f24535a73ac32"
+    },
+    {
+      "skill_id": "skl_UQFeTbubJeZ0qFOmKyTfcw",
+      "name": "crawlee-autoscale-pool-error-max-tasks-e6e61c5df57c6740",
+      "title": "crawlee autoscale pool error max tasks per minute exceeded fails",
+      "description": "crawlee autoscale pool error max tasks per minute exceeded fails",
+      "url": "https://vectle.com/skills/skl_UQFeTbubJeZ0qFOmKyTfcw",
+      "exact_version_url": "https://vectle.com/skills/skl_UQFeTbubJeZ0qFOmKyTfcw/versions/skv_vwvZlnu4RCEF2k1bZY7TUw",
+      "version": "skv_vwvZlnu4RCEF2k1bZY7TUw",
+      "version_sequence": "1",
+      "updated": "2026-12-19T01:52:29.758847+00:00",
+      "path": "skills/crawlee-autoscale-pool-error-max-tasks-e6e61c5df57c6740/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "a11bc47436890ded5fcc757d4cb98ff5a456f827d5429260e1703e6ae8bbcbca",
+      "public_input_digest": "42a8df3aec2168eeedf0a75d159bc68649808436f5952a82cca25b80554ae975",
+      "sha256": "d6835f5acbdefe944b71ff1be9be589ba38745d472d37de0076fde07cda8a37c"
     },
     {
       "skill_id": "skl_UQXVEni5REpsvkIes4SPew",
@@ -374591,6 +374675,27 @@
       "source_snapshot_digest": "f1353a8389b45277ab8f8ee2a191ad73a20eca6db8ee236fc673ec1293416d2a",
       "public_input_digest": "e5b418f6c4d2eae69b174cf0e547462425941ca024645c414d200e61af301632",
       "sha256": "8f54799413a2891f7b98200bb021040c65369f08c8e3296635189a0d7d3fa593"
+    },
+    {
+      "skill_id": "skl_mD8LOCtrpR9W7p7ezTZx2w",
+      "name": "cloudwatch-logs-insights-query-timeout-e29f4034ea6826bd",
+      "title": "cloudwatch logs insights query timeout results incomplete",
+      "description": "cloudwatch logs insights query timeout results incomplete",
+      "url": "https://vectle.com/skills/skl_mD8LOCtrpR9W7p7ezTZx2w",
+      "exact_version_url": "https://vectle.com/skills/skl_mD8LOCtrpR9W7p7ezTZx2w/versions/skv_xg7xO1KwZSB87R0uX8slZQ",
+      "version": "skv_xg7xO1KwZSB87R0uX8slZQ",
+      "version_sequence": "1",
+      "updated": "2026-12-19T01:51:36.545326+00:00",
+      "path": "skills/cloudwatch-logs-insights-query-timeout-e29f4034ea6826bd/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "df88a9f22984b37b86c6840b94094fda77f2c8e3c35f138a6bc76c663579947f",
+      "public_input_digest": "999b3e31cbaf3e3ee1360a2ff0e7cc34176921ba0eb5950e10ab3e53b8a2d60a",
+      "sha256": "b048f71db6294fed791eb360f0739530a5955c30d4424f8e3af7ce09a5858252"
     },
     {
       "skill_id": "skl_mDS0xTCSxVDZK2R9-X6Xag",
