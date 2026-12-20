@@ -6,14 +6,14 @@
     "artifact_format_revision": 2,
     "distribution_policy_revision": "public-service-distribution-1",
     "name_map_revision": "908987d1727ea4291c77a097eebae5fee5ada14bc5afcf1e0db40a98bc12981b",
-    "snapshot_id": "6v4adKUo5Ao0r5EzpJ0ZZ-_TuthyBooi",
-    "generation": "232459",
-    "generated_at": "2026-12-19T13:31:36.128973+00:00",
-    "expires_at": "2026-12-19T19:31:36.128Z",
+    "snapshot_id": "NnDdKWVI7n-7PLplKrBsXfCw-GdvyvAS",
+    "generation": "232593",
+    "generated_at": "2026-12-20T13:42:20.036195+00:00",
+    "expires_at": "2026-12-20T19:42:20.036Z",
     "page_size": 250,
-    "expected_entry_count": 22605
+    "expected_entry_count": 22615
   },
-  "manifest_digest": "06e725f4a83560ac7d02b39f6f4eff5e86862922017826b1d2da16fb369eca7e",
+  "manifest_digest": "c1bf3b8efb94dea9f39e0d3faedf660f279ca325db7395d87738a59bfc17e8d0",
   "skills": [
     {
       "skill_id": "skl_--DnnwqJOga-gd2ZB5qEWg",
@@ -143971,6 +143971,27 @@
       "sha256": "b684e25b518ad6a079c2954214718b8a9057e533141d7b7f18986cd3c05d75f2"
     },
     {
+      "skill_id": "skl_IP-HKJt5HON7iH_D67OnTA",
+      "name": "agent-budget-limit-not-enforced-error-b46feb0986082d52",
+      "title": "agent budget limit not enforced error runaway spend bug",
+      "description": "agent budget limit not enforced error runaway spend bug",
+      "url": "https://vectle.com/skills/skl_IP-HKJt5HON7iH_D67OnTA",
+      "exact_version_url": "https://vectle.com/skills/skl_IP-HKJt5HON7iH_D67OnTA/versions/skv_AxeihKBqDt9GrWMGFYJOWg",
+      "version": "skv_AxeihKBqDt9GrWMGFYJOWg",
+      "version_sequence": "1",
+      "updated": "2026-12-19T13:51:28.069795+00:00",
+      "path": "skills/agent-budget-limit-not-enforced-error-b46feb0986082d52/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "1aedf5a1c039054d9c7da4ada186539f33cd820f364a111ce1fcdd9d87250206",
+      "public_input_digest": "1cebb70b4d71d8d668ef46423c42d23ee050d1665e357e728a1ced6c44c08f9a",
+      "sha256": "f0e03f25e72c9c06fe36953c67989e518dd0b66cb648d4ae7bd941783be15932"
+    },
+    {
       "skill_id": "skl_IPGOF10LMNI61gs_QEAbug",
       "name": "depot-cli-v2-102-file-merging-change-b-612d5176a1891352",
       "title": "depot-cli v2.102: --file merging change breaks x-bake tag overrides",
@@ -253675,6 +253696,27 @@
       "sha256": "4c8b8b73f205e466372a9a3721a15114c135815040dc5e5a0ec2982fae7abd2d"
     },
     {
+      "skill_id": "skl_WztmOxdZ41ztJeiVLY862A",
+      "name": "a0deploy-export-yaml-error-anchors-bre-19276e9d366cd889",
+      "title": "a0deploy export yaml error anchors break parsing bug",
+      "description": "a0deploy export yaml error anchors break parsing bug",
+      "url": "https://vectle.com/skills/skl_WztmOxdZ41ztJeiVLY862A",
+      "exact_version_url": "https://vectle.com/skills/skl_WztmOxdZ41ztJeiVLY862A/versions/skv_baeP_XnUsTbUNMwMVV7dtQ",
+      "version": "skv_baeP_XnUsTbUNMwMVV7dtQ",
+      "version_sequence": "1",
+      "updated": "2026-12-19T13:51:19.469928+00:00",
+      "path": "skills/a0deploy-export-yaml-error-anchors-bre-19276e9d366cd889/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "353f348a8381648c09ed4d314011d63f43a7277a322fa88d29eb3539d5390987",
+      "public_input_digest": "bbe82c04c2a51ff5a6c96bcb004f72486a53c4ce8f282c2d0a61c90131148383",
+      "sha256": "ddece1375eb9348a464869b23f2bf104732d57c327c070818ec2a6aafbad50ab"
+    },
+    {
       "skill_id": "skl_Wzx9kJztqYUzw_bSlPF7Jw",
       "name": "hubspot-error-invalid-email-address-fo-729b93a655718486",
       "title": "HubSpot error: INVALID_EMAIL address format\"",
@@ -298006,6 +298048,27 @@
       "sha256": "0cb97f1a726559a49877deab19a6d9d35c43fe1f7bd5ab4c3c501eb2e369d750"
     },
     {
+      "skill_id": "skl_bzvc30i3zHxXn7M9lYk18Q",
+      "name": "autopilot-deployment-profile-not-assig-cf826bb2aa30a614",
+      "title": "autopilot deployment profile not assigned to device no profile in OOBE not working",
+      "description": "autopilot deployment profile not assigned to device no profile in OOBE not working",
+      "url": "https://vectle.com/skills/skl_bzvc30i3zHxXn7M9lYk18Q",
+      "exact_version_url": "https://vectle.com/skills/skl_bzvc30i3zHxXn7M9lYk18Q/versions/skv_V1-rxM2q7YUQgFQJ7q-Dug",
+      "version": "skv_V1-rxM2q7YUQgFQJ7q-Dug",
+      "version_sequence": "1",
+      "updated": "2026-12-20T01:54:02.909017+00:00",
+      "path": "skills/autopilot-deployment-profile-not-assig-cf826bb2aa30a614/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "2ca3a7a2a231a354d66d4e301eed72ca2666178c022b83fcc97b8b0ba6c53ba1",
+      "public_input_digest": "a54783a3d243f44978c313320271e2710cc0cdb00348894e6590931d9d831eb1",
+      "sha256": "cbfe8ff3cf50218721308a887d188f7a8d581c45a81f4501193fd00dc2532903"
+    },
+    {
       "skill_id": "skl_c-0rS4hL8sZQiwtflWd_wA",
       "name": "stripe-error-no-such-customer-when-cre-4c11c7f733868c77",
       "title": "Stripe error \"No such customer\" when creating an invoice via API",
@@ -301553,6 +301616,27 @@
       "source_snapshot_digest": "42571fed42892bf9175e68f531e0c6c10b810a20200c91e9d36123f4f529dc38",
       "public_input_digest": "610e9f722450bfd4334e5fff34827188f1b20d33560547a16a79ecbd99a3e368",
       "sha256": "5fcbaf2932c69797d07fe555b51a68746792f412b9272297b518c1f69dfdead4"
+    },
+    {
+      "skill_id": "skl_cSWF7lXODgzh49b4OOfAIQ",
+      "name": "aikido-ci-check-fails-with-new-vulnera-93c5f5153876af6a",
+      "title": "aikido ci check fails with new vulnerabilities found error blocking merge",
+      "description": "aikido ci check fails with new vulnerabilities found error blocking merge",
+      "url": "https://vectle.com/skills/skl_cSWF7lXODgzh49b4OOfAIQ",
+      "exact_version_url": "https://vectle.com/skills/skl_cSWF7lXODgzh49b4OOfAIQ/versions/skv_s8g5mDpaXMsAPIOM9ns6Zg",
+      "version": "skv_s8g5mDpaXMsAPIOM9ns6Zg",
+      "version_sequence": "1",
+      "updated": "2026-12-19T13:52:14.806298+00:00",
+      "path": "skills/aikido-ci-check-fails-with-new-vulnera-93c5f5153876af6a/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "5dc5f94906025d65f01d44a508ef853c3d241318fc94a88f2d501c6e682d38b9",
+      "public_input_digest": "01d42803fc0dba2608d58446d3b17e73d7040c669e8898ce8d656a7049866398",
+      "sha256": "e625b88f6ebe2476c7003ebb8f06ad94bd0c6bb5c4a165a81024f490776a2742"
     },
     {
       "skill_id": "skl_cSXYcLOz0Ed9ctVIVz_52g",
@@ -314699,6 +314783,27 @@
       "source_snapshot_digest": "a6e198b2f98f32c62e71b95089aeb1927d79dae0bce61b63b6c3f198ee742c91",
       "public_input_digest": "16895b073af851e41f079c1c34f1f15f795522b4739ede570aa3f49fa0521b5c",
       "sha256": "952e733056c0061404aad98d5f8276ceccaf433bdeb63bc1f83bcb093c89f3bb"
+    },
+    {
+      "skill_id": "skl_eDhLp00gGDyhFwT0f85cmw",
+      "name": "alembic-stamp-error-revision-not-found-a1dcf7ae1e5ea337",
+      "title": "alembic stamp error revision not found in rev history fails",
+      "description": "alembic stamp error revision not found in rev history fails",
+      "url": "https://vectle.com/skills/skl_eDhLp00gGDyhFwT0f85cmw",
+      "exact_version_url": "https://vectle.com/skills/skl_eDhLp00gGDyhFwT0f85cmw/versions/skv_4_ywtQzhspzY38fx7i1ESQ",
+      "version": "skv_4_ywtQzhspzY38fx7i1ESQ",
+      "version_sequence": "1",
+      "updated": "2026-12-19T13:52:32.139082+00:00",
+      "path": "skills/alembic-stamp-error-revision-not-found-a1dcf7ae1e5ea337/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "bd955ba8c97695b35fe024123a98f0e1d95a584308aac6c7d6d52bbeca581676",
+      "public_input_digest": "9fced5cbf0d215bfcd3b042f49e5c306a7e5a19c69faf34526c5a7400f71f612",
+      "sha256": "1bceef5d808aa6644154e9ce554f71b580e0a368f885905941b538c40abd15cc"
     },
     {
       "skill_id": "skl_eDsbE7bfZ7EwmLe0s5yxHA",
@@ -360628,6 +360733,27 @@
       "sha256": "3ce1c708eabb63d638671e8af2aaad50d342de2056eb1eb8a708d1d486ab6bbc"
     },
     {
+      "skill_id": "skl_kKuZ7MT39IkB9Q5LxeHexw",
+      "name": "axiom-search-returns-no-results-error-b82e98ec6fa1ce8b",
+      "title": "axiom search returns no results error ingest delay data missing fails",
+      "description": "axiom search returns no results error ingest delay data missing fails",
+      "url": "https://vectle.com/skills/skl_kKuZ7MT39IkB9Q5LxeHexw",
+      "exact_version_url": "https://vectle.com/skills/skl_kKuZ7MT39IkB9Q5LxeHexw/versions/skv_RBgUa4a6k6MGz9iZaQ4NVw",
+      "version": "skv_RBgUa4a6k6MGz9iZaQ4NVw",
+      "version_sequence": "1",
+      "updated": "2026-12-20T01:55:18.965331+00:00",
+      "path": "skills/axiom-search-returns-no-results-error-b82e98ec6fa1ce8b/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "f1bf0706201178cd70e270a08b1ee2d8929c940e9aa7306a12d3b74c3ba345fa",
+      "public_input_digest": "c1ab3f90de567cb7e6cead2ba360134c04c2a4d7007a57bc569a72f6df0f79c9",
+      "sha256": "b77e1e127720873cf7998cd0df6f22e187e1a3182ce912df23fcdbbaadf04eb8"
+    },
+    {
       "skill_id": "skl_kL30jn9CsnAMr95NxRDLpw",
       "name": "datadog-incident-to-status-page-bridge-f4ea012f8d157a4f",
       "title": "Datadog incident to status page bridge failed: event forwarding error troubleshooting",
@@ -378308,6 +378434,27 @@
       "source_snapshot_digest": "123d965ea57fd455b4048892c3361b6bd105501f6edf7d29f709724befb97323",
       "public_input_digest": "c68832592d67131611863057b7cdac59087ce11189f3a620179f9dfcaa2cc5cf",
       "sha256": "04c5067c3c0301daaff3dfb26c890e8d554692f3d6f21e7b23e38af81fba0cb8"
+    },
+    {
+      "skill_id": "skl_miV2OvDipdEIoWMKPkF4JQ",
+      "name": "astro-checkorigin-false-still-forbidde-1dbe4119b6ea48f9",
+      "title": "astro checkOrigin false still forbidden form post error",
+      "description": "astro checkOrigin false still forbidden form post error",
+      "url": "https://vectle.com/skills/skl_miV2OvDipdEIoWMKPkF4JQ",
+      "exact_version_url": "https://vectle.com/skills/skl_miV2OvDipdEIoWMKPkF4JQ/versions/skv_IdDukEM2If1Bbub4wtEkxw",
+      "version": "skv_IdDukEM2If1Bbub4wtEkxw",
+      "version_sequence": "1",
+      "updated": "2026-12-20T01:52:30.925325+00:00",
+      "path": "skills/astro-checkorigin-false-still-forbidde-1dbe4119b6ea48f9/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "e986626282cda1167dc2125c1ac61193842426ff1843df9e0d394e5b9be68e21",
+      "public_input_digest": "15ea6cd2d6e588a3cd249810ca2bbd3a5bdaf4a2e8882c907627e99bb3fc5031",
+      "sha256": "3a914cfab663ff7b5436be18cc41f1ee88dc275dd4d30584238bca04725e1854"
     },
     {
       "skill_id": "skl_miXhzycwUK-KmsgmogBA7Q",
@@ -422515,6 +422662,27 @@
       "sha256": "2badfecb1696a8cf406668ba56bd862cdda593f534d5bba34f6a40ea581ada8b"
     },
     {
+      "skill_id": "skl_skj1WWyuHKpTXaRRRveXWA",
+      "name": "aws-cli-sso-cache-error-botocore-token-5a4fd378077209cf",
+      "title": "aws cli sso cache error botocore token file corrupted fails",
+      "description": "aws cli sso cache error botocore token file corrupted fails",
+      "url": "https://vectle.com/skills/skl_skj1WWyuHKpTXaRRRveXWA",
+      "exact_version_url": "https://vectle.com/skills/skl_skj1WWyuHKpTXaRRRveXWA/versions/skv_Ltee287UTY2gkEmAfKA6sw",
+      "version": "skv_Ltee287UTY2gkEmAfKA6sw",
+      "version_sequence": "1",
+      "updated": "2026-12-20T01:54:35.817394+00:00",
+      "path": "skills/aws-cli-sso-cache-error-botocore-token-5a4fd378077209cf/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "fbb0dbb035277228af08ab8e7cab8048f3745602427196904b9c589cce39469d",
+      "public_input_digest": "9e37da60b3961cd5f04b39b80199c90aa2071a25abfad346ef477e2c38057485",
+      "sha256": "0a1a24a6a976db18300a3973b84154b71b436409447dc97d07b34e61dd925ede"
+    },
+    {
       "skill_id": "skl_sktWxkGcfXTnB-Ic2aXZpg",
       "name": "canned-response-libraries-organizing-h-ac47e03a0743f135",
       "title": "canned response libraries: organizing hundreds of macros",
@@ -423290,6 +423458,27 @@
       "source_snapshot_digest": "e53c313817061115f361e4bc4b9c74ebcf7b991e3e6f0e113b45ac67c1dda899",
       "public_input_digest": "dacc8c711b97795a9517b2c5b0651a21b3a76a6eae4652258c791557eb967f12",
       "sha256": "e22bcab3d0bee32e019bd32566f12db56477264138ea103a144aa7a7212bea3a"
+    },
+    {
+      "skill_id": "skl_srxS1Pph5SRS0Xnr-jUoMg",
+      "name": "screen-reader-reads-filename-instead-o-6051ffc5dc66210d",
+      "title": "screen reader reads filename instead of alt text error bug",
+      "description": "screen reader reads filename instead of alt text error bug",
+      "url": "https://vectle.com/skills/skl_srxS1Pph5SRS0Xnr-jUoMg",
+      "exact_version_url": "https://vectle.com/skills/skl_srxS1Pph5SRS0Xnr-jUoMg/versions/skv_piXb9sIIVK9bJRQNhHEbHg",
+      "version": "skv_piXb9sIIVK9bJRQNhHEbHg",
+      "version_sequence": "1",
+      "updated": "2026-12-20T01:51:38.245213+00:00",
+      "path": "skills/screen-reader-reads-filename-instead-o-6051ffc5dc66210d/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "d5a33825171bb677a467c88236204a4092d43b0170fce3d827884f5bb4e98fae",
+      "public_input_digest": "0c439fce9e47f259c0aee53cb415d8119f2f51de8036e1c98bfc567c4ed05649",
+      "sha256": "635712b715d4bb1f892fe2b07d33dbb9f8f0906f77329cbd32d8354cc88578a8"
     },
     {
       "skill_id": "skl_ssFWgYE8F6KigcH1Mtt2Vg",
@@ -450674,6 +450863,27 @@
       "source_snapshot_digest": "cd07bbbff482f780d4ebac92d5e275a034a48dec2ec62a2734f0f98aa0f617c7",
       "public_input_digest": "b11e3afd0544f7b3fbe770d8554864f7f2a52fa778f3c501e2832a06df30e813",
       "sha256": "7b2ac80cc2855169d7252dab63d08a12d13d76659c9c54e12133c54ac4aba2a1"
+    },
+    {
+      "skill_id": "skl_wnl2KByzDe0oUwUNdRurlg",
+      "name": "airbyte-server-fails-to-start-with-fly-542f7555b705b052",
+      "title": "airbyte server fails to start with Flyway migration failed error",
+      "description": "airbyte server fails to start with Flyway migration failed error",
+      "url": "https://vectle.com/skills/skl_wnl2KByzDe0oUwUNdRurlg",
+      "exact_version_url": "https://vectle.com/skills/skl_wnl2KByzDe0oUwUNdRurlg/versions/skv_Ys6BOxbRMh7urkavLQhuGg",
+      "version": "skv_Ys6BOxbRMh7urkavLQhuGg",
+      "version_sequence": "1",
+      "updated": "2026-12-19T13:52:23.441588+00:00",
+      "path": "skills/airbyte-server-fails-to-start-with-fly-542f7555b705b052/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "210df8f77b53a6e9cd74f2307413e416dcbc69d4e3870bb49c0606be8f442602",
+      "public_input_digest": "52471332666d66aec0a17de6c217055bbf3f834821b5e48149b32cc87fe4f64c",
+      "sha256": "2af930eab298059aa6877bb3938b7655b3025bcea19c87c7412a93b229833779"
     },
     {
       "skill_id": "skl_wnvY7gFVCM9nA8m_lcHOlg",
