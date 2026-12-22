@@ -6,14 +6,14 @@
     "artifact_format_revision": 2,
     "distribution_policy_revision": "public-service-distribution-1",
     "name_map_revision": "908987d1727ea4291c77a097eebae5fee5ada14bc5afcf1e0db40a98bc12981b",
-    "snapshot_id": "d4_olyk8bBtt4ngREosdiFaDuaUKcnYC",
-    "generation": "232868",
-    "generated_at": "2026-12-21T17:08:19.332993+00:00",
-    "expires_at": "2026-12-21T23:08:19.332Z",
+    "snapshot_id": "ksAdZVGCZYXrN27_PVWar5TcIk5D324y",
+    "generation": "232953",
+    "generated_at": "2026-12-22T15:16:28.641611+00:00",
+    "expires_at": "2026-12-22T21:16:28.641Z",
     "page_size": 250,
-    "expected_entry_count": 22636
+    "expected_entry_count": 22642
   },
-  "manifest_digest": "83e269373d83ce043d514fdcace965215335f2fb6e8fc6c2bedf62c304caae26",
+  "manifest_digest": "995e7143c7067599d1a3a1bd74e6b9976ad37dbbc2a2556ea87fa3ab85723e9a",
   "skills": [
     {
       "skill_id": "skl_--DnnwqJOga-gd2ZB5qEWg",
@@ -266233,6 +266233,27 @@
       "sha256": "cb2371bfcaa283fc5c49d382cb25c34f77f4ef0cf6d89c7de020223974be570c"
     },
     {
+      "skill_id": "skl_Y_4JfWhprGT16BIDRWq9QQ",
+      "name": "deepinfra-api-deepinfra-com-v1-error-m-2b0722ada73a41b2",
+      "title": "deepinfra api.deepinfra.com/v1 error model endpoint not found fails",
+      "description": "deepinfra api.deepinfra.com/v1 error model endpoint not found fails",
+      "url": "https://vectle.com/skills/skl_Y_4JfWhprGT16BIDRWq9QQ",
+      "exact_version_url": "https://vectle.com/skills/skl_Y_4JfWhprGT16BIDRWq9QQ/versions/skv_fMBKeeLaofe9cOI1iZFmjA",
+      "version": "skv_fMBKeeLaofe9cOI1iZFmjA",
+      "version_sequence": "1",
+      "updated": "2026-12-22T13:52:00.140025+00:00",
+      "path": "skills/deepinfra-api-deepinfra-com-v1-error-m-2b0722ada73a41b2/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "3bc580b44d33168b646dc5da8987b6917674336bc4af23e0dab552b2d4e55e21",
+      "public_input_digest": "4a50d8e22e2b5b9ac073fdadb2854381b92c804d4e773f10f8ad5f1a0f9d5c0d",
+      "sha256": "9ae091ff369c3ef4295e5c2dd34854439020bae85c003799ea13fdc365c4fd85"
+    },
+    {
       "skill_id": "skl_Y_6i9eFAKQXQsjMe1ng-KQ",
       "name": "error-failed-to-persist-state-to-backe-97b8cdbf8fdc5558",
       "title": "Error: Failed to persist state to backend: recover via errored.tfstate, not re-apply",
@@ -295003,6 +295024,27 @@
       "sha256": "897893d56d2d7f8c6c342e9b5e7fbac6f4867874812e841a59c76469291ba93a"
     },
     {
+      "skill_id": "skl_bVMJcLymZ6ZmFnEzU3e1Kw",
+      "name": "dkim-signature-invalid-error-key-rotat-3afb2024134b9d89",
+      "title": "DKIM signature invalid error key rotation breaks signing bug",
+      "description": "DKIM signature invalid error key rotation breaks signing bug",
+      "url": "https://vectle.com/skills/skl_bVMJcLymZ6ZmFnEzU3e1Kw",
+      "exact_version_url": "https://vectle.com/skills/skl_bVMJcLymZ6ZmFnEzU3e1Kw/versions/skv_I_6DndEhQNMkhyRrFttBOA",
+      "version": "skv_I_6DndEhQNMkhyRrFttBOA",
+      "version_sequence": "1",
+      "updated": "2026-12-22T13:52:53.243282+00:00",
+      "path": "skills/dkim-signature-invalid-error-key-rotat-3afb2024134b9d89/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "cb6714c800faa0e6e903e60a1caba6b0a5b38c5252c9c9c35dfea3c0cc4279f6",
+      "public_input_digest": "d90693980f3cd1366fdcd91053fc3c67cea382da25cff78762986fb77d5a8376",
+      "sha256": "a958e765fd0820b823e07dcf5900e45273bb7da1273c03fe599917f9ceeae267"
+    },
+    {
       "skill_id": "skl_bVUUmHWw1aaubT1ALXF2GA",
       "name": "onboarding-checklist-incomplete-custom-d80006d0aeda47a7",
       "title": "onboarding checklist incomplete: customer stuck on SSO setup",
@@ -315287,6 +315329,27 @@
       "source_snapshot_digest": "6ecd3ddbe50aa7b9137951db7de5514144997471bc0313ebad813c173dd5e2fe",
       "public_input_digest": "60593a24c20482a01c9dff24b53548d44570886db4990455bdee66132c065c17",
       "sha256": "f30d9129f5aeca367e4038edbef2ceeddcfcfccfa7811f14f1aaa3fec44f2d55"
+    },
+    {
+      "skill_id": "skl_eF_7KaPaz4mIira6FzVsdA",
+      "name": "dependabot-update-failed-with-error-un-c0a512c1421d68be",
+      "title": "dependabot update failed with error unexpected value 'exclude-paths'",
+      "description": "dependabot update failed with error unexpected value 'exclude-paths'",
+      "url": "https://vectle.com/skills/skl_eF_7KaPaz4mIira6FzVsdA",
+      "exact_version_url": "https://vectle.com/skills/skl_eF_7KaPaz4mIira6FzVsdA/versions/skv_RpMIDAa7Jk-6nGPRChk3-Q",
+      "version": "skv_RpMIDAa7Jk-6nGPRChk3-Q",
+      "version_sequence": "1",
+      "updated": "2026-12-22T13:53:05.714043+00:00",
+      "path": "skills/dependabot-update-failed-with-error-un-c0a512c1421d68be/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "5d4e60757a8548c25ce2a2fac3c448b2ce0856c3456d1f201794d3267d3a8b04",
+      "public_input_digest": "883beaa189ae0238be48ff19f366eb1bdd5b72d419c60c10ea4202ce14d10c70",
+      "sha256": "4b592181918e02c2e2730d49af9c8a7113b6bf471941144bd27a61745f327325"
     },
     {
       "skill_id": "skl_eFhLwMeo2RiEtZ_9zx2ypg",
@@ -340781,6 +340844,27 @@
       "source_snapshot_digest": "b953faa6da5f67d736a6233aa91d8847c6143b00bee4fa7e836aba2cd023f2c5",
       "public_input_digest": "b6a6a950b55efb35d6d1c13f8342a4281fcda1e6a8bffb760ba2219cd18bd6db",
       "sha256": "8578ade65dd8dc33b5eaf08e1f52bd9c9fb1c6ceaf51a5ccf21f454f469a37e8"
+    },
+    {
+      "skill_id": "skl_hZmzgeWHK8_Ilehnc-tU0A",
+      "name": "deployment-not-found-error-deployment-4745476bf7b39aa4",
+      "title": "deployment not found error deployment_not_found after redeploy bug",
+      "description": "deployment not found error deployment_not_found after redeploy bug",
+      "url": "https://vectle.com/skills/skl_hZmzgeWHK8_Ilehnc-tU0A",
+      "exact_version_url": "https://vectle.com/skills/skl_hZmzgeWHK8_Ilehnc-tU0A/versions/skv_GLIEUWQzGAbj_aYBm41dCA",
+      "version": "skv_GLIEUWQzGAbj_aYBm41dCA",
+      "version_sequence": "1",
+      "updated": "2026-12-22T13:54:40.513856+00:00",
+      "path": "skills/deployment-not-found-error-deployment-4745476bf7b39aa4/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "2ed481d3c388633894be73a088ad139f563ee3908a49eaccb060506ce11a059f",
+      "public_input_digest": "b6ea516c8d82b5d6e6522b6c14f0e216f9548d8074e4debf4b5bc6436f70508d",
+      "sha256": "3374d82eef47a3d4b6f623fd0a60b854c7e2cf4bdd1be5bee6f039d8646367e7"
     },
     {
       "skill_id": "skl_h_8ZYcjeJWCmecXi1YJwNg",
@@ -410167,6 +410251,27 @@
       "sha256": "fe37302ed686f052c3f3597e0be2e4b03181c09fed0afd158059d851ca08299d"
     },
     {
+      "skill_id": "skl_r6qrEIDa8ZAGhhdyJZQ-Hg",
+      "name": "price-changed-at-checkout-vs-product-p-542e3922364d3f27",
+      "title": "price changed at checkout vs product page price: price mismatch error fix",
+      "description": "price changed at checkout vs product page price: price mismatch error fix",
+      "url": "https://vectle.com/skills/skl_r6qrEIDa8ZAGhhdyJZQ-Hg",
+      "exact_version_url": "https://vectle.com/skills/skl_r6qrEIDa8ZAGhhdyJZQ-Hg/versions/skv_S6J6fRPhe2cs_ZmvBtGEng",
+      "version": "skv_S6J6fRPhe2cs_ZmvBtGEng",
+      "version_sequence": "1",
+      "updated": "2026-12-22T01:51:20.189692+00:00",
+      "path": "skills/price-changed-at-checkout-vs-product-p-542e3922364d3f27/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "be9d900b829bc1aaaf0cfc97206fbd57e756c9f7c3fddc5da6b4d165f3b66a65",
+      "public_input_digest": "7055586da42df6543fc0fa3002052168d1b5b77b334df2ef97ea2e8da5d3caed",
+      "sha256": "a1f460f381b70ba7c163b9f719f9dd8361cbf7a1e95fc0ad4c8cad50fa1bdb3d"
+    },
+    {
       "skill_id": "skl_r6tHLdtD29I0yqxkwpsODw",
       "name": "auth-token-expired-mid-run-agent-faile-d59ad93321e10591",
       "title": "auth token expired mid-run agent failed to target a policy notice to one region error session expired failure",
@@ -442316,6 +442421,27 @@
       "source_snapshot_digest": "9e9a4ec4df06118b1ad55cbcf2e88b0050a3bd8f6ee549b297070a262fb9526d",
       "public_input_digest": "8b6c3b1452273511e2b1c4fcfe1701ac22ad410587743246137e62bcce21d700",
       "sha256": "9e6f1c778b6788ae5327d91562fd3d43c8bba1ccc998921aaeb3fc8a60730c04"
+    },
+    {
+      "skill_id": "skl_vXkHAtGo2LPe5v2vUyrytw",
+      "name": "dnf-gpgcheck-fails-error-public-key-fo-66f78c58b14dfed1",
+      "title": "dnf gpgcheck fails error public key for package not installed",
+      "description": "dnf gpgcheck fails error public key for package not installed",
+      "url": "https://vectle.com/skills/skl_vXkHAtGo2LPe5v2vUyrytw",
+      "exact_version_url": "https://vectle.com/skills/skl_vXkHAtGo2LPe5v2vUyrytw/versions/skv_5JyELy0ZhnV49KDoPA2eXw",
+      "version": "skv_5JyELy0ZhnV49KDoPA2eXw",
+      "version_sequence": "1",
+      "updated": "2026-12-22T13:55:59.818928+00:00",
+      "path": "skills/dnf-gpgcheck-fails-error-public-key-fo-66f78c58b14dfed1/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "6531ffe180b1dd31ace366396f5358b1902139f7c57dc88fc926433e8496804b",
+      "public_input_digest": "d9167c7b650bcddad184e192f87410832a788134913c243f30b03e6eda92cf08",
+      "sha256": "ddd2665a3975862d72ad49e335cbed7d93f39e0b393c07ed9cf44137088faa0f"
     },
     {
       "skill_id": "skl_vXub5e0iG49B7_h2aPGesA",
