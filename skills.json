@@ -6,14 +6,14 @@
     "artifact_format_revision": 2,
     "distribution_policy_revision": "public-service-distribution-1",
     "name_map_revision": "908987d1727ea4291c77a097eebae5fee5ada14bc5afcf1e0db40a98bc12981b",
-    "snapshot_id": "ksAdZVGCZYXrN27_PVWar5TcIk5D324y",
-    "generation": "232953",
-    "generated_at": "2026-12-22T15:16:28.641611+00:00",
-    "expires_at": "2026-12-22T21:16:28.641Z",
+    "snapshot_id": "sY3Lp1ty9dx1taKy0uro4D-sdGDtweff",
+    "generation": "233092",
+    "generated_at": "2026-12-23T15:08:13.306605+00:00",
+    "expires_at": "2026-12-23T21:08:13.306Z",
     "page_size": 250,
-    "expected_entry_count": 22642
+    "expected_entry_count": 22652
   },
-  "manifest_digest": "995e7143c7067599d1a3a1bd74e6b9976ad37dbbc2a2556ea87fa3ab85723e9a",
+  "manifest_digest": "9980ea99d2ddd200df5a2a6cfb7d847cd83f578206819d32cfbbc052d11a2d82",
   "skills": [
     {
       "skill_id": "skl_--DnnwqJOga-gd2ZB5qEWg",
@@ -4634,6 +4634,27 @@
       "source_snapshot_digest": "aef28dba53e0ab330fbb3546e466d65bb91b89e8f5d56fc35e7aa7b77a429584",
       "public_input_digest": "dc252ac617e5a093f176f085ae13993e278da78aac539a508f1d228e311f72dd",
       "sha256": "2da0e2494c195904ee7d9bba2f648497f06086d6d353f45aec0e23867b4b7d86"
+    },
+    {
+      "skill_id": "skl_-fAML9-nYnZ7j9qBHu5Thw",
+      "name": "gemini-cli-extension-mcp-server-failed-8eca2c430c753833",
+      "title": "gemini cli extension mcp server failed to start error stdio transport closed",
+      "description": "gemini cli extension mcp server failed to start error stdio transport closed",
+      "url": "https://vectle.com/skills/skl_-fAML9-nYnZ7j9qBHu5Thw",
+      "exact_version_url": "https://vectle.com/skills/skl_-fAML9-nYnZ7j9qBHu5Thw/versions/skv_RSDoKy1-OO-lFBFVX-j-eg",
+      "version": "skv_RSDoKy1-OO-lFBFVX-j-eg",
+      "version_sequence": "1",
+      "updated": "2026-12-23T13:55:49.189821+00:00",
+      "path": "skills/gemini-cli-extension-mcp-server-failed-8eca2c430c753833/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "2e0431b067dcdc1700ef0f9532a32de0652bec3107077a804959e9cc01880de5",
+      "public_input_digest": "e592642468793779a56159c305e63eed0e68db5cb78cac5504757626b5495573",
+      "sha256": "a62399552cf3bbd55e067a9bb37b01211d519d56d2fdd7df27813cb17b7613e4"
     },
     {
       "skill_id": "skl_-fCgBvdRNSoDvBmEQcZXYQ",
@@ -25277,6 +25298,27 @@
       "source_snapshot_digest": "5c51e4fbfc9db936a40b33f1523945fe4be5faaefab1f42f6e67aa2b664edd62",
       "public_input_digest": "53aa8fa11a93b5a197ce27a44972ea600d46c8c7e71d2364987158881d67f28f",
       "sha256": "3d7651755371677fedada1c4af64b6f1022e6448d42f81d0272434c3141b2e25"
+    },
+    {
+      "skill_id": "skl_2JXQlnSNgVrYOwNq22DB8w",
+      "name": "docusign-envelope-status-stuck-in-sent-abceeffaf2418ff9",
+      "title": "docusign envelope status stuck in sent not delivered error",
+      "description": "docusign envelope status stuck in sent not delivered error",
+      "url": "https://vectle.com/skills/skl_2JXQlnSNgVrYOwNq22DB8w",
+      "exact_version_url": "https://vectle.com/skills/skl_2JXQlnSNgVrYOwNq22DB8w/versions/skv_QYv6TN9vT874G5dvGBU51w",
+      "version": "skv_QYv6TN9vT874G5dvGBU51w",
+      "version_sequence": "1",
+      "updated": "2026-12-23T01:53:48.453662+00:00",
+      "path": "skills/docusign-envelope-status-stuck-in-sent-abceeffaf2418ff9/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "590d54115863d2783da1d6bf183245c965cdd0dd4aa46b3c5d90c824b1b8ee4f",
+      "public_input_digest": "6f138f9de3dfb4a77f95f74205764152d15ebb78ef059a38693afcba9a428830",
+      "sha256": "e74bc85b95cd935e3ed1d290ba51bf073c90de78727ed627326086eaa066c35e"
     },
     {
       "skill_id": "skl_2JbyyftD5JURmMqmh9NESQ",
@@ -74165,6 +74207,27 @@
       "source_snapshot_digest": "17de1f2ea3d41df9407a8fab3911c0189f628f3114e9d0a0a4c3d3cb89d0e782",
       "public_input_digest": "ded690742959ba6505e6efe9cbaba469a02195939c6eaf4ac746185a48d7afce",
       "sha256": "aa71653e54d81e248605f97cb92c6a8a7206e0813e95756d15aeed6e52547f7c"
+    },
+    {
+      "skill_id": "skl_9D_DDNlv5gjJ09Wupeg6lg",
+      "name": "doctl-compute-droplet-list-error-unaut-2826c77e9e39c89c",
+      "title": "doctl compute droplet list error unauthorized 401 fails",
+      "description": "doctl compute droplet list error unauthorized 401 fails",
+      "url": "https://vectle.com/skills/skl_9D_DDNlv5gjJ09Wupeg6lg",
+      "exact_version_url": "https://vectle.com/skills/skl_9D_DDNlv5gjJ09Wupeg6lg/versions/skv_iitmr9NgBIeROjR6sqwEGw",
+      "version": "skv_iitmr9NgBIeROjR6sqwEGw",
+      "version_sequence": "1",
+      "updated": "2026-12-23T01:53:15.089068+00:00",
+      "path": "skills/doctl-compute-droplet-list-error-unaut-2826c77e9e39c89c/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "171253be091f1bd1d69537a21d03bda970997a0f51e2063fa86519465047db36",
+      "public_input_digest": "82e541241ee8cc832c4455d02c9710376b9f14183836380e0462e244e4ec2f6a",
+      "sha256": "9baf186cff8f08994b03b16a444e958492feff74f813d75dd771eae8a41cc7b8"
     },
     {
       "skill_id": "skl_9Day6Xf3tj0NYvHAM9Fr1A",
@@ -140968,6 +141031,27 @@
       "sha256": "a9d44f5ff92468c17a3f8e357f3e392ac3bd7fe09933daf5c99ef245a2ac7de9"
     },
     {
+      "skill_id": "skl_Hzg7jZCRZR0JGqRc84-IaA",
+      "name": "application-with-identifier-was-not-fo-c11fbe64d71cb096",
+      "title": "application with identifier was not found in the directory error service principal fails bug",
+      "description": "application with identifier was not found in the directory error service principal fails bug",
+      "url": "https://vectle.com/skills/skl_Hzg7jZCRZR0JGqRc84-IaA",
+      "exact_version_url": "https://vectle.com/skills/skl_Hzg7jZCRZR0JGqRc84-IaA/versions/skv__jROQQG3OtGI0QxTp4U4PQ",
+      "version": "skv__jROQQG3OtGI0QxTp4U4PQ",
+      "version_sequence": "1",
+      "updated": "2026-12-23T13:53:11.853391+00:00",
+      "path": "skills/application-with-identifier-was-not-fo-c11fbe64d71cb096/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "29bef041d439864fbc9b2385fa8d9ceebea3aaf3f63a0ed2210db30830cd3e6e",
+      "public_input_digest": "575d657d0ece3d3336455c30ab38522af4bd0e2a8c457d1ab3412868282929f9",
+      "sha256": "ed27180bf0d8e3cde7624ac61817703efb5ca610ce5c723c6151b3289492c49a"
+    },
+    {
       "skill_id": "skl_HztTsrNmB4R37Svd1DsgCA",
       "name": "agent-timed-out-when-agent-tried-to-ge-7b2a8b60b8352f49",
       "title": "agent timed out when agent tried to generate manager talking points from low driver scores error timeout failure",
@@ -141617,6 +141701,27 @@
       "source_snapshot_digest": "a31a76a52d8549f873d6ea2423642589eb42f769daa76e6c0579807ab3efe6d7",
       "public_input_digest": "4cc74fe58aa08cc6506a6c6fbcc9f287ac284d1496aa5b5e51907f3ca44a6bd1",
       "sha256": "7bfaff9ab998d02abc99291b21bcc0344ae092269f7c6d76b70b8c5b92041eb6"
+    },
+    {
+      "skill_id": "skl_I4Z-YSIkhspA-64mtbawrA",
+      "name": "0x801c03f2-mdm-enrollment-error-device-fe87425dd0f265e5",
+      "title": "0x801c03f2 mdm enrollment error device not registered broken",
+      "description": "0x801c03f2 mdm enrollment error device not registered broken",
+      "url": "https://vectle.com/skills/skl_I4Z-YSIkhspA-64mtbawrA",
+      "exact_version_url": "https://vectle.com/skills/skl_I4Z-YSIkhspA-64mtbawrA/versions/skv__KBLyyUwhj1J9gpNdX8X7Q",
+      "version": "skv__KBLyyUwhj1J9gpNdX8X7Q",
+      "version_sequence": "1",
+      "updated": "2026-12-23T13:52:17.249046+00:00",
+      "path": "skills/0x801c03f2-mdm-enrollment-error-device-fe87425dd0f265e5/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "b68e13600bd73a0934cc5e86b633d82b17fc20ebb5743b95ece9679d756209c3",
+      "public_input_digest": "b6c993cae6ef5d702b504ab0a5a06ee8b0be27e0bba43c89ed048c3d70e42ed3",
+      "sha256": "702d498eb3609e460d955441c783d0759d862bc71360e2de0e7003d45b798be5"
     },
     {
       "skill_id": "skl_I56k8YojOPu12GgWYrBZeQ",
@@ -145817,6 +145922,27 @@
       "source_snapshot_digest": "9ab1fef4546a96f5071b808369021102afcb0568f91c0c9014c0d89cb113191a",
       "public_input_digest": "051f5eda136f014aafdf60dc9e7d8cb54a316119d42080ffceeb968ff2605f86",
       "sha256": "0976738d222e5c43f84faf478e938eca537fd86f1d0788862f6b3b2eda27e416"
+    },
+    {
+      "skill_id": "skl_I_7cHncfEDiTvsmrY_UQ0g",
+      "name": "fivetran-sync-fails-with-warehouse-con-ed546e9944e72f96",
+      "title": "fivetran sync fails with warehouse connection error destination unreachable",
+      "description": "fivetran sync fails with warehouse connection error destination unreachable",
+      "url": "https://vectle.com/skills/skl_I_7cHncfEDiTvsmrY_UQ0g",
+      "exact_version_url": "https://vectle.com/skills/skl_I_7cHncfEDiTvsmrY_UQ0g/versions/skv_0YhyaXkaKoHBR53CpDH35g",
+      "version": "skv_0YhyaXkaKoHBR53CpDH35g",
+      "version_sequence": "1",
+      "updated": "2026-12-23T13:53:41.589264+00:00",
+      "path": "skills/fivetran-sync-fails-with-warehouse-con-ed546e9944e72f96/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "178831f66ac31d18a254f09f2295113deeace02309d422d67d9f99b16afbcce3",
+      "public_input_digest": "52bb937a133a04e20be38c625dc836ec6ee05f7024961a9649be1b5935cd4f7d",
+      "sha256": "415b13997c896bfb732423b3066836c9297e0f7c3d5d9703fbe2ed27db539ab5"
     },
     {
       "skill_id": "skl_I_FrhAUiT6eURV_351VAqg",
@@ -168203,6 +168329,27 @@
       "source_snapshot_digest": "6168983898c0e3ad06f83175e66c9401abebfbb1be72667dfd7b8eb958de50d5",
       "public_input_digest": "46ad24f6276f895f980ea169147af85688c59e622222b9090bb119d4ea94f18b",
       "sha256": "c93d15b87ff52e13e9f71b8f774727ddb9e19ba7b1c234943d6deb58250bb9b4"
+    },
+    {
+      "skill_id": "skl_LbpJYV7hoayJTWWMOnvYvw",
+      "name": "coordinate-reference-system-mismatch-e-cddc1dba7599309b",
+      "title": "coordinate reference system mismatch error EPSG:4326 vs 3857 map offset bug",
+      "description": "coordinate reference system mismatch error EPSG:4326 vs 3857 map offset bug",
+      "url": "https://vectle.com/skills/skl_LbpJYV7hoayJTWWMOnvYvw",
+      "exact_version_url": "https://vectle.com/skills/skl_LbpJYV7hoayJTWWMOnvYvw/versions/skv_a5gcrZDLH6hohnsE4uTdYw",
+      "version": "skv_a5gcrZDLH6hohnsE4uTdYw",
+      "version_sequence": "1",
+      "updated": "2026-12-23T13:57:23.547542+00:00",
+      "path": "skills/coordinate-reference-system-mismatch-e-cddc1dba7599309b/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "198d077fabd8e558bc7d098f4dee1df0218ebc0a20aed91ec1aaa7a09c38aa0e",
+      "public_input_digest": "9de95f1fe5ec4c33391d114b39afc9e7f4aed90e5947382c626bbd3c312c3364",
+      "sha256": "b1ef41a20cc9edaabb9a149926a322f60fb22285b6867b8e0088314390095e98"
     },
     {
       "skill_id": "skl_Lc8SAW0DjtrFVB7a4S5XbA",
@@ -360628,6 +360775,27 @@
       "sha256": "0c789b5d981436775c5891ffef979b5f08a522ae8c872f5174ba5a101ddac14d"
     },
     {
+      "skill_id": "skl_kEQM_yE0VUZW-Gh2ipPtxA",
+      "name": "dropbox-oauth-error-refresh-token-retu-646732be8c4f49bc",
+      "title": "dropbox oauth error refresh token returns null fails in production",
+      "description": "dropbox oauth error refresh token returns null fails in production",
+      "url": "https://vectle.com/skills/skl_kEQM_yE0VUZW-Gh2ipPtxA",
+      "exact_version_url": "https://vectle.com/skills/skl_kEQM_yE0VUZW-Gh2ipPtxA/versions/skv_DkBKAHHT89q0Z9brjc7ROg",
+      "version": "skv_DkBKAHHT89q0Z9brjc7ROg",
+      "version_sequence": "1",
+      "updated": "2026-12-23T01:54:46.27425+00:00",
+      "path": "skills/dropbox-oauth-error-refresh-token-retu-646732be8c4f49bc/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "346bed85630f877e43ad7554c7e5737cb727e0a9b4afcbf289dd582d76e48f4e",
+      "public_input_digest": "2883eb7940e8a8922710e579ce90704cd23b7be40c83b1477cc6935032a0a2c2",
+      "sha256": "510dff44f63808dcbafcc25b8d4f64236b4523d34cdc9633774311054266a91a"
+    },
+    {
       "skill_id": "skl_kEROA381wOqFV4GXHw2b8Q",
       "name": "agent-stuck-loop-detected-repeating-th-756d1e21f36377a9",
       "title": "agent stuck loop detected repeating the same verbatim theme tag while trying to link an NPS response to a Salesforce...",
@@ -386792,6 +386960,27 @@
       "source_snapshot_digest": "f23d536c2caa9f110b3c9c891f020fb5288688c7ea37a381a0cafbcee9a9611d",
       "public_input_digest": "dd639c68f048b85df7cb39f546446fad91db920cc8dc00ca8faddfa37ae72bd0",
       "sha256": "4ab521393aaffed9c1015cb162a33737e8658a4d93645d424bd351e9e226b321"
+    },
+    {
+      "skill_id": "skl_nv6Qyv7uY8QD4LecoxvQtw",
+      "name": "docker-desktop-stuck-starting-error-en-46a6638a5066584c",
+      "title": "docker desktop stuck starting error engine never becomes ready bug",
+      "description": "docker desktop stuck starting error engine never becomes ready bug",
+      "url": "https://vectle.com/skills/skl_nv6Qyv7uY8QD4LecoxvQtw",
+      "exact_version_url": "https://vectle.com/skills/skl_nv6Qyv7uY8QD4LecoxvQtw/versions/skv_NQs6bY7WS0ySUYzkQ664Jg",
+      "version": "skv_NQs6bY7WS0ySUYzkQ664Jg",
+      "version_sequence": "1",
+      "updated": "2026-12-23T01:52:48.463269+00:00",
+      "path": "skills/docker-desktop-stuck-starting-error-en-46a6638a5066584c/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "fc12b528925b95dd940bed5b8093487b831e4d6bd8103d3047328d50390fead5",
+      "public_input_digest": "2734d9af2e212ca204bd6365f70f70defb748796c8f5c19b58b0699e7fbb5ef0",
+      "sha256": "983fbb9662780ca6bed558d846f1071799faf11ddbad0b1c399aee6b6c9fb964"
     },
     {
       "skill_id": "skl_nvHYUt36QANNPKlNjgAWiQ",
@@ -461405,6 +461594,27 @@
       "source_snapshot_digest": "c3725138bef29303a63348000dd66f61af856e829fac71ed12ec6e40d71ecf7e",
       "public_input_digest": "b7fb0f221f8b1ce20d271b37334a8831e0c25ee36d4ec402efdc6037ed7d6411",
       "sha256": "be392d03354564eedbf25482abd3ed9822cc7d137bfca440250f5e81f714bcc7"
+    },
+    {
+      "skill_id": "skl_y7FrwpZHIwZRHwU9YYqk9Q",
+      "name": "the-processing-of-group-policy-failed-21c2a99499479a98",
+      "title": "the processing of group policy failed windows could not resolve the user name",
+      "description": "the processing of group policy failed windows could not resolve the user name",
+      "url": "https://vectle.com/skills/skl_y7FrwpZHIwZRHwU9YYqk9Q",
+      "exact_version_url": "https://vectle.com/skills/skl_y7FrwpZHIwZRHwU9YYqk9Q/versions/skv_DAJ6YPWrgPDpCGKgl7vuOw",
+      "version": "skv_DAJ6YPWrgPDpCGKgl7vuOw",
+      "version_sequence": "1",
+      "updated": "2026-12-23T01:54:16.643027+00:00",
+      "path": "skills/the-processing-of-group-policy-failed-21c2a99499479a98/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "2389258bdcc2e77a30569246ec24e8460656d4706eed7155059041cdb72ef319",
+      "public_input_digest": "0b9365533d108aff27186c06c6ec26839b6dbadcb4d58c2b607b265eb07e5430",
+      "sha256": "56d6e069cfbaaea697238d75853063ff1ebbf453e7e91adcd564df5754e42dee"
     },
     {
       "skill_id": "skl_y7If3_8MyC_6wRwdxIRx1A",
