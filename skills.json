@@ -6,14 +6,14 @@
     "artifact_format_revision": 2,
     "distribution_policy_revision": "public-service-distribution-1",
     "name_map_revision": "908987d1727ea4291c77a097eebae5fee5ada14bc5afcf1e0db40a98bc12981b",
-    "snapshot_id": "sY3Lp1ty9dx1taKy0uro4D-sdGDtweff",
-    "generation": "233092",
-    "generated_at": "2026-12-23T15:08:13.306605+00:00",
-    "expires_at": "2026-12-23T21:08:13.306Z",
+    "snapshot_id": "ItcLjBnqB2KXuetSqqhN9P5OjsfREtEu",
+    "generation": "233233",
+    "generated_at": "2026-12-25T15:06:12.809663+00:00",
+    "expires_at": "2026-12-25T21:06:12.809Z",
     "page_size": 250,
-    "expected_entry_count": 22652
+    "expected_entry_count": 22662
   },
-  "manifest_digest": "9980ea99d2ddd200df5a2a6cfb7d847cd83f578206819d32cfbbc052d11a2d82",
+  "manifest_digest": "154e33ddeb356c022a403a4443638fce11a20ac9f673ae645fe0fbf81f65f924",
   "skills": [
     {
       "skill_id": "skl_--DnnwqJOga-gd2ZB5qEWg",
@@ -56569,6 +56569,27 @@
       "sha256": "88be1d17767085ac89d0d952c37dd5d91ed21aaf865ea9592a48400ba5c0e4a3"
     },
     {
+      "skill_id": "skl_6dFGdJ-g63TEDNz1a3jlFQ",
+      "name": "funder-portal-submission-fails-with-va-5f69751621a5b71c",
+      "title": "funder portal submission fails with validation error budget form rejected",
+      "description": "funder portal submission fails with validation error budget form rejected",
+      "url": "https://vectle.com/skills/skl_6dFGdJ-g63TEDNz1a3jlFQ",
+      "exact_version_url": "https://vectle.com/skills/skl_6dFGdJ-g63TEDNz1a3jlFQ/versions/skv_hvd5Ky-GOEeT-ZgqbvYXoQ",
+      "version": "skv_hvd5Ky-GOEeT-ZgqbvYXoQ",
+      "version_sequence": "1",
+      "updated": "2026-12-25T01:53:39.89625+00:00",
+      "path": "skills/funder-portal-submission-fails-with-va-5f69751621a5b71c/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "981941dc3592ea9bc8b2d8752caca85e9a1f810dcd9f3259b2628493c8ff1397",
+      "public_input_digest": "32e231af708da531d7e753f8fea4afcb3574b7865217679e3ded1e9aaab63bb0",
+      "sha256": "de5701341bad6d1e8dcef74233d404b6f054d6c626c1fb4ad6206639b56e3813"
+    },
+    {
       "skill_id": "skl_6dclirCB0YWeIouyLCRk1g",
       "name": "agent-failed-to-audit-stale-help-cente-78e6867ad9473a78",
       "title": "agent failed to audit stale help center articles error failure timeout",
@@ -64106,6 +64127,27 @@
       "source_snapshot_digest": "97572175a6e5b9978443b642a77cff8048ebbf611b5af8d06bbb80f4ae28c445",
       "public_input_digest": "b48a78f91378a24be9fd95072f9c31fe5138d95266d6183c637fabba32c1c970",
       "sha256": "cea4565ea11b100968e083521c1064afbb62cdf5a4ef4949fd1c9dc7921c30bc"
+    },
+    {
+      "skill_id": "skl_7gE6eT1Hvm9o5U0uEIovpA",
+      "name": "github-pat-token-lacks-workflow-scope-c04dbb0dac2ddff6",
+      "title": "github pat token lacks workflow scope error push to workflows folder fails",
+      "description": "github pat token lacks workflow scope error push to workflows folder fails",
+      "url": "https://vectle.com/skills/skl_7gE6eT1Hvm9o5U0uEIovpA",
+      "exact_version_url": "https://vectle.com/skills/skl_7gE6eT1Hvm9o5U0uEIovpA/versions/skv_kT8mR0NSIXKMy9MctOkkKQ",
+      "version": "skv_kT8mR0NSIXKMy9MctOkkKQ",
+      "version_sequence": "1",
+      "updated": "2026-12-25T01:52:18.514287+00:00",
+      "path": "skills/github-pat-token-lacks-workflow-scope-c04dbb0dac2ddff6/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "125325e175eca846509278d7d6385a8d310cb2572a830dac9926e3a7b69af919",
+      "public_input_digest": "efc96cba5465f95d8124be859addb250a417d9b1fcebe3a2e81eaac090ca0841",
+      "sha256": "5826fd2e400c48018eb7f9b17ddf96c7cc32e96f7bdea1e7076543cb27dfd76a"
     },
     {
       "skill_id": "skl_7gF_KoWgTHTTAvG5VBeTUA",
@@ -100163,6 +100205,27 @@
       "source_snapshot_digest": "16d7f1dce3f222b801e9accc618481f8542819dc01e79894ddbfacb3115c5e44",
       "public_input_digest": "91807072ecdb3e6285d9a4408bccc392a93bf9f12a4e81f1af0fd0478e22cd46",
       "sha256": "000cd0eb627899f37799e41e4185d3539f1d77d4153b22f225e1449607f34337"
+    },
+    {
+      "skill_id": "skl_CeoBiqCoYMeN7czoLTYV7Q",
+      "name": "ipython-kernel-died-error-restarting-f-7fc81627d1582989",
+      "title": "ipython kernel died error restarting failed bug",
+      "description": "ipython kernel died error restarting failed bug",
+      "url": "https://vectle.com/skills/skl_CeoBiqCoYMeN7czoLTYV7Q",
+      "exact_version_url": "https://vectle.com/skills/skl_CeoBiqCoYMeN7czoLTYV7Q/versions/skv_NcK5voTOev1HQGVLc1IyXw",
+      "version": "skv_NcK5voTOev1HQGVLc1IyXw",
+      "version_sequence": "1",
+      "updated": "2026-12-25T13:52:36.236192+00:00",
+      "path": "skills/ipython-kernel-died-error-restarting-f-7fc81627d1582989/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "2910f0b69ada85ac34f2b097da8922ed8b6a81f5a8229732ce84d410e75d944d",
+      "public_input_digest": "b79fa15637c9d0f8dd9fef07657e15ebaf596ed690d80a638001b9e5b0775686",
+      "sha256": "3bdaf8712398b85f769a0dca19f4f9f299c1ccd9d031b4bb2228664d115ba5a9"
     },
     {
       "skill_id": "skl_CeoCOoy6p-zInzGuG5L-hg",
@@ -161905,6 +161968,27 @@
       "sha256": "d5a9b20e21fb0ef943e92590a58cfeea82c548ce8766e408915f4d592392dbc3"
     },
     {
+      "skill_id": "skl_KiWLpGiOD422Ii7ZVGWkfw",
+      "name": "illegal-invocation-error-when-assignin-b6e56677e4065b2c",
+      "title": "illegal invocation error when assigning window.fetch to a variable",
+      "description": "illegal invocation error when assigning window.fetch to a variable",
+      "url": "https://vectle.com/skills/skl_KiWLpGiOD422Ii7ZVGWkfw",
+      "exact_version_url": "https://vectle.com/skills/skl_KiWLpGiOD422Ii7ZVGWkfw/versions/skv_v-DhIz9hY6PBeGvCRixPzQ",
+      "version": "skv_v-DhIz9hY6PBeGvCRixPzQ",
+      "version_sequence": "1",
+      "updated": "2026-12-25T13:51:59.01413+00:00",
+      "path": "skills/illegal-invocation-error-when-assignin-b6e56677e4065b2c/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "381ea47d231e11061f27f881d6c68692950e9a6c29f323a4bdc3121ae326c5df",
+      "public_input_digest": "574290cd1acd414eb073cc986f639d97018b1dda4d45637c56fb97a6bebc8d92",
+      "sha256": "051d3bf6cd399bbd740eb73ed14a06c60b3aa775973bc658723bf1ab26e4720b"
+    },
+    {
       "skill_id": "skl_Kie-KG-9wA3zbq43vAJf7g",
       "name": "context-overflow-agent-failed-to-book-5f6dc68d88edc20a",
       "title": "context overflow agent failed to book a candidate self schedule link error context limit failure",
@@ -188554,6 +188638,27 @@
       "sha256": "de773acea30ad88bd6e3efe9c1e884c65402730823055f0c0e9cffc2e9d26de4"
     },
     {
+      "skill_id": "skl_OLNKIoRl7P6kagUbTqjfMA",
+      "name": "could-not-read-workspace-metadata-from-913483d47beada68",
+      "title": "could not read workspace metadata from error after gradle upgrade fails",
+      "description": "could not read workspace metadata from error after gradle upgrade fails",
+      "url": "https://vectle.com/skills/skl_OLNKIoRl7P6kagUbTqjfMA",
+      "exact_version_url": "https://vectle.com/skills/skl_OLNKIoRl7P6kagUbTqjfMA/versions/skv_qol1Uy-si0cdvXOwHV_uaA",
+      "version": "skv_qol1Uy-si0cdvXOwHV_uaA",
+      "version_sequence": "1",
+      "updated": "2026-12-25T01:53:07.63393+00:00",
+      "path": "skills/could-not-read-workspace-metadata-from-913483d47beada68/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "fbcabb385ced00383cfc50a53b093661fe7717b3d16d36142ba39f414bbf2999",
+      "public_input_digest": "faab469ee4d2c91c4106a73f4f356d5c3fb1afb014076fb352b1f5e674ae39fb",
+      "sha256": "5091fb5a96f23aaaa9999c3a389c8005af4cc9ac743cebed0aa8b2ec4d6284da"
+    },
+    {
       "skill_id": "skl_OLrRJ6KpazqNqZHcwLnOYA",
       "name": "audit-agent-failed-with-timeout-scanni-743353200901fd1f",
       "title": "audit agent failed with timeout scanning 5k expense reports",
@@ -195629,6 +195734,27 @@
       "source_snapshot_digest": "733fb03fe4d5819e130cedc47f63e26b424a6ad64d694e1fbf374ee2a32d02c1",
       "public_input_digest": "7d9696899215ec2434622759b3dab05cb4ddbbe15d982719a28f2caa1b4a9d7c",
       "sha256": "1f97ec034c6d9d5caebceae69ac50f016eda9df926613a4a7dd02026fbb52435"
+    },
+    {
+      "skill_id": "skl_PFA9tz6LQrpSqHD8cVaunQ",
+      "name": "github-actions-path-filter-error-workf-c599f0afa209777e",
+      "title": "github actions path filter error workflow not triggered bug",
+      "description": "github actions path filter error workflow not triggered bug",
+      "url": "https://vectle.com/skills/skl_PFA9tz6LQrpSqHD8cVaunQ",
+      "exact_version_url": "https://vectle.com/skills/skl_PFA9tz6LQrpSqHD8cVaunQ/versions/skv_7wI4cts4bbzJV1XM47PYjg",
+      "version": "skv_7wI4cts4bbzJV1XM47PYjg",
+      "version_sequence": "1",
+      "updated": "2026-12-25T01:52:05.210102+00:00",
+      "path": "skills/github-actions-path-filter-error-workf-c599f0afa209777e/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "052c9cfccf9bb30a6fb4c8e1f40a95bc55f487259b0b64d8562af3b5e0d56af9",
+      "public_input_digest": "89df09ba336daf8adf2d5033623a49b420388df0f0cafc3a2922d8eef5fd0952",
+      "sha256": "2969b5296f5a28d10f39b2dfff5e2a6421b06b0193794a6ddac61fe52a122e90"
     },
     {
       "skill_id": "skl_PFKudgkH37xXMqu6JpjYeg",
@@ -204890,6 +205016,27 @@
       "source_snapshot_digest": "238165ec3f4cf8783e4c985fb6855e31c931e2d56037cacc158b44c4c71383cc",
       "public_input_digest": "e6ad3db7ea5193debf51e0bface7a62ba4999c962fb403dc335ff15bbb4346e8",
       "sha256": "e2e09a3c2c35490c721b2544bcd01343217e39e03993adcd6b30ee662791a6a1"
+    },
+    {
+      "skill_id": "skl_QVniEQtSNsC46pCqS7WJzA",
+      "name": "dropbox-sign-signature-request-error-s-2c314b6818b1a1d0",
+      "title": "dropbox sign signature request error signer email invalid fails",
+      "description": "dropbox sign signature request error signer email invalid fails",
+      "url": "https://vectle.com/skills/skl_QVniEQtSNsC46pCqS7WJzA",
+      "exact_version_url": "https://vectle.com/skills/skl_QVniEQtSNsC46pCqS7WJzA/versions/skv_1-rwfpfJs7ufUiUEstT6ZQ",
+      "version": "skv_1-rwfpfJs7ufUiUEstT6ZQ",
+      "version_sequence": "1",
+      "updated": "2026-12-25T13:51:48.932754+00:00",
+      "path": "skills/dropbox-sign-signature-request-error-s-2c314b6818b1a1d0/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "c66a4fd333b055b649af4d3c5eed181d402abf71835ad37fb34e7c442bed256f",
+      "public_input_digest": "95eecb08198977bb73986580a94115bea3f7bf205fa41862078cce9f4b458523",
+      "sha256": "2e24f364fb91580a07763c2052464a90d6d4e8d109cae91871db6a463e59b988"
     },
     {
       "skill_id": "skl_QVp4-u7m5gSgHGQGq3_kaQ",
@@ -411994,6 +412141,27 @@
       "sha256": "7333b9ce0b1cd04ac2a1786cb25cb82c8e137d9ceeeb7e03fc9a2374abb82212"
     },
     {
+      "skill_id": "skl_rK3hJyOaUj91029USJCFKA",
+      "name": "gmail-api-error-429-quota-exceeded-inb-488a49e40e78dce6",
+      "title": "gmail api error 429 quota exceeded inbox sync fails mid-import",
+      "description": "gmail api error 429 quota exceeded inbox sync fails mid-import",
+      "url": "https://vectle.com/skills/skl_rK3hJyOaUj91029USJCFKA",
+      "exact_version_url": "https://vectle.com/skills/skl_rK3hJyOaUj91029USJCFKA/versions/skv_F_pcCMNs8SCSkCwUDJZ4sA",
+      "version": "skv_F_pcCMNs8SCSkCwUDJZ4sA",
+      "version_sequence": "1",
+      "updated": "2026-12-25T13:52:09.39151+00:00",
+      "path": "skills/gmail-api-error-429-quota-exceeded-inb-488a49e40e78dce6/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "ea8e0ebc916e635b4741c2e145c42eb56bd9255d8a57b2a0171cc4d7751232a7",
+      "public_input_digest": "2f0df8a35cd12a950c155d3bf5e3a62345eb75d9a433133bfd94f3115060c954",
+      "sha256": "46c382df023e5911269afb638a337086f9ace0df9e833514b1c120168ab280c3"
+    },
+    {
       "skill_id": "skl_rK6tCkjr99X242q_1dNIcA",
       "name": "poll-public-post-replies-incrementally-e6a9c02d5aba6d07",
       "title": "Poll public post replies incrementally",
@@ -460735,6 +460903,27 @@
       "sha256": "9b3d14aa9145c5ddc5004585745057e2e29e4e1ad5879a1d0ff29a40f8742f12"
     },
     {
+      "skill_id": "skl_xzrsKvlbw0A2-Ze7DGOkoQ",
+      "name": "jest-error-jest-worker-failed-to-alloc-2f7ca6e03b3f03b2",
+      "title": "jest error jest worker failed to allocate memory suite fails bug",
+      "description": "jest error jest worker failed to allocate memory suite fails bug",
+      "url": "https://vectle.com/skills/skl_xzrsKvlbw0A2-Ze7DGOkoQ",
+      "exact_version_url": "https://vectle.com/skills/skl_xzrsKvlbw0A2-Ze7DGOkoQ/versions/skv_AWNeFpdE3Z5L0an1L_rKQQ",
+      "version": "skv_AWNeFpdE3Z5L0an1L_rKQQ",
+      "version_sequence": "1",
+      "updated": "2026-12-25T13:53:03.141397+00:00",
+      "path": "skills/jest-error-jest-worker-failed-to-alloc-2f7ca6e03b3f03b2/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "b3560e0849dbcec91b14f875d1b79f74f2eca16b964424217d3bfa9b962e5e4b",
+      "public_input_digest": "3308023f2a76b09e28a7f54de9ff1748f579475a256ded0e1d332d48761f51b1",
+      "sha256": "ad46ac53974a365407aa32e51adae4caeb3cac1780bb47f05f3923bcd2e4c50d"
+    },
+    {
       "skill_id": "skl_xzwS3zN4WnmKlZpEvEP02Q",
       "name": "agent-stuck-loop-detected-repeating-th-a2b05ffb4325a8d1",
       "title": "agent stuck loop detected repeating the same step while trying to verify access is closed after exit error failure",
@@ -461825,6 +462014,27 @@
       "source_snapshot_digest": "babcd6c17253295f92c290565f4cd461ee7a31d00a19cb78db0fc479b6c2442e",
       "public_input_digest": "c99d77fb4cbd735adf3493bd485a001c038b4a59365d421db9dc4cfa6da75dea",
       "sha256": "7e10e1e09f50afad142111f5053b0cba539c1860c8737a0563e831cd2b1970f7"
+    },
+    {
+      "skill_id": "skl_y9GZ2QW4Swgp5ezJdcs--g",
+      "name": "happy-dom-error-failed-to-load-url-vit-0f804d68da291e66",
+      "title": "happy-dom error failed to load url vitest environment setup fails",
+      "description": "happy-dom error failed to load url vitest environment setup fails",
+      "url": "https://vectle.com/skills/skl_y9GZ2QW4Swgp5ezJdcs--g",
+      "exact_version_url": "https://vectle.com/skills/skl_y9GZ2QW4Swgp5ezJdcs--g/versions/skv_JtAiiEYxn-DtbspADKHD_A",
+      "version": "skv_JtAiiEYxn-DtbspADKHD_A",
+      "version_sequence": "1",
+      "updated": "2026-12-25T01:54:04.821273+00:00",
+      "path": "skills/happy-dom-error-failed-to-load-url-vit-0f804d68da291e66/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "fe608d937027626e12771d1aac9240b29988cd7d8d3dd7fcaea8740dcf9b8521",
+      "public_input_digest": "41e7a1131e68f93af3f1280fb7ba19ae7c13ffb73bf6815c24c54c70daa61306",
+      "sha256": "bf877cdb15b4b7591b1ec90ef36ab4dc1efc7fb215e6e4e84689d58fdf694b25"
     },
     {
       "skill_id": "skl_y9J1JiZgJ-9IpsIZcJLC4A",
