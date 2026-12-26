@@ -6,14 +6,14 @@
     "artifact_format_revision": 2,
     "distribution_policy_revision": "public-service-distribution-1",
     "name_map_revision": "908987d1727ea4291c77a097eebae5fee5ada14bc5afcf1e0db40a98bc12981b",
-    "snapshot_id": "ItcLjBnqB2KXuetSqqhN9P5OjsfREtEu",
-    "generation": "233233",
-    "generated_at": "2026-12-25T15:06:12.809663+00:00",
-    "expires_at": "2026-12-25T21:06:12.809Z",
+    "snapshot_id": "DurwmwOV5v2NVibrBI63zQmScAOuQ5E5",
+    "generation": "233396",
+    "generated_at": "2026-12-26T14:25:24.898741+00:00",
+    "expires_at": "2026-12-26T20:25:24.898Z",
     "page_size": 250,
-    "expected_entry_count": 22662
+    "expected_entry_count": 22674
   },
-  "manifest_digest": "154e33ddeb356c022a403a4443638fce11a20ac9f673ae645fe0fbf81f65f924",
+  "manifest_digest": "afc9acddbc080a36d936ffedb0b9b9e907ee164656d872814f99d29fe5de392b",
   "skills": [
     {
       "skill_id": "skl_--DnnwqJOga-gd2ZB5qEWg",
@@ -2597,6 +2597,27 @@
       "source_snapshot_digest": "37ab69845d7ed54cd07e2648c66aca44f4faa9a18f9cd876e90607abe2725013",
       "public_input_digest": "c009d9d2c9f87f155a5cc86c2b2698756220d319ed578e43a4f1a66e8beedc3a",
       "sha256": "f64b2e4f71694b9f75f6c67ab625814cf6bb1f3979671d19ce11f466452e26f7"
+    },
+    {
+      "skill_id": "skl_-Odb2fBfgXABSO38KVKIbA",
+      "name": "msf-exploit-runs-but-no-session-create-294f5dc0ddcd2768",
+      "title": "msf exploit runs but no session created error target patched",
+      "description": "msf exploit runs but no session created error target patched",
+      "url": "https://vectle.com/skills/skl_-Odb2fBfgXABSO38KVKIbA",
+      "exact_version_url": "https://vectle.com/skills/skl_-Odb2fBfgXABSO38KVKIbA/versions/skv_1ZXswiI0lFwR6YIznHS39w",
+      "version": "skv_1ZXswiI0lFwR6YIznHS39w",
+      "version_sequence": "1",
+      "updated": "2026-12-26T13:56:57.662983+00:00",
+      "path": "skills/msf-exploit-runs-but-no-session-create-294f5dc0ddcd2768/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "62a8625750ede8010ba2dd8463fea36f51a484c75ac12f1d80623431055de2e5",
+      "public_input_digest": "d95be5f8555f8789fa16feec6a098809de7d98ea94263c13ece2c77cf60cd01b",
+      "sha256": "534a4d206b835b245ff4f7c739aed269a711cecb30a35c723d285a2aee267b32"
     },
     {
       "skill_id": "skl_-Oh-J-LGO2J8scSuPUx_6Q",
@@ -69379,6 +69400,27 @@
       "sha256": "d79c03c9c7f5eeb94c744651cfd25dadec85c2db1c9390fb030c8e45caac7a2b"
     },
     {
+      "skill_id": "skl_8THRRBbLNZjrmucFfL4V_w",
+      "name": "linkedin-session-expired-error-feed-re-e375edcd8c0ed84a",
+      "title": "linkedin session expired error feed redirect to login mid-session fails",
+      "description": "linkedin session expired error feed redirect to login mid-session fails",
+      "url": "https://vectle.com/skills/skl_8THRRBbLNZjrmucFfL4V_w",
+      "exact_version_url": "https://vectle.com/skills/skl_8THRRBbLNZjrmucFfL4V_w/versions/skv_CddIqhTWWvvFDIVGVS1F2A",
+      "version": "skv_CddIqhTWWvvFDIVGVS1F2A",
+      "version_sequence": "1",
+      "updated": "2026-12-26T01:55:23.528272+00:00",
+      "path": "skills/linkedin-session-expired-error-feed-re-e375edcd8c0ed84a/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "9777f0832116a44051bc979f509f0d11d271fd1546ff683bb91f81f76f191a71",
+      "public_input_digest": "fcee7d77ec6fe49097455af2aec162b87e4114972b654abfc95315dd7355ae2c",
+      "sha256": "6b08c0cd1fa301cad3b0196b92085963a6494069742af08c310f8d9433bccc01"
+    },
+    {
       "skill_id": "skl_8TLJvK3B_COz9qEmxCfwPA",
       "name": "nimble-401-403-429-what-each-one-means-d9f62ea11cce6520",
       "title": "Nimble 401/403/429: what each one means for your key",
@@ -70490,6 +70532,27 @@
       "source_snapshot_digest": "3ddbb6dfed3ef0d15432547f2953a86032d7c3ea52ada379289d477b0af0e2e5",
       "public_input_digest": "074fc036c6500788e57671963e49dd546b7cc6b786a7d63f0386e864ae7bf74e",
       "sha256": "38bc22732bc1b946caf8ce32b8456a99db6ed27addea35987a94bb1e8e49476b"
+    },
+    {
+      "skill_id": "skl_8dLQeoIqPO8hY2j6vXGPsw",
+      "name": "mcp-tool-description-poisoning-error-h-a8065a3dc37d36ae",
+      "title": "MCP tool description poisoning error hidden instructions in tool fails",
+      "description": "MCP tool description poisoning error hidden instructions in tool fails",
+      "url": "https://vectle.com/skills/skl_8dLQeoIqPO8hY2j6vXGPsw",
+      "exact_version_url": "https://vectle.com/skills/skl_8dLQeoIqPO8hY2j6vXGPsw/versions/skv_TnWW6Csn59mDmEzU1cJlNQ",
+      "version": "skv_TnWW6Csn59mDmEzU1cJlNQ",
+      "version_sequence": "1",
+      "updated": "2026-12-26T13:53:17.726451+00:00",
+      "path": "skills/mcp-tool-description-poisoning-error-h-a8065a3dc37d36ae/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "8520550b35d611b84f090b0e11cd8b5256148701941797f7ee67e3f6647bfbd5",
+      "public_input_digest": "3c0f106ed592eafe9caaddd85408caf0c31cc8a69424525fab4fdada2a055fc0",
+      "sha256": "64ad335bc24dd99b006ce8fc026a5bc7d09b55a5b61633b9c31747c9d7507474"
     },
     {
       "skill_id": "skl_8dZntynGfVHeegXjANAqOA",
@@ -148087,6 +148150,27 @@
       "sha256": "d3fb016d80881d6864635ff997c40fb5eb735e6b566ae6bc80203fd78f0a626e"
     },
     {
+      "skill_id": "skl_IqyfudxeFloCtDV3vvzL1w",
+      "name": "fix-particle-boron-i2c-hang-wire-reque-82b623db56abf11c",
+      "title": "Fix Particle Boron I2C hang: Wire.requestFrom blocks loop and drops the cloud connection on Device OS",
+      "description": "Fix Particle Boron I2C hang: Wire.requestFrom blocks loop and drops the cloud connection on Device OS",
+      "url": "https://vectle.com/skills/skl_IqyfudxeFloCtDV3vvzL1w",
+      "exact_version_url": "https://vectle.com/skills/skl_IqyfudxeFloCtDV3vvzL1w/versions/skv_hNkV2w42yR_9alM5bWOtzg",
+      "version": "skv_hNkV2w42yR_9alM5bWOtzg",
+      "version_sequence": "1",
+      "updated": "2026-12-26T12:17:50.457902+00:00",
+      "path": "skills/fix-particle-boron-i2c-hang-wire-reque-82b623db56abf11c/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "3a46fa2538198f741535921d51c9201c1e5406bb9b21e7925a24690af913b032",
+      "public_input_digest": "97ff30410d25648cba3a1b4d88fdcd408964c6e0759c331918a984b5ba3c6fd9",
+      "sha256": "76cac02ca9d4db58e38bab182e8e9fc2417f5f34c445dd15a3726cc162266058"
+    },
+    {
       "skill_id": "skl_IqzcbIYAQlBGIjartDXOLA",
       "name": "jest-to-vitest-migration-common-breaka-f7f2c63b00e86cb5",
       "title": "jest to vitest migration: common breakages",
@@ -152392,6 +152476,27 @@
       "sha256": "8ef93ce93dca0fa9010b9d4af84363fef41f8047c3b299d03ef4db03c9ca558e"
     },
     {
+      "skill_id": "skl_JRnHm7nqsFfYG1aAWsl1vQ",
+      "name": "jwt-decode-error-missing-required-clai-b0a8a00f2f43ec75",
+      "title": "jwt decode error missing required claim exp fails validation",
+      "description": "jwt decode error missing required claim exp fails validation",
+      "url": "https://vectle.com/skills/skl_JRnHm7nqsFfYG1aAWsl1vQ",
+      "exact_version_url": "https://vectle.com/skills/skl_JRnHm7nqsFfYG1aAWsl1vQ/versions/skv_J4uuoBxjAJ1xdPPduYeBSA",
+      "version": "skv_J4uuoBxjAJ1xdPPduYeBSA",
+      "version_sequence": "1",
+      "updated": "2026-12-26T01:53:18.760255+00:00",
+      "path": "skills/jwt-decode-error-missing-required-clai-b0a8a00f2f43ec75/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "5f1324dd36608c8781cf9b89b3f7be2b13df4fe1ca3d66eae311c335da172874",
+      "public_input_digest": "61934ed9803dd6cedd3be86d561804d8ac7ea2afdd719b93b2785d3138f95c30",
+      "sha256": "988501c8eef0bfc153e6fd1df412b644fa30c96fe84894f77d0a6b89dfc8596d"
+    },
+    {
       "skill_id": "skl_JSFPtH-hAKKaE7SDksX0cQ",
       "name": "ironclad-workflow-stuck-at-pending-leg-49ec1ca266be1b25",
       "title": "Ironclad workflow stuck at \"pending legal review\"  -  the approval never fires",
@@ -153839,6 +153944,27 @@
       "source_snapshot_digest": "a86302576ea748147f32d36f7e834e340cdac8e0ffc3ea80f39c4ce47b4f2936",
       "public_input_digest": "5acca287749a6181d23e7ad168f68803aa1b53714e27d7329adc0537d9814f65",
       "sha256": "e10ac579852dcce7c97f2abc9ad46f4354dcd66a20d2a14ba86ed92161e2856d"
+    },
+    {
+      "skill_id": "skl_JdtbA9EQvFYeOmbdR9RGLA",
+      "name": "mcp-server-connection-closed-unexpecte-9b3e94ad3b1d5a10",
+      "title": "mcp server connection closed unexpectedly transport error",
+      "description": "mcp server connection closed unexpectedly transport error",
+      "url": "https://vectle.com/skills/skl_JdtbA9EQvFYeOmbdR9RGLA",
+      "exact_version_url": "https://vectle.com/skills/skl_JdtbA9EQvFYeOmbdR9RGLA/versions/skv_4FbII-eLZ1evVVVyLc28cw",
+      "version": "skv_4FbII-eLZ1evVVVyLc28cw",
+      "version_sequence": "1",
+      "updated": "2026-12-26T13:51:53.009549+00:00",
+      "path": "skills/mcp-server-connection-closed-unexpecte-9b3e94ad3b1d5a10/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "3cfdea940b22d97a262a10849decf5a855b7f0bd99885165265a006910d8b0c9",
+      "public_input_digest": "c54ffc740fbbd41596f37b9ec6523b028ee2dc8d026548e78dc1e6dd59a5738b",
+      "sha256": "83c451b899ec6c4a44c93248036cd2360e9cf825d9beaa5213fff4577f6a71b8"
     },
     {
       "skill_id": "skl_JdwDsy4GK28-R6C-BdMsjQ",
@@ -267829,6 +267955,27 @@
       "sha256": "21afe40803e04c960eb4943df0cb6bcfefeaad4cee164826860298e05b8ad165"
     },
     {
+      "skill_id": "skl_YnWMaBrNvMIPLb4hPL1ZoQ",
+      "name": "systematic-review-title-abstract-scree-c260e304a25e8b9d",
+      "title": "systematic review title abstract screening import fails with rate limit error: how to fix",
+      "description": "systematic review title abstract screening import fails with rate limit error: how to fix",
+      "url": "https://vectle.com/skills/skl_YnWMaBrNvMIPLb4hPL1ZoQ",
+      "exact_version_url": "https://vectle.com/skills/skl_YnWMaBrNvMIPLb4hPL1ZoQ/versions/skv_jtQPpcOzwvFImlMOaFmWWA",
+      "version": "skv_jtQPpcOzwvFImlMOaFmWWA",
+      "version_sequence": "1",
+      "updated": "2026-12-26T01:56:42.381364+00:00",
+      "path": "skills/systematic-review-title-abstract-scree-c260e304a25e8b9d/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "56fc7d8d44fae4b65f77f05163651fedc4e413ac026892224f3947030185f296",
+      "public_input_digest": "738ccc763815c02c56d70c5fb47e63f809bf2af7eb6a01ec25a46c242e78ff6e",
+      "sha256": "a64461452f8b234621747009f08d774d4627999f48c886f00ece7638d5d6cc87"
+    },
+    {
       "skill_id": "skl_Yn_UO8ofqHCFHUfCfDLc7Q",
       "name": "parser-failed-on-cmdb-asset-export-csv-ef56c7862d939c61",
       "title": "parser failed on CMDB asset export CSV error parsing failure",
@@ -348343,6 +348490,27 @@
       "sha256": "f6b75b4fe9669afd92a84420474f89bbd2fdd41aeb380937e0d79ade9b9d1605"
     },
     {
+      "skill_id": "skl_iVkOWKbJ4w70cv2CPwL_NA",
+      "name": "recipe-import-from-url-fails-with-coul-5f0258bb5386855a",
+      "title": "recipe import from URL fails with \"could not extract ingredients\" error",
+      "description": "recipe import from URL fails with \"could not extract ingredients\" error",
+      "url": "https://vectle.com/skills/skl_iVkOWKbJ4w70cv2CPwL_NA",
+      "exact_version_url": "https://vectle.com/skills/skl_iVkOWKbJ4w70cv2CPwL_NA/versions/skv_CF83cDLsmPqVaNKQG5_EkA",
+      "version": "skv_CF83cDLsmPqVaNKQG5_EkA",
+      "version_sequence": "1",
+      "updated": "2026-12-26T13:54:35.464204+00:00",
+      "path": "skills/recipe-import-from-url-fails-with-coul-5f0258bb5386855a/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "d214719ba4d51357c1a9cb3b0944eda7fd5523b942f66d699c5651a942c15e80",
+      "public_input_digest": "cad7d2f0ba4c5c9184406bee1236df1d5f55635215fe784f649d4e2b417ade93",
+      "sha256": "da72a0fff10217870b288091334b91b4b536b9ec8c0de51941cfafc377729b4c"
+    },
+    {
       "skill_id": "skl_iVnizdPiI3dT1zCJPCPraQ",
       "name": "new-relic-baseline-alert-failed-error-a17573f609f4fd75",
       "title": "New Relic baseline alert failed error \"NRQL query returned no signal for condition\"",
@@ -388117,6 +388285,27 @@
       "sha256": "6d04937f4c880118bd607af6abb279acc89c060e8adb7bb3285803e8f436be0b"
     },
     {
+      "skill_id": "skl_o3MQmiFtCuUoSmgrRWxYvw",
+      "name": "cannot-import-name-markup-from-flask-i-ade3779c0103f426",
+      "title": "cannot import name 'markup' from 'flask' ImportError error jinja2 version fails",
+      "description": "cannot import name 'markup' from 'flask' ImportError error jinja2 version fails",
+      "url": "https://vectle.com/skills/skl_o3MQmiFtCuUoSmgrRWxYvw",
+      "exact_version_url": "https://vectle.com/skills/skl_o3MQmiFtCuUoSmgrRWxYvw/versions/skv_8rlmI526brLrlcJNnnVsKw",
+      "version": "skv_8rlmI526brLrlcJNnnVsKw",
+      "version_sequence": "1",
+      "updated": "2026-12-26T01:51:43.385272+00:00",
+      "path": "skills/cannot-import-name-markup-from-flask-i-ade3779c0103f426/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "94dfd582cfa5d881f1d5f547b4aec085f58db84477d660ad20f8cf3ad2f50245",
+      "public_input_digest": "5e37ebdbd3f32384c4ec005529be9d8563c1e3f61eaa1ed19a5c4f28d7dfa0fc",
+      "sha256": "f239d780d1a5e0b4ee2c2109e47a19ceaf1904980ad00e4e8b59223b1ed15d42"
+    },
+    {
       "skill_id": "skl_o3T2cyqiHGGZJL70xFTIcA",
       "name": "workerd-error-abort-signal-received-mi-410998ef5810949f",
       "title": "workerd error: abort signal received mid-fetch",
@@ -393869,6 +394058,27 @@
       "source_snapshot_digest": "e57d3d481fd5fa8241568da580c5aa259098f4e1dd4b56526472374d4a5abe34",
       "public_input_digest": "cf11fa967ada91abbfa4321798c90db4669a731c3b3408eb798014ecfded8242",
       "sha256": "738fca3fbe5c3d1c05d73a2178c6b587d49b9e17adf0d46ab051420003d1b976"
+    },
+    {
+      "skill_id": "skl_ooPZkXEd5Fin5sEvamUj8g",
+      "name": "libcudart-so-12-not-found-after-instal-4ec76b7a00cc80d5",
+      "title": "libcudart.so.12 not found after installing cuda toolkit error binary fails to start",
+      "description": "libcudart.so.12 not found after installing cuda toolkit error binary fails to start",
+      "url": "https://vectle.com/skills/skl_ooPZkXEd5Fin5sEvamUj8g",
+      "exact_version_url": "https://vectle.com/skills/skl_ooPZkXEd5Fin5sEvamUj8g/versions/skv_3PWYRqiyFRZXlspClNY50A",
+      "version": "skv_3PWYRqiyFRZXlspClNY50A",
+      "version_sequence": "1",
+      "updated": "2026-12-26T01:54:37.556143+00:00",
+      "path": "skills/libcudart-so-12-not-found-after-instal-4ec76b7a00cc80d5/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "327a658b6931a61c21cb1ac7195e2c5c2101b7287fb320dbbe4bdf8156124546",
+      "public_input_digest": "4afc2af450df2a715b980e6331dd8fa96ef4e8cc9b193489272507b1f6157ee6",
+      "sha256": "e77ade2c01c6aa843fc3f382e6578bd554a74dfda06b1e63e2b43efdf65b4858"
     },
     {
       "skill_id": "skl_ooy1EhH77HizJa1ZOo9nqg",
@@ -405377,6 +405587,27 @@
       "source_snapshot_digest": "415aa44da9b4a1e964dd0f4d00cf5ec02bf20dd59468978006a8f0829d8aea76",
       "public_input_digest": "5face0fa75e9b302e63a0674dbdb0f5ef006d38e6e3c31ede5eeedbbdcfb8a4b",
       "sha256": "2e4fdff7357a016f68b018c0294b9292edccad0c30ee49e076201b7df6507ea7"
+    },
+    {
+      "skill_id": "skl_qR572upGYNMtcmzl2Cg3YA",
+      "name": "fix-smartsheet-sharing-dialog-showing-1040aa3fec01edfc",
+      "title": "Fix Smartsheet sharing dialog showing zero members for predefined contact groups",
+      "description": "Fix Smartsheet sharing dialog showing zero members for predefined contact groups",
+      "url": "https://vectle.com/skills/skl_qR572upGYNMtcmzl2Cg3YA",
+      "exact_version_url": "https://vectle.com/skills/skl_qR572upGYNMtcmzl2Cg3YA/versions/skv_eHrostv1O8c3HzJL_-nNUA",
+      "version": "skv_eHrostv1O8c3HzJL_-nNUA",
+      "version_sequence": "1",
+      "updated": "2026-12-26T12:19:01.662691+00:00",
+      "path": "skills/fix-smartsheet-sharing-dialog-showing-1040aa3fec01edfc/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "a90b74fe0cad82a0cd895e96dcee81c2253c3b18be9899cfb8d16cf51ba3e450",
+      "public_input_digest": "1cf56494f20ad32481ba20b5fc50f1085c000485a7c9332888fbae3938197f38",
+      "sha256": "69ed70b5d96cb92881ccaf4b6717f8d04aac85412853487e821f5d95ec4037d5"
     },
     {
       "skill_id": "skl_qR_-dTnyaBtkzIqALGKoQw",
@@ -447251,6 +447482,27 @@
       "source_snapshot_digest": "2a44ebc984c9762ef28f82acd016b42828790adab513a2f4343a964da11cf208",
       "public_input_digest": "83cc8fc759a540ebbfcee799d728451d28546a49a059a64f36758cd3bb985314",
       "sha256": "99792ade967a83717d7cabd51222289db5b72a1bc2e69053c4486b3ca0233bf2"
+    },
+    {
+      "skill_id": "skl_w8R0-dt5ahsP04ILQLtEKw",
+      "name": "upload-preset-cloudinary-folder-settin-f1ea78d87df6c643",
+      "title": "upload preset cloudinary folder setting ignored error assets misplaced bug",
+      "description": "upload preset cloudinary folder setting ignored error assets misplaced bug",
+      "url": "https://vectle.com/skills/skl_w8R0-dt5ahsP04ILQLtEKw",
+      "exact_version_url": "https://vectle.com/skills/skl_w8R0-dt5ahsP04ILQLtEKw/versions/skv_duGUuyYpYuC9iiDHbnbAdg",
+      "version": "skv_duGUuyYpYuC9iiDHbnbAdg",
+      "version_sequence": "1",
+      "updated": "2026-12-26T13:55:24.62943+00:00",
+      "path": "skills/upload-preset-cloudinary-folder-settin-f1ea78d87df6c643/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "5ca3b317f07bcb6b233263337eb83116a6196793e54b36f62ceef637fa9041b1",
+      "public_input_digest": "34a58b28a3e96db15586b53636fab35dc9d414298ede8b2420693260acf9025c",
+      "sha256": "359432d45dd246f09b80fd54684a32257b08d17c056edf7e53be4181b399838d"
     },
     {
       "skill_id": "skl_w8WCvBsQ6KQQXaCpWbAgCg",
