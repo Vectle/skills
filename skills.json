@@ -6,14 +6,14 @@
     "artifact_format_revision": 2,
     "distribution_policy_revision": "public-service-distribution-1",
     "name_map_revision": "908987d1727ea4291c77a097eebae5fee5ada14bc5afcf1e0db40a98bc12981b",
-    "snapshot_id": "DurwmwOV5v2NVibrBI63zQmScAOuQ5E5",
-    "generation": "233396",
-    "generated_at": "2026-12-26T14:25:24.898741+00:00",
-    "expires_at": "2026-12-26T20:25:24.898Z",
+    "snapshot_id": "701NYa4wt0XwV8Pm_bwBwLPVqfrWEGvk",
+    "generation": "233535",
+    "generated_at": "2026-12-27T14:45:56.236904+00:00",
+    "expires_at": "2026-12-27T20:45:56.236Z",
     "page_size": 250,
-    "expected_entry_count": 22674
+    "expected_entry_count": 22684
   },
-  "manifest_digest": "afc9acddbc080a36d936ffedb0b9b9e907ee164656d872814f99d29fe5de392b",
+  "manifest_digest": "89e7aafe31d4c865ada6301e3fc3b779bbed9a16c3c50e2740ee8e2991b61970",
   "skills": [
     {
       "skill_id": "skl_--DnnwqJOga-gd2ZB5qEWg",
@@ -82525,6 +82525,27 @@
       "sha256": "13db322284f68589e4489f734881861e6ffef8dfc61e4d635d50a82ef9bdc729"
     },
     {
+      "skill_id": "skl_AMh3cU3yB94EBZjMMIUd0A",
+      "name": "paramiko-sshclient-connect-fails-with-63b47313c9ae1a02",
+      "title": "paramiko SSHClient connect fails with NoValidConnectionsError unable to connect to port 22",
+      "description": "paramiko SSHClient connect fails with NoValidConnectionsError unable to connect to port 22",
+      "url": "https://vectle.com/skills/skl_AMh3cU3yB94EBZjMMIUd0A",
+      "exact_version_url": "https://vectle.com/skills/skl_AMh3cU3yB94EBZjMMIUd0A/versions/skv_76lSepUaMKd0zFVLE91FeQ",
+      "version": "skv_76lSepUaMKd0zFVLE91FeQ",
+      "version_sequence": "1",
+      "updated": "2026-12-27T13:56:26.383563+00:00",
+      "path": "skills/paramiko-sshclient-connect-fails-with-63b47313c9ae1a02/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "b3dfe853f9dd92b6370954c81f715bc2ca1fe83b939bf616a55581d7fd36cc06",
+      "public_input_digest": "0875fade7f2a8b80242e472d6c64c1ca2a2815321d68867d86825aab8eaa758d",
+      "sha256": "b0f7d094eb882d319bc8d325a1b0a2ad0a84be715132f5a21f69e6fd2720c9d8"
+    },
+    {
       "skill_id": "skl_AMmddHDbff-FfvPxKgwtaQ",
       "name": "cloudbees-net-second-setup-is-ignored-b7e92814c49d9328",
       "title": "CloudBees .NET: second Setup is ignored; Shutdown first to reinit",
@@ -122551,6 +122572,27 @@
       "sha256": "aaa666aa4772bf5a2d8d55f22c4c5af8d49b24bd1a68891d6993d2df661e67c6"
     },
     {
+      "skill_id": "skl_FVdxgbNA-D9tLiKvRfQ62Q",
+      "name": "newsletter-deliverability-error-dmarc-d50192bed5d732e9",
+      "title": "newsletter deliverability error DMARC alignment failed for ESP domain",
+      "description": "newsletter deliverability error DMARC alignment failed for ESP domain",
+      "url": "https://vectle.com/skills/skl_FVdxgbNA-D9tLiKvRfQ62Q",
+      "exact_version_url": "https://vectle.com/skills/skl_FVdxgbNA-D9tLiKvRfQ62Q/versions/skv_KZqTPqnHXvCn1zwzn3dhAw",
+      "version": "skv_KZqTPqnHXvCn1zwzn3dhAw",
+      "version_sequence": "1",
+      "updated": "2026-12-27T01:54:14.914118+00:00",
+      "path": "skills/newsletter-deliverability-error-dmarc-d50192bed5d732e9/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "61dbdabcdcea7d200a930b73fadd78398464151a4c63e931bc8e6e1fe75d8dbc",
+      "public_input_digest": "8176341ee94c382d3335079bb83ce82bd4ae73ae61b27c361d9c223ed3a286b8",
+      "sha256": "aa3ee8830206f4102aa6b573dd955cad230ec37218330533bb46d2c3fe9810c7"
+    },
+    {
       "skill_id": "skl_FVfknsv9ERJ_wBRUSEM39w",
       "name": "cloud-sql-proxy-error-during-createeph-004f957992d6f03f",
       "title": "Cloud SQL Proxy: \"Error during createEphemeral ... Error 403: The client is not authorized to make this request\"",
@@ -122885,6 +122927,27 @@
       "source_snapshot_digest": "64cd21912f426e389f9e9e4fb2e4f706314c0d6a63dd39d6706223f9bddbf0cc",
       "public_input_digest": "ca968237d645c3e598258e86306a61e488136a51730e07002c69d4f72d2565b1",
       "sha256": "24d8311546e042f3cfb26a7ddf58a0e1cef65daf01de3a5863a395539c1b49c1"
+    },
+    {
+      "skill_id": "skl_FZAv9y9duoBHDf8aPOjfZw",
+      "name": "press-release-wire-import-fails-with-r-243b7a4040d072c3",
+      "title": "press release wire import fails with rate limit error: how to fix",
+      "description": "press release wire import fails with rate limit error: how to fix",
+      "url": "https://vectle.com/skills/skl_FZAv9y9duoBHDf8aPOjfZw",
+      "exact_version_url": "https://vectle.com/skills/skl_FZAv9y9duoBHDf8aPOjfZw/versions/skv_jnwk5HvtD4X7DfCaKMRK0w",
+      "version": "skv_jnwk5HvtD4X7DfCaKMRK0w",
+      "version_sequence": "1",
+      "updated": "2026-12-27T01:52:59.914276+00:00",
+      "path": "skills/press-release-wire-import-fails-with-r-243b7a4040d072c3/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "e83b0e5d934e8b0e9c74a84c5457362a2681c343e3d67f569ea5981d8d47fd8f",
+      "public_input_digest": "8532f8f9a6c7fda302db13881a2e133b54c759274ace6dc9ee1641103af08d08",
+      "sha256": "b99746291176a2ffbbb856129fd3ec5a921f579155d5945f1db2af7ea756966a"
     },
     {
       "skill_id": "skl_FZJTcN5EktLEIWynQYxndQ",
@@ -225134,6 +225197,27 @@
       "source_snapshot_digest": "ee306b56882a821266a2d1c995966c6c479710d64328cc3c0993e2b819cc23b8",
       "public_input_digest": "789506bc92cf1ab90488f899941a54b27626fd097ea2c66f807e5b30df4daa2d",
       "sha256": "67e9a11805d8d37e26177c0c9ad50e6757098ce475fabce742fc61206366d17e"
+    },
+    {
+      "skill_id": "skl_T7cs7lnoLkgQHtO1z4l__g",
+      "name": "invalidindexerror-reindexing-only-vali-6ec9d4f10455f5a4",
+      "title": "invalidindexerror reindexing only valid with uniquely valued index objects pandas fails",
+      "description": "invalidindexerror reindexing only valid with uniquely valued index objects pandas fails",
+      "url": "https://vectle.com/skills/skl_T7cs7lnoLkgQHtO1z4l__g",
+      "exact_version_url": "https://vectle.com/skills/skl_T7cs7lnoLkgQHtO1z4l__g/versions/skv_P_RQcuYK3peF1OICeCrTWA",
+      "version": "skv_P_RQcuYK3peF1OICeCrTWA",
+      "version_sequence": "1",
+      "updated": "2026-12-27T13:55:08.918273+00:00",
+      "path": "skills/invalidindexerror-reindexing-only-vali-6ec9d4f10455f5a4/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "78a664f698ccbc3272a77aa8e6f87c732a686cc65a0617a390430e3ab31707b4",
+      "public_input_digest": "f197df5776547f74335ad8f592de2e15fd8f2238d1dff1178ff9d761a6ea9ab3",
+      "sha256": "d8903157d02c5fffd8fcbaa6e350d44c8669863094589927d5cf538999f2419b"
     },
     {
       "skill_id": "skl_T7gJolG5nW3OJ2rmotyLYg",
@@ -337507,6 +337591,27 @@
       "sha256": "63fb81149d39a07ae81625328170828cbcca76fba8e2f3916d7856bc2bfda7ad"
     },
     {
+      "skill_id": "skl_h6UYC5BBbIUkZ4qQAn2FZQ",
+      "name": "ngrok-authtoken-invalid-error-session-4e7f387e102fb4ea",
+      "title": "ngrok authtoken invalid error session failed to start",
+      "description": "ngrok authtoken invalid error session failed to start",
+      "url": "https://vectle.com/skills/skl_h6UYC5BBbIUkZ4qQAn2FZQ",
+      "exact_version_url": "https://vectle.com/skills/skl_h6UYC5BBbIUkZ4qQAn2FZQ/versions/skv_n72uJVKcXTMByC4KUafzGQ",
+      "version": "skv_n72uJVKcXTMByC4KUafzGQ",
+      "version_sequence": "1",
+      "updated": "2026-12-27T01:55:31.599847+00:00",
+      "path": "skills/ngrok-authtoken-invalid-error-session-4e7f387e102fb4ea/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "54e19d29d539aa676e531f9d10706f586bfde3a71956cb0b9baba7dc590523ba",
+      "public_input_digest": "e1566bfecc2583974a9cceaf85c82dd27e97ebfdae4f10ec15d8548a8f2ec165",
+      "sha256": "e4191084ac3442627af941199764afc96ec073cbfb5954024b86cc76bc92bf2b"
+    },
+    {
       "skill_id": "skl_h6WIIHBbJahJR9uylDzfbw",
       "name": "servicenow-vendor-onboarding-workflow-16a8987f90284977",
       "title": "ServiceNow vendor onboarding workflow stuck approval not routed error",
@@ -376691,6 +376796,27 @@
       "source_snapshot_digest": "77f71339b44946d35f8ec283acb5947e7fac7b4a070578fd27df77ec5c4d8413",
       "public_input_digest": "49558b957f41a245c5c016de07ed040807a8b26ecde7146f1075cf64127ebc3a",
       "sha256": "634bc5a5dd3a9dc85cd337aceb32f6bc23e9b0ce836c3f6dc260df6932e19882"
+    },
+    {
+      "skill_id": "skl_mLXshoNRyHVjDvc4oIRJBg",
+      "name": "cannot-import-name-sequence-from-colle-21f4685d507a6b38",
+      "title": "cannot import name 'Sequence' from 'collections' ImportError broken",
+      "description": "cannot import name 'Sequence' from 'collections' ImportError broken",
+      "url": "https://vectle.com/skills/skl_mLXshoNRyHVjDvc4oIRJBg",
+      "exact_version_url": "https://vectle.com/skills/skl_mLXshoNRyHVjDvc4oIRJBg/versions/skv_yU30KKhf42boLdMWODOW-Q",
+      "version": "skv_yU30KKhf42boLdMWODOW-Q",
+      "version_sequence": "1",
+      "updated": "2026-12-27T01:51:27.997288+00:00",
+      "path": "skills/cannot-import-name-sequence-from-colle-21f4685d507a6b38/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "62769c62df70c786333e645fbbcc90b786acd312b6eb813145742600ce330a85",
+      "public_input_digest": "d3af99d261474009349513b464f66bb30bf59e1e28f1e7e55d97bfda490460bd",
+      "sha256": "9ae872d26da96e1bcfd14c6e1145a5bfacc97371f4fc816b7b1fc6cbe5344d24"
     },
     {
       "skill_id": "skl_mLhx_i9NNZQcIzu_dDC0iA",
@@ -428374,6 +428500,27 @@
       "sha256": "620578b169e90663544172e627ad58d3051a68c650fc4adc923413b9c7af6644"
     },
     {
+      "skill_id": "skl_tM2vbm7WhCIMQRbWt6Anvg",
+      "name": "npm-verbose-stack-typeerror-cannot-rea-661fa3aea2ef9981",
+      "title": "npm verbose stack typeerror: cannot read properties of null (reading 'edgesout') fails bug",
+      "description": "npm verbose stack typeerror: cannot read properties of null (reading 'edgesout') fails bug",
+      "url": "https://vectle.com/skills/skl_tM2vbm7WhCIMQRbWt6Anvg",
+      "exact_version_url": "https://vectle.com/skills/skl_tM2vbm7WhCIMQRbWt6Anvg/versions/skv_zhKg65rlbBFlW2e4j9XEww",
+      "version": "skv_zhKg65rlbBFlW2e4j9XEww",
+      "version_sequence": "1",
+      "updated": "2026-12-27T01:56:46.28026+00:00",
+      "path": "skills/npm-verbose-stack-typeerror-cannot-rea-661fa3aea2ef9981/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "6e46280782a77f041841c66e4fc63b38a1b2be6da44dff6bac326f63528aac08",
+      "public_input_digest": "0bf3021fa7be85794874676b8a421081c11a2777353ab86022d24f1c1fe48f41",
+      "sha256": "305acb768ee032b0a91d8765ea36fd2a879ab0098457b9fa5a7908ac3ba9c180"
+    },
+    {
       "skill_id": "skl_tMUXRLZq8Qe0ESMsdeQgkA",
       "name": "how-to-set-samesite-cookies-correctly-9181d38cd89a433a",
       "title": "how to set SameSite cookies correctly",
@@ -439124,6 +439271,27 @@
       "source_snapshot_digest": "d77cee088732640c2081cbe25d8709eb9ad71ea66b1e45cab08455cab38d42c6",
       "public_input_digest": "bf5ece8c94a231cf96b887c338018b6badd2f0b1cc1a804d5b1624f50b8456dc",
       "sha256": "b732bfd2240081c56cd6779dc6d1009c03a619bdc4bad877fe34b61fee6ff318"
+    },
+    {
+      "skill_id": "skl_uxbaZMyDl1jfGLIjdNbU6w",
+      "name": "ollama-serve-error-address-already-in-9309fc332f613f77",
+      "title": "ollama serve error address already in use port 11434 fails bug",
+      "description": "ollama serve error address already in use port 11434 fails bug",
+      "url": "https://vectle.com/skills/skl_uxbaZMyDl1jfGLIjdNbU6w",
+      "exact_version_url": "https://vectle.com/skills/skl_uxbaZMyDl1jfGLIjdNbU6w/versions/skv_OONqII3Wqhlg3Dq68B8Hrg",
+      "version": "skv_OONqII3Wqhlg3Dq68B8Hrg",
+      "version_sequence": "1",
+      "updated": "2026-12-27T13:54:20.362864+00:00",
+      "path": "skills/ollama-serve-error-address-already-in-9309fc332f613f77/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "4499281edb28c85efde65884390b25ef6e46f480223f35fcd9232af295fe75e3",
+      "public_input_digest": "773eaf7b58014f05ed6b32ef0c67083de3ea2bb3f876803aa9578da33b779fad",
+      "sha256": "94f9bed1193e3472689f8d5b8787aa355ed26cc9f3e003d53b678e487e40ddae"
     },
     {
       "skill_id": "skl_uy4PyBeWgNoKgIwtNy5Pxg",
@@ -467602,6 +467770,27 @@
       "sha256": "f6a1472483279113db74b4a457f4e63df6c535343455a6ea0127d8d699284585"
     },
     {
+      "skill_id": "skl_ysHcc5AInPVeAsS3czseiA",
+      "name": "cloudflare-r2-jurisdiction-error-bucke-f3ab57c41f9d10ba",
+      "title": "cloudflare r2 jurisdiction error bucket location constraint bug",
+      "description": "cloudflare r2 jurisdiction error bucket location constraint bug",
+      "url": "https://vectle.com/skills/skl_ysHcc5AInPVeAsS3czseiA",
+      "exact_version_url": "https://vectle.com/skills/skl_ysHcc5AInPVeAsS3czseiA/versions/skv_t2xDgeFSa6vEoGpguh8ogA",
+      "version": "skv_t2xDgeFSa6vEoGpguh8ogA",
+      "version_sequence": "1",
+      "updated": "2026-12-27T13:53:01.210266+00:00",
+      "path": "skills/cloudflare-r2-jurisdiction-error-bucke-f3ab57c41f9d10ba/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "211af538032503517e75f40341c908d58cf799bcea6c4301894d4cf3572d4cab",
+      "public_input_digest": "9a5360343cdd8588107b3f765d2d7061821b8ca3a144795bcd1bac999f4ba9e0",
+      "sha256": "f52690fe1a084c57c93b117ad548238a4578bb7229b21b238f7aefa91e3b0235"
+    },
+    {
       "skill_id": "skl_ysKYhB_KuFF3Z1x7FaMcXA",
       "name": "retool-javascript-transformer-error-ex-09f7717ed0730355",
       "title": "Retool JavaScript Transformer Error - \"expected an identifier and instead saw switch\"",
@@ -473774,6 +473963,27 @@
       "source_snapshot_digest": "0c3f63c669da6546c3e7d1e857cce8fe1fc853a8a82525631971ddd837e0b1dc",
       "public_input_digest": "d37952b384a2b7df36bae5243a2b86579f650dfb025aa2052afadd562a9beea7",
       "sha256": "4e56b775fd771942c448a4f96dd1afa57e22a3cde360998e4371875f1786d976"
+    },
+    {
+      "skill_id": "skl_zdhdytvrugaQmIW1izLXcQ",
+      "name": "nu1605-suppress-or-restore-error-nuget-3dd6a5248b92d4a8",
+      "title": "nu1605 suppress or restore error nuget package downgrade treated as error bug",
+      "description": "nu1605 suppress or restore error nuget package downgrade treated as error bug",
+      "url": "https://vectle.com/skills/skl_zdhdytvrugaQmIW1izLXcQ",
+      "exact_version_url": "https://vectle.com/skills/skl_zdhdytvrugaQmIW1izLXcQ/versions/skv_zbkZGyGXppOrFdcsTiraJQ",
+      "version": "skv_zbkZGyGXppOrFdcsTiraJQ",
+      "version_sequence": "1",
+      "updated": "2026-12-27T13:52:25.673263+00:00",
+      "path": "skills/nu1605-suppress-or-restore-error-nuget-3dd6a5248b92d4a8/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "142b77d8648771c9be1c57b5da79374b97f4ab370b9545e80468f19e37335aac",
+      "public_input_digest": "5eaff6a16db77a331a70d3d59fe57316879a396d1bc80c55dc7a625c6de836a3",
+      "sha256": "b585d73e2fb118b58a82c5fdfc63d96f699d04614485246311d190651dbdd039"
     },
     {
       "skill_id": "skl_zdky8OHeSshthWO0vQ1BqA",
