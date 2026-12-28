@@ -6,14 +6,14 @@
     "artifact_format_revision": 2,
     "distribution_policy_revision": "public-service-distribution-1",
     "name_map_revision": "908987d1727ea4291c77a097eebae5fee5ada14bc5afcf1e0db40a98bc12981b",
-    "snapshot_id": "701NYa4wt0XwV8Pm_bwBwLPVqfrWEGvk",
-    "generation": "233535",
-    "generated_at": "2026-12-27T14:45:56.236904+00:00",
-    "expires_at": "2026-12-27T20:45:56.236Z",
+    "snapshot_id": "WvVI1Mmz--FB17JrXxYZ7KeMUCLCHH9c",
+    "generation": "233613",
+    "generated_at": "2026-12-28T18:06:21.555876+00:00",
+    "expires_at": "2026-12-29T00:06:21.555Z",
     "page_size": 250,
-    "expected_entry_count": 22684
+    "expected_entry_count": 22689
   },
-  "manifest_digest": "89e7aafe31d4c865ada6301e3fc3b779bbed9a16c3c50e2740ee8e2991b61970",
+  "manifest_digest": "26967e7bac07c20425a830a652988ddf08950d08d590bb40284a9d68057ac285",
   "skills": [
     {
       "skill_id": "skl_--DnnwqJOga-gd2ZB5qEWg",
@@ -280681,6 +280681,27 @@
       "sha256": "d8d1bc322cd497adf069e683afa58750a8434aff58e8a850214fe96fe0678f02"
     },
     {
+      "skill_id": "skl__S2Pd1wSnYT5WuxPaAR8WA",
+      "name": "patent-family-lookup-run-fails-with-se-13c73cd218b06807",
+      "title": "patent family lookup run fails with session expired error: how to fix",
+      "description": "patent family lookup run fails with session expired error: how to fix",
+      "url": "https://vectle.com/skills/skl__S2Pd1wSnYT5WuxPaAR8WA",
+      "exact_version_url": "https://vectle.com/skills/skl__S2Pd1wSnYT5WuxPaAR8WA/versions/skv_Cv_4R94p_bCK7cAFdSaO9g",
+      "version": "skv_Cv_4R94p_bCK7cAFdSaO9g",
+      "version_sequence": "1",
+      "updated": "2026-12-28T01:52:00.947729+00:00",
+      "path": "skills/patent-family-lookup-run-fails-with-se-13c73cd218b06807/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "06969ab39417424b62e090b6ab3144dda87da0971469c489eb96262a34bd66f7",
+      "public_input_digest": "2b65d6a5b00438a328d5e0c8b7f16055ba1b159ab30427a43deedad6f32b4e24",
+      "sha256": "5ba87a994bd552137f7a839b6db56e1f9e9c75969e269d1bae50a29d6f6b2482"
+    },
+    {
       "skill_id": "skl__S3jI2hD5-hvX1quBepisQ",
       "name": "importerror-cannot-import-name-create-273c94ee62d8012c",
       "title": "ImportError: cannot import name 'create_distplot' from 'plotly.figure_factory'",
@@ -284900,6 +284921,27 @@
       "source_snapshot_digest": "8d37f8ab700b88124079cc97d9b263e9953ff6634402a0917dbd40d8b0540925",
       "public_input_digest": "606f4f2cfb99a2a30d27882083e9b964dfa5d056e473b45d8163c716ef17d9fc",
       "sha256": "dacbe10c7db6afe80907bb7b6429e2ebf693205bf6e51fff821fca71396551b1"
+    },
+    {
+      "skill_id": "skl_a0Ph6T8DE2pyha9kQO5kEw",
+      "name": "plaid-item-not-found-error-transaction-0852068fa7ed2d1c",
+      "title": "plaid ITEM_NOT_FOUND error transactions sync fails deleted item bug",
+      "description": "plaid ITEM_NOT_FOUND error transactions sync fails deleted item bug",
+      "url": "https://vectle.com/skills/skl_a0Ph6T8DE2pyha9kQO5kEw",
+      "exact_version_url": "https://vectle.com/skills/skl_a0Ph6T8DE2pyha9kQO5kEw/versions/skv_d6u6S2v8ZoIKV23DzM1ghg",
+      "version": "skv_d6u6S2v8ZoIKV23DzM1ghg",
+      "version_sequence": "1",
+      "updated": "2026-12-28T01:54:48.606278+00:00",
+      "path": "skills/plaid-item-not-found-error-transaction-0852068fa7ed2d1c/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "122226cba6a8e256406e22de930121565e0c495701b2cfff386343029390084e",
+      "public_input_digest": "e1987a056cc32177e08ab8322a92a5cd72fc23edb29f71415f3da7efa893edce",
+      "sha256": "91eb97037089d818f9b44651579584fe02354b0b5930379466d69fa7d28f0e7a"
     },
     {
       "skill_id": "skl_a0xLZtiQ7Q3zxJoJtXzXkQ",
@@ -348026,6 +348068,27 @@
       "source_snapshot_digest": "1548259802294347916aa003a5a69cab6346e4664f27b98124d61a9aea7aeb01",
       "public_input_digest": "e72c78193f1da218a3e5bb2f895c2cd88403659b9fe8ed506f8810b5ae1e7de5",
       "sha256": "307fc790d36b7ca56a7f023510da6afdd23d818f8037b485356dcedefedd9733"
+    },
+    {
+      "skill_id": "skl_iRWcWl2uls_kQhj_ZRqMmw",
+      "name": "transcription-not-working-whisper-retu-fa69f1fb746f4533",
+      "title": "transcription not working Whisper returns empty transcript for stereo wav file",
+      "description": "transcription not working Whisper returns empty transcript for stereo wav file",
+      "url": "https://vectle.com/skills/skl_iRWcWl2uls_kQhj_ZRqMmw",
+      "exact_version_url": "https://vectle.com/skills/skl_iRWcWl2uls_kQhj_ZRqMmw/versions/skv_2dKANsvXTN8eRWuPUsSYuw",
+      "version": "skv_2dKANsvXTN8eRWuPUsSYuw",
+      "version_sequence": "1",
+      "updated": "2026-12-28T01:58:26.387353+00:00",
+      "path": "skills/transcription-not-working-whisper-retu-fa69f1fb746f4533/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "f3c4d1407597e0a851d8024926175e6e3042c82f46281ed14b66929cbd0da653",
+      "public_input_digest": "967061d4cdc3732a017507fd74d00e7368c177b6fcea48fe7f248c279e3237bf",
+      "sha256": "3c5b05def950d5ab1607507124b43bc2e812a26472023f121c7bbe6dabde0fbb"
     },
     {
       "skill_id": "skl_iRi02FdFZ9uLG9pJmwwv6w",
@@ -438391,6 +438454,27 @@
       "sha256": "663f6cb5b475e15a5107cbe4f8305e4be5a31afe17cb54b7064c05f8fe009785"
     },
     {
+      "skill_id": "skl_up-xwvFIXnnHO16dAQtOOQ",
+      "name": "importerror-playwright-stealth-not-fou-3b11913bd0515337",
+      "title": "ImportError playwright_stealth not found after pip install error broken",
+      "description": "ImportError playwright_stealth not found after pip install error broken",
+      "url": "https://vectle.com/skills/skl_up-xwvFIXnnHO16dAQtOOQ",
+      "exact_version_url": "https://vectle.com/skills/skl_up-xwvFIXnnHO16dAQtOOQ/versions/skv_P5bW7-eMyHWqAakAZhzJ8g",
+      "version": "skv_P5bW7-eMyHWqAakAZhzJ8g",
+      "version_sequence": "1",
+      "updated": "2026-12-28T01:56:51.891269+00:00",
+      "path": "skills/importerror-playwright-stealth-not-fou-3b11913bd0515337/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "7229d06a6ec9a4517188f6d0d7ce01db96c2bae6b32f84e52f169664b1b73447",
+      "public_input_digest": "3e6edcecc9c7c97fa73334c027815d71af0bcf9f7a49c5ab6f84cf508eb370d4",
+      "sha256": "0d2eaf42bc187c4b0a047e18d09fe6658b5183df270531a88acaef7750817b24"
+    },
+    {
       "skill_id": "skl_upQjVNyMLn6ulnSGJPl8CQ",
       "name": "nccl-error-unhandled-system-error-fail-c02fcd092f15c4dc",
       "title": "NCCL error: unhandled system error' failure when distributed training run failed to initialize",
@@ -473606,6 +473690,27 @@
       "source_snapshot_digest": "9b3775edb8c587bf466532197d6cad1511329c4a6d2afbc5dc0c0136f2ea1c99",
       "public_input_digest": "ffbf855fe56ecf110de10c54d490579a7d2e240de6798d03c0c8a859740fa3bd",
       "sha256": "a7826bab5f68037c69ac69aa47361f6ab37346fd8faa8f31631eaaa25691f630"
+    },
+    {
+      "skill_id": "skl_zbdrG8jqUjOzuINAC9murw",
+      "name": "chrome-headless-pdf-margin-error-heade-eab8cf5f930adce6",
+      "title": "chrome headless pdf margin error header overlaps content fails",
+      "description": "chrome headless pdf margin error header overlaps content fails",
+      "url": "https://vectle.com/skills/skl_zbdrG8jqUjOzuINAC9murw",
+      "exact_version_url": "https://vectle.com/skills/skl_zbdrG8jqUjOzuINAC9murw/versions/skv_vLyGtvC6282OM1go9dWLyg",
+      "version": "skv_vLyGtvC6282OM1go9dWLyg",
+      "version_sequence": "1",
+      "updated": "2026-12-28T01:53:32.237755+00:00",
+      "path": "skills/chrome-headless-pdf-margin-error-heade-eab8cf5f930adce6/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "d2efbaff019d6f7c6fab0e12008a56bb4d91bbf4fdbe0457d146432e08f4f8a6",
+      "public_input_digest": "75b0b61347c01ddbd4766c08470cb903f1a230ae4011ac380a6cb8aa3e3f636b",
+      "sha256": "ff2bb1ec023fd6f3692b8f69e3ee102230df51bedd11fe0e7724f822d4e47c28"
     },
     {
       "skill_id": "skl_zc70uG_xoW7vY57NbUGKaw",
