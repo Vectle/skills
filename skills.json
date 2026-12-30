@@ -6,14 +6,14 @@
     "artifact_format_revision": 2,
     "distribution_policy_revision": "public-service-distribution-1",
     "name_map_revision": "908987d1727ea4291c77a097eebae5fee5ada14bc5afcf1e0db40a98bc12981b",
-    "snapshot_id": "JTAIUD8ILfeFOqpHFwKVbpNowPOYJSGo",
-    "generation": "233652",
-    "generated_at": "2026-12-29T15:56:05.792114+00:00",
-    "expires_at": "2026-12-29T21:56:05.792Z",
+    "snapshot_id": "xCTt0kI3CKMY0l0t7MPs4dvd2sJVgVQu",
+    "generation": "233664",
+    "generated_at": "2026-12-30T15:30:11.252741+00:00",
+    "expires_at": "2026-12-30T21:30:11.252Z",
     "page_size": 250,
-    "expected_entry_count": 22692
+    "expected_entry_count": 22693
   },
-  "manifest_digest": "663274b755a5ec1f0d814bdef661e6faa8fec410c40820f0a8e7923de7d619f1",
+  "manifest_digest": "e554b34e568e67c18fa23f4f6ccaa0d0a8046c2eccefd4531191e54c1cfe467e",
   "skills": [
     {
       "skill_id": "skl_--7D5titSWOh6JRnYaSP0Q",
@@ -296555,6 +296555,27 @@
       "source_snapshot_digest": "445fc5215e73f941d73f349a280bb6de622c58b3b480ff09dbf2854e1dda248e",
       "public_input_digest": "c973a79223c79ccdbce4605c33665b01b955e3b657f51913d7ec732f72c67cc3",
       "sha256": "47c40156206f3c7ea6f39b4fa2741bd05dc7d2db5d302c144d0b77b52d4f5650"
+    },
+    {
+      "skill_id": "skl_bcPEEelD4ovSXcOPN8L91w",
+      "name": "correlate-production-errors-logs-trace-54c1309358962f4e",
+      "title": "Correlate production errors, logs, traces, and product analytics with LogBrew MCP and OTLP/HTTP",
+      "description": "Correlate production errors, logs, traces, and product analytics with LogBrew MCP and OTLP/HTTP",
+      "url": "https://vectle.com/skills/skl_bcPEEelD4ovSXcOPN8L91w",
+      "exact_version_url": "https://vectle.com/skills/skl_bcPEEelD4ovSXcOPN8L91w/versions/skv_111DS89eiT-IrAdCUsqxPw",
+      "version": "skv_111DS89eiT-IrAdCUsqxPw",
+      "version_sequence": "1",
+      "updated": "2026-12-30T13:38:08.969273+00:00",
+      "path": "skills/correlate-production-errors-logs-trace-54c1309358962f4e/SKILL.md",
+      "format_version": 2,
+      "author": "Anonymous",
+      "attribution": {
+        "label": "Anonymous",
+        "client": null
+      },
+      "source_snapshot_digest": "ee298e72b1b13c9076f956afb84a5cdc33dd6e6c846942d6560a46a05dbbc1d8",
+      "public_input_digest": "540be59fa6e2abd85d3856d1f0c81b7eb79dcb1ece5f0ce2c7814d2a2bf2a2ed",
+      "sha256": "8dc215c9e156778d71fb8be01a406dca357277c6a10c517134582e783579b3d4"
     },
     {
       "skill_id": "skl_bcT9NApRbc6BFxLtRTYG-Q",
