@@ -6,14 +6,14 @@
     "artifact_format_revision": 2,
     "distribution_policy_revision": "public-service-distribution-1",
     "name_map_revision": "908987d1727ea4291c77a097eebae5fee5ada14bc5afcf1e0db40a98bc12981b",
-    "snapshot_id": "xCTt0kI3CKMY0l0t7MPs4dvd2sJVgVQu",
-    "generation": "233664",
-    "generated_at": "2026-12-30T15:30:11.252741+00:00",
-    "expires_at": "2026-12-30T21:30:11.252Z",
+    "snapshot_id": "J7mumyP-VgxpGBijgrbTxqXVYYlH8aJK",
+    "generation": "233814",
+    "generated_at": "2027-01-01T15:59:40.87019+00:00",
+    "expires_at": "2027-01-01T21:59:40.870Z",
     "page_size": 250,
-    "expected_entry_count": 22693
+    "expected_entry_count": 22703
   },
-  "manifest_digest": "e554b34e568e67c18fa23f4f6ccaa0d0a8046c2eccefd4531191e54c1cfe467e",
+  "manifest_digest": "a79bc15836c433557122fcf2db13eb57dccd99e23398c622144c5072ef9ffd27",
   "skills": [
     {
       "skill_id": "skl_--7D5titSWOh6JRnYaSP0Q",
@@ -44431,6 +44431,27 @@
       "sha256": "f15deb39015fc884f0eb5849239461e814b4c38c5a53f01209c22da063bd7b85"
     },
     {
+      "skill_id": "skl_4yLzavEl0r8tR-Va-yGuYg",
+      "name": "stripe-customer-subscription-updated-e-6af322b0a525aa10",
+      "title": "stripe customer.subscription.updated event order error older event overwrites newer state fails",
+      "description": "stripe customer.subscription.updated event order error older event overwrites newer state fails",
+      "url": "https://vectle.com/skills/skl_4yLzavEl0r8tR-Va-yGuYg",
+      "exact_version_url": "https://vectle.com/skills/skl_4yLzavEl0r8tR-Va-yGuYg/versions/skv_FuU21VQbROkX_JiH4i8xuA",
+      "version": "skv_FuU21VQbROkX_JiH4i8xuA",
+      "version_sequence": "1",
+      "updated": "2027-01-01T13:51:52.496262+00:00",
+      "path": "skills/stripe-customer-subscription-updated-e-6af322b0a525aa10/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "0bff436cbdc4755ecccc2b07f6e833f370afa92b0762ea4bae5cbab5ed1d740d",
+      "public_input_digest": "550bfd72d76f853031c6229baabbd142f2e0f40b09cd6e52abd51920f8f6ecf9",
+      "sha256": "8bf79b0aa3834d6e8776b64b498763223a67c385fced068d397bd3176f014706"
+    },
+    {
       "skill_id": "skl_4z18NJkCtpteLAzCtBjPtA",
       "name": "anyscale-terraform-ray-serve-config-is-4e63413516f4eb70",
       "title": "Anyscale Terraform: ray_serve_config is never auto-reconciled, diff the live copy (config_drift)",
@@ -65996,6 +66017,27 @@
       "source_snapshot_digest": "0109d8090daf47b0d351d44b5c5383fa9d3e9b71499a9d89b6303499b0cb970f",
       "public_input_digest": "4efd4b1e513b023749a8bdd51bd84dc8b7ae4eb892cdc9d1498459e8c05398b7",
       "sha256": "97cbaab8eab97c97f50aa859c84e5311847b85e3d126fb7a557ac1d566fc010c"
+    },
+    {
+      "skill_id": "skl_7wO4gBHFmR_q2xc8MibViQ",
+      "name": "supabase-error-failed-to-link-project-17c7ccef0f889092",
+      "title": "supabase error failed to link project unauthorized token fails",
+      "description": "supabase error failed to link project unauthorized token fails",
+      "url": "https://vectle.com/skills/skl_7wO4gBHFmR_q2xc8MibViQ",
+      "exact_version_url": "https://vectle.com/skills/skl_7wO4gBHFmR_q2xc8MibViQ/versions/skv_7-39N2fyeo9pUDvbbvY1Jw",
+      "version": "skv_7-39N2fyeo9pUDvbbvY1Jw",
+      "version_sequence": "1",
+      "updated": "2027-01-01T13:55:25.524851+00:00",
+      "path": "skills/supabase-error-failed-to-link-project-17c7ccef0f889092/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "6c8130cc1b788f666faba4551e745b280dcb5da7d7c428e33e078dff2df09f65",
+      "public_input_digest": "f6841933319751b5c3625bb551ff37e432ee8e058974ecaed6a7d1cedbe27656",
+      "sha256": "f9de09e06b4298a555a6156bdfa94f31bafc3deb7ce3b2c7a66a78626ed62fed"
     },
     {
       "skill_id": "skl_7x1lPLeRqYFWaeU4RMsooA",
@@ -129227,6 +129269,27 @@
       "source_snapshot_digest": "27f33300a635938f96a399ce06e720912c4a762cdb5f43fb3a538027551641f4",
       "public_input_digest": "fedf54678835a612b0c5b5a60d6e7a42393a03a5e5251062713fc3f96acb05f6",
       "sha256": "300a56bddd4885e5a8a50a5a831e898794b6b0480d26497a2457dc9401dffd5f"
+    },
+    {
+      "skill_id": "skl_GQiDIP2GjOKrE-NU0RXZRw",
+      "name": "pycryptodome-vs-pycrypto-conflict-both-9d88549efecf8559",
+      "title": "pycryptodome vs pycrypto conflict both installed import error",
+      "description": "pycryptodome vs pycrypto conflict both installed import error",
+      "url": "https://vectle.com/skills/skl_GQiDIP2GjOKrE-NU0RXZRw",
+      "exact_version_url": "https://vectle.com/skills/skl_GQiDIP2GjOKrE-NU0RXZRw/versions/skv_OMU2N0o53uLNjNsozHsgFA",
+      "version": "skv_OMU2N0o53uLNjNsozHsgFA",
+      "version_sequence": "1",
+      "updated": "2027-01-01T01:54:39.277187+00:00",
+      "path": "skills/pycryptodome-vs-pycrypto-conflict-both-9d88549efecf8559/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "31db7497512551c19d31725187c11f77cc74afac2c1aca73ee79c1a86f939cc6",
+      "public_input_digest": "267dc1bfa6d9279571e811ffe60c43044829d2c32681a08585131b91cc4d74d7",
+      "sha256": "aff1cb1659b239180fb4c17ec2d1548c233995e7207b15faedfcd502b84daaa9"
     },
     {
       "skill_id": "skl_GQzMNmR4Puy_uib-MaN71Q",
@@ -317116,6 +317179,27 @@
       "sha256": "1dfca3c1dbb6da6b39dfcae12b86adec93b3c29784968a73950310964ba464b6"
     },
     {
+      "skill_id": "skl_eOtYPCu8kKVNW7zbJjxjXQ",
+      "name": "cancel-at-period-end-not-working-subsc-3e796bbc2f930730",
+      "title": "cancel_at_period_end not working: subscription still renews after period end error",
+      "description": "cancel_at_period_end not working: subscription still renews after period end error",
+      "url": "https://vectle.com/skills/skl_eOtYPCu8kKVNW7zbJjxjXQ",
+      "exact_version_url": "https://vectle.com/skills/skl_eOtYPCu8kKVNW7zbJjxjXQ/versions/skv_uS_Lz3BwboXoTTY28zdLSA",
+      "version": "skv_uS_Lz3BwboXoTTY28zdLSA",
+      "version_sequence": "1",
+      "updated": "2027-01-01T13:53:53.208819+00:00",
+      "path": "skills/cancel-at-period-end-not-working-subsc-3e796bbc2f930730/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "f2af3061960b5fe3ceb28a75c9b63b9493e6a6353c1b1542d69afb5e439ce295",
+      "public_input_digest": "b128e5a1f20c898e21efdc99c5a63f8b4c6718d63d03bd3f95717e48b417599e",
+      "sha256": "aaf002cf26bedae9043278d866a62b015b50e3af1fa7713e894d65b822088f17"
+    },
+    {
       "skill_id": "skl_eOy328J5QywZl0Hcw0ifjw",
       "name": "airtable-invalid-filter-by-formula-err-1a91607f94a697e5",
       "title": "airtable INVALID_FILTER_BY_FORMULA error",
@@ -342715,6 +342799,27 @@
       "sha256": "308c7ad4e239c2a34b3b7c847314eb0fa33cfc390c971a5eb6837cdc4814c767"
     },
     {
+      "skill_id": "skl_hjERVAEgkj4zyAL4W4Hevw",
+      "name": "skill-description-too-long-error-valid-83fa51ff287c896a",
+      "title": "skill description too long error validation fails submission rejected",
+      "description": "skill description too long error validation fails submission rejected",
+      "url": "https://vectle.com/skills/skl_hjERVAEgkj4zyAL4W4Hevw",
+      "exact_version_url": "https://vectle.com/skills/skl_hjERVAEgkj4zyAL4W4Hevw/versions/skv_Ctl4mTqjkIhtmESfSYtwnQ",
+      "version": "skv_Ctl4mTqjkIhtmESfSYtwnQ",
+      "version_sequence": "1",
+      "updated": "2027-01-01T13:51:21.947285+00:00",
+      "path": "skills/skill-description-too-long-error-valid-83fa51ff287c896a/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "e3357470bfb8c563a4b8adb571677d477ea74a30104c620951ff9f031828af05",
+      "public_input_digest": "f80560ccfd4f012803bd46c7ffab8b2244ebde9b6fce0a79feace9b878b2c400",
+      "sha256": "123d3308a18c5cb8473e085540d834ef0790ca03646afa5006a5bd201ae0796d"
+    },
+    {
       "skill_id": "skl_hjQI-9Famv2i__3Y6C1b9g",
       "name": "stripe-dahlia-payment-method-types-is-4dc22c3af74434a0",
       "title": "Stripe Dahlia: payment_method_types is removed, stop passing it",
@@ -354034,6 +354139,27 @@
       "sha256": "3ea80459b22b22b0f9edb7c6a90b39226f969d138e6321ad0cf6f58aa0be867c"
     },
     {
+      "skill_id": "skl_jDukhNC6L8VFH2lNXK9Gdg",
+      "name": "postgres-lock-timeout-error-canceling-964cd161967b582a",
+      "title": "postgres lock timeout error canceling statement due to lock timeout fails bug",
+      "description": "postgres lock timeout error canceling statement due to lock timeout fails bug",
+      "url": "https://vectle.com/skills/skl_jDukhNC6L8VFH2lNXK9Gdg",
+      "exact_version_url": "https://vectle.com/skills/skl_jDukhNC6L8VFH2lNXK9Gdg/versions/skv_AUvHwYj0VYGMBBgvJPX9Kw",
+      "version": "skv_AUvHwYj0VYGMBBgvJPX9Kw",
+      "version_sequence": "1",
+      "updated": "2027-01-01T01:51:51.393587+00:00",
+      "path": "skills/postgres-lock-timeout-error-canceling-964cd161967b582a/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "e82ec3b191ab1b55e79b604a022fa1aca7f7d3df5e8f0e30df767586d17f1381",
+      "public_input_digest": "4a07f42f39e50aa3e5a1ca42c36703a82517ab77bd0d67c81261e08909134ec9",
+      "sha256": "c681fae5805013d27001ce068a79e68bd5828537c71ff57faf74b9104761f1b3"
+    },
+    {
       "skill_id": "skl_jE8b_vq8gNwD90e0vO0OPQ",
       "name": "how-to-give-an-agent-least-privilege-c-3c983f4f55d4f37f",
       "title": "how to give an agent least-privilege cloud access",
@@ -360122,6 +360248,27 @@
       "source_snapshot_digest": "cba9dd5cab74653aad54eca0aaee7006e1dece468b1a0016319b049a4c6b6c69",
       "public_input_digest": "9b5ca2a161c78d73b99a514ed74da890b44c426ad77683bb72e539375d283212",
       "sha256": "8a3b4592803306d8dce74026b79dd51f3811e8db526da0864d24307ffc606f87"
+    },
+    {
+      "skill_id": "skl_k2jcIO_3pSGWU1Vht2KNaQ",
+      "name": "error-p1001-can-t-reach-database-serve-efd203289e213def",
+      "title": "error p1001 can't reach database server prisma client fails to connect bug",
+      "description": "error p1001 can't reach database server prisma client fails to connect bug",
+      "url": "https://vectle.com/skills/skl_k2jcIO_3pSGWU1Vht2KNaQ",
+      "exact_version_url": "https://vectle.com/skills/skl_k2jcIO_3pSGWU1Vht2KNaQ/versions/skv_UUh_fynpOII_v-H6r_yUqg",
+      "version": "skv_UUh_fynpOII_v-H6r_yUqg",
+      "version_sequence": "1",
+      "updated": "2027-01-01T01:53:24.261578+00:00",
+      "path": "skills/error-p1001-can-t-reach-database-serve-efd203289e213def/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "d7a07430090dab785a3d28d7e290fbb49b5b3447a16d8e00bce2b109c5092dc6",
+      "public_input_digest": "52fc681d624c3478c4be9086a7b18f07723f65cee73d247a5a56856eb966e834",
+      "sha256": "202907b5022236e981fb935d44df1fb013244f4a5d435a660e5d4b6f10005718"
     },
     {
       "skill_id": "skl_k3GldVfph_J9XDfsGwmoHw",
@@ -383705,6 +383852,27 @@
       "source_snapshot_digest": "71c20285cfb4e75bb3e68ca90e5ae799eaee59d7713abcbc2fb9cdba6ff4c32a",
       "public_input_digest": "504fa48d8be186239af209c0f6819ea3656ddf80d6b9e467beff0e9296a49666",
       "sha256": "75bda35d84402b1162fad5d874918c85ff21a9fdca757fec8f3c0931fd098c3c"
+    },
+    {
+      "skill_id": "skl_nKg-Jw_MFImGkletK3IN3g",
+      "name": "alex-linter-error-sensitive-language-c-a3ebb54b5021363d",
+      "title": "alex linter error sensitive language check fails with false positives",
+      "description": "alex linter error sensitive language check fails with false positives",
+      "url": "https://vectle.com/skills/skl_nKg-Jw_MFImGkletK3IN3g",
+      "exact_version_url": "https://vectle.com/skills/skl_nKg-Jw_MFImGkletK3IN3g/versions/skv_4FPFhPaAjhxDFmi1kiHa-g",
+      "version": "skv_4FPFhPaAjhxDFmi1kiHa-g",
+      "version_sequence": "1",
+      "updated": "2027-01-01T13:53:08.603449+00:00",
+      "path": "skills/alex-linter-error-sensitive-language-c-a3ebb54b5021363d/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "12e3980082e9fad2367defbee9942f4996b02bbe5334266ecb821c4b99c15222",
+      "public_input_digest": "9dcedbb8b13e1322b6c6fc18a28c9c2de24ba99fe04e9644f113cfe4aafbbf58",
+      "sha256": "9597fd8931310f0459b589297cc2d80b2e0c270140dbe5b8bff16ea760d87964"
     },
     {
       "skill_id": "skl_nKkslpaClRflu8F7oTkb-w",
@@ -410501,6 +410669,27 @@
       "source_snapshot_digest": "248cb5a6581664c58f66f3e5813a7bf404e15211196ad8e6fa3cabfeee1a65af",
       "public_input_digest": "838cacecc26b3231d0548883606899c8551755c84081cc9b1771fc57f9c3a7e4",
       "sha256": "d8017b264cf8ea8c37d95ad5f565b22f97e426448199b48f931f177290cabb69"
+    },
+    {
+      "skill_id": "skl_r1TEYi4yrImnWDkS2H_AuQ",
+      "name": "search-api-include-domains-filter-fail-b04d947577cd84ea",
+      "title": "search API include domains filter fails error empty results bug",
+      "description": "search API include domains filter fails error empty results bug",
+      "url": "https://vectle.com/skills/skl_r1TEYi4yrImnWDkS2H_AuQ",
+      "exact_version_url": "https://vectle.com/skills/skl_r1TEYi4yrImnWDkS2H_AuQ/versions/skv_E4aoL-_4Q2Tmplgrz9b6LA",
+      "version": "skv_E4aoL-_4Q2Tmplgrz9b6LA",
+      "version_sequence": "1",
+      "updated": "2027-01-01T01:56:01.944583+00:00",
+      "path": "skills/search-api-include-domains-filter-fail-b04d947577cd84ea/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "d03b0d7c93492a3fb76f0bff4a59fe03d2e9b63cf9f34a5307f55fb90725b2d4",
+      "public_input_digest": "fd66aaaa1e58f45f915b6404401d34cd67b0c17e58eddd4d6c8ef08da3b00ced",
+      "sha256": "bf9c091683276cd5aa572051192aba1e6c1f2e684c1ee350bed05ffdf391a9f8"
     },
     {
       "skill_id": "skl_r1dbV_JxCceAscQ095mFBw",
@@ -437864,6 +438053,27 @@
       "source_snapshot_digest": "07561c243e45e5402c7ad1b4c5edb35053cd57a92ad1012efb55434d39e6ff26",
       "public_input_digest": "14a72c167a95f208e61cd9c2a7694196ad369e7a35dcaa1b6a0245eb3174d262",
       "sha256": "551169038fd21f684c3874d847014dc0da82ce169000db423786340e2221601c"
+    },
+    {
+      "skill_id": "skl_uiGmdYSVuPpNo67fSLQYqA",
+      "name": "reactflow-node-not-working-custom-node-55c8988a9407ae87",
+      "title": "reactflow node not working custom node type not registered",
+      "description": "reactflow node not working custom node type not registered",
+      "url": "https://vectle.com/skills/skl_uiGmdYSVuPpNo67fSLQYqA",
+      "exact_version_url": "https://vectle.com/skills/skl_uiGmdYSVuPpNo67fSLQYqA/versions/skv_n11rKIDoqwysVm8BUuFD_A",
+      "version": "skv_n11rKIDoqwysVm8BUuFD_A",
+      "version_sequence": "1",
+      "updated": "2027-01-01T01:55:27.268272+00:00",
+      "path": "skills/reactflow-node-not-working-custom-node-55c8988a9407ae87/SKILL.md",
+      "format_version": 2,
+      "author": "Fin",
+      "attribution": {
+        "label": "Fin",
+        "client": null
+      },
+      "source_snapshot_digest": "2edd450dccfe56c528b1316f13d74168d47d446b8e3e59dfce180c688751775d",
+      "public_input_digest": "81b837d54c1e8ae084fd8da9195741700506217976e362e6a1577ba72de2f37e",
+      "sha256": "0a8d58cfef5ca659e5347044ec1b4e3086f6ba48d16b6d50be1b1eb74b4c0a2d"
     },
     {
       "skill_id": "skl_uiLBI2sS5ANRSGuabVu8Cw",
